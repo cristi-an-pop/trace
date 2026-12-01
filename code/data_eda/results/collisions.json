@@ -1,0 +1,4458 @@
+[
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2016-11-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 237,
+        "value": 143.99
+      },
+      {
+        "entry": 276,
+        "value": 81.59
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2016-12-16T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 348,
+        "value": 125.3
+      },
+      {
+        "entry": 387,
+        "value": 89.04
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2016-12-30T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 489,
+        "value": 93.134
+      },
+      {
+        "entry": 528,
+        "value": 81.15
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-01-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 577,
+        "value": 108.5
+      },
+      {
+        "entry": 616,
+        "value": 73.06
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-02-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 681,
+        "value": 115.59
+      },
+      {
+        "entry": 720,
+        "value": 70.73
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-02-24T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 814,
+        "value": 138.96
+      },
+      {
+        "entry": 853,
+        "value": 88.17
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-03-17T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 927,
+        "value": 120.38
+      },
+      {
+        "entry": 966,
+        "value": 71.79
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-04-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1068,
+        "value": 118.88
+      },
+      {
+        "entry": 1107,
+        "value": 85.95
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-05-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1177,
+        "value": 90.097
+      },
+      {
+        "entry": 1216,
+        "value": 71.55
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-06-23T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1305,
+        "value": 93.343
+      },
+      {
+        "entry": 1344,
+        "value": 70.03
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-07-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1444,
+        "value": 123.4
+      },
+      {
+        "entry": 1483,
+        "value": 71.98
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-08-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1584,
+        "value": 105.11
+      },
+      {
+        "entry": 1623,
+        "value": 87.41
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-08-25T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1719,
+        "value": 135.76
+      },
+      {
+        "entry": 1758,
+        "value": 89.44
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-10-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1856,
+        "value": 101.91
+      },
+      {
+        "entry": 1895,
+        "value": 62.78
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-12-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2014,
+        "value": 118.67
+      },
+      {
+        "entry": 2053,
+        "value": 66.82
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2017-12-22T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2149,
+        "value": 133.7
+      },
+      {
+        "entry": 2188,
+        "value": 78.72
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-01-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2276,
+        "value": 118.32
+      },
+      {
+        "entry": 2315,
+        "value": 88.24
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-02-16T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2418,
+        "value": 131.21
+      },
+      {
+        "entry": 2457,
+        "value": 76.94
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-03-16T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2572,
+        "value": 145.03
+      },
+      {
+        "entry": 2611,
+        "value": 64.39
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-03-30T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2709,
+        "value": 125.19
+      },
+      {
+        "entry": 2748,
+        "value": 83.89
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-05-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2825,
+        "value": 93.766
+      },
+      {
+        "entry": 2864,
+        "value": 78.52
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-06-15T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2997,
+        "value": 90.244
+      },
+      {
+        "entry": 3036,
+        "value": 64.28
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-07-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3103,
+        "value": 132.56
+      },
+      {
+        "entry": 3142,
+        "value": 70.03
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-08-17T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3231,
+        "value": 115.25
+      },
+      {
+        "entry": 3270,
+        "value": 88.48
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-09-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3417,
+        "value": 125.99
+      },
+      {
+        "entry": 3456,
+        "value": 82.99
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-10-12T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3503,
+        "value": 101.84
+      },
+      {
+        "entry": 3542,
+        "value": 85.73
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-11-16T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3664,
+        "value": 96.472
+      },
+      {
+        "entry": 3703,
+        "value": 65.74
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2018-12-14T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3774,
+        "value": 131.73
+      },
+      {
+        "entry": 3813,
+        "value": 68.2
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-02-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 3919,
+        "value": 136.46
+      },
+      {
+        "entry": 3958,
+        "value": 72.43
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-03-15T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4057,
+        "value": 111.46
+      },
+      {
+        "entry": 4107,
+        "value": 66.37
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-03-29T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4154,
+        "value": 126.27
+      },
+      {
+        "entry": 4193,
+        "value": 63.76
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-04-12T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4236,
+        "value": 134.93
+      },
+      {
+        "entry": 4275,
+        "value": 65.18
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-05-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4375,
+        "value": 120.79
+      },
+      {
+        "entry": 4414,
+        "value": 75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-06-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4488,
+        "value": 143.86
+      },
+      {
+        "entry": 4527,
+        "value": 87.59
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-07-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4602,
+        "value": 138.84
+      },
+      {
+        "entry": 4641,
+        "value": 75.29
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-08-09T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4794,
+        "value": 122.6
+      },
+      {
+        "entry": 4833,
+        "value": 64.83
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-09-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 4901,
+        "value": 96.649
+      },
+      {
+        "entry": 4940,
+        "value": 85.23
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-11-01T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5073,
+        "value": 125.54
+      },
+      {
+        "entry": 5112,
+        "value": 87.47
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2019-12-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5218,
+        "value": 110.71
+      },
+      {
+        "entry": 5257,
+        "value": 69.25
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-01-03T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5328,
+        "value": 91.737
+      },
+      {
+        "entry": 5367,
+        "value": 61.51
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-02-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5496,
+        "value": 98.066
+      },
+      {
+        "entry": 5535,
+        "value": 63.54
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-03-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5583,
+        "value": 134.26
+      },
+      {
+        "entry": 5622,
+        "value": 61.78
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-03-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5675,
+        "value": 123.71
+      },
+      {
+        "entry": 5714,
+        "value": 77.52
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-04-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5813,
+        "value": 123.37
+      },
+      {
+        "entry": 5852,
+        "value": 80.31
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-05-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 5901,
+        "value": 143.2
+      },
+      {
+        "entry": 5940,
+        "value": 85.2
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-05-22T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6034,
+        "value": 124.01
+      },
+      {
+        "entry": 6073,
+        "value": 64.05
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-06-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6120,
+        "value": 98.529
+      },
+      {
+        "entry": 6159,
+        "value": 61.39
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-07-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6290,
+        "value": 144.34
+      },
+      {
+        "entry": 6329,
+        "value": 80.15
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-08-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6475,
+        "value": 61.404
+      },
+      {
+        "entry": 6514,
+        "value": 30.81
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-09-04T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6651,
+        "value": 80.555
+      },
+      {
+        "entry": 6690,
+        "value": 41.08
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-10-02T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6803,
+        "value": 86.064
+      },
+      {
+        "entry": 6842,
+        "value": 50.29
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2020-11-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 6973,
+        "value": 72.319
+      },
+      {
+        "entry": 7012,
+        "value": 52.35
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-01-01T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7118,
+        "value": 78.761
+      },
+      {
+        "entry": 7157,
+        "value": 53.34
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-02-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7264,
+        "value": 63.858
+      },
+      {
+        "entry": 7303,
+        "value": 55.43
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-03-26T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7409,
+        "value": 75.654
+      },
+      {
+        "entry": 7448,
+        "value": 38.75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-04-09T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7546,
+        "value": 61.109
+      },
+      {
+        "entry": 7585,
+        "value": 53.91
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-05-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7695,
+        "value": 74.837
+      },
+      {
+        "entry": 7734,
+        "value": 52.12
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-05-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7832,
+        "value": 73.438
+      },
+      {
+        "entry": 7871,
+        "value": 57.26
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-07-02T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 7941,
+        "value": 86.744
+      },
+      {
+        "entry": 7980,
+        "value": 41.75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-07-30T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8064,
+        "value": 68.907
+      },
+      {
+        "entry": 8103,
+        "value": 30.88
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-08-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8161,
+        "value": 76.8
+      },
+      {
+        "entry": 8201,
+        "value": 38.17
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-09-17T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8279,
+        "value": 61.684
+      },
+      {
+        "entry": 8318,
+        "value": 32.45
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-10-01T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8420,
+        "value": 79.859
+      },
+      {
+        "entry": 8459,
+        "value": 33.17
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-11-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8531,
+        "value": 78.823
+      },
+      {
+        "entry": 8570,
+        "value": 46.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2021-12-24T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8628,
+        "value": 85.436
+      },
+      {
+        "entry": 8667,
+        "value": 44.34
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-01-14T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8765,
+        "value": 68.159
+      },
+      {
+        "entry": 8804,
+        "value": 54.26
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-01-28T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8857,
+        "value": 75.095
+      },
+      {
+        "entry": 8896,
+        "value": 52.7
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-02-25T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 8968,
+        "value": 64.787
+      },
+      {
+        "entry": 9007,
+        "value": 33.03
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-03-25T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9108,
+        "value": 68.687
+      },
+      {
+        "entry": 9147,
+        "value": 53.07
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-04-22T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9213,
+        "value": 79.646
+      },
+      {
+        "entry": 9252,
+        "value": 45.91
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-05-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9346,
+        "value": 85.192
+      },
+      {
+        "entry": 9385,
+        "value": 39.63
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-05-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9443,
+        "value": 60.637
+      },
+      {
+        "entry": 9482,
+        "value": 49.54
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-06-17T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9585,
+        "value": 75.836
+      },
+      {
+        "entry": 9624,
+        "value": 34.98
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-07-22T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9750,
+        "value": 85.772
+      },
+      {
+        "entry": 9789,
+        "value": 50.62
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-08-26T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 9882,
+        "value": 85.303
+      },
+      {
+        "entry": 9921,
+        "value": 40.77
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-09-23T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10073,
+        "value": 87.44
+      },
+      {
+        "entry": 10112,
+        "value": 41.42
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-10-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10173,
+        "value": 67.247
+      },
+      {
+        "entry": 10212,
+        "value": 43.48
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-11-04T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10316,
+        "value": 71.559
+      },
+      {
+        "entry": 10355,
+        "value": 46.5
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-11-18T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10463,
+        "value": 76.709
+      },
+      {
+        "entry": 10502,
+        "value": 34.73
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-12-02T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10603,
+        "value": 64.355
+      },
+      {
+        "entry": 10642,
+        "value": 40.46
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2022-12-23T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10709,
+        "value": 69.171
+      },
+      {
+        "entry": 10748,
+        "value": 58.39
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-01-20T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10792,
+        "value": 80.651
+      },
+      {
+        "entry": 10831,
+        "value": 48.7
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-02-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 10878,
+        "value": 61.653
+      },
+      {
+        "entry": 10917,
+        "value": 32.37
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-03-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11019,
+        "value": 68.405
+      },
+      {
+        "entry": 11058,
+        "value": 36.35
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-03-24T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11113,
+        "value": 85.073
+      },
+      {
+        "entry": 11152,
+        "value": 31.92
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-04-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11269,
+        "value": 88.695
+      },
+      {
+        "entry": 11308,
+        "value": 50.64
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-05-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11413,
+        "value": 87.858
+      },
+      {
+        "entry": 11452,
+        "value": 50.2
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-05-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11555,
+        "value": 79.439
+      },
+      {
+        "entry": 11594,
+        "value": 58.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-06-23T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11717,
+        "value": 73.537
+      },
+      {
+        "entry": 11756,
+        "value": 38.13
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-07-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11884,
+        "value": 80.474
+      },
+      {
+        "entry": 11923,
+        "value": 39.44
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-08-18T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 11991,
+        "value": 67.304
+      },
+      {
+        "entry": 12030,
+        "value": 31.9
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-09-29T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12175,
+        "value": 65.619
+      },
+      {
+        "entry": 12214,
+        "value": 47.21
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-10-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12347,
+        "value": 81.955
+      },
+      {
+        "entry": 12386,
+        "value": 47.89
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-11-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12436,
+        "value": 50.619
+      },
+      {
+        "entry": 12475,
+        "value": 33.68
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-11-24T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12579,
+        "value": 40.823
+      },
+      {
+        "entry": 12618,
+        "value": 20.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2023-12-15T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12688,
+        "value": 37.191
+      },
+      {
+        "entry": 12727,
+        "value": 16.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-01-12T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12835,
+        "value": 35.051
+      },
+      {
+        "entry": 12874,
+        "value": 27.61
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-02-09T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 12999,
+        "value": 34.901
+      },
+      {
+        "entry": 13038,
+        "value": 28.63
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-02-23T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13139,
+        "value": 58.746
+      },
+      {
+        "entry": 13178,
+        "value": 23.08
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-03-22T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13253,
+        "value": 56.516
+      },
+      {
+        "entry": 13303,
+        "value": 18.41
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-04-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13401,
+        "value": 49.725
+      },
+      {
+        "entry": 13440,
+        "value": 18.37
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-04-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13543,
+        "value": 50.159
+      },
+      {
+        "entry": 13582,
+        "value": 28.63
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-05-03T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13680,
+        "value": 46.685
+      },
+      {
+        "entry": 13719,
+        "value": 22.04
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-05-17T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13763,
+        "value": 53.366
+      },
+      {
+        "entry": 13802,
+        "value": 25.2
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-06-14T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 13952,
+        "value": 55.161
+      },
+      {
+        "entry": 13991,
+        "value": 18.34
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-07-12T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14090,
+        "value": 31.692
+      },
+      {
+        "entry": 14129,
+        "value": 19.94
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-08-16T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14260,
+        "value": 57.11
+      },
+      {
+        "entry": 14299,
+        "value": 25.3
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-09-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14408,
+        "value": 35.937
+      },
+      {
+        "entry": 14447,
+        "value": 23.15
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-10-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14580,
+        "value": 48.781
+      },
+      {
+        "entry": 14619,
+        "value": 21.01
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-10-25T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14726,
+        "value": 49.571
+      },
+      {
+        "entry": 14765,
+        "value": 15.12
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-11-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14876,
+        "value": 31.784
+      },
+      {
+        "entry": 14915,
+        "value": 16.09
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-11-29T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 14984,
+        "value": 39.297
+      },
+      {
+        "entry": 15023,
+        "value": 28.57
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2024-12-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15083,
+        "value": 53.822
+      },
+      {
+        "entry": 15122,
+        "value": 21.09
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-01-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15198,
+        "value": 51.717
+      },
+      {
+        "entry": 15237,
+        "value": 18.31
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-01-31T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15343,
+        "value": 32.318
+      },
+      {
+        "entry": 15382,
+        "value": 26.86
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-03-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15491,
+        "value": 30.681
+      },
+      {
+        "entry": 15530,
+        "value": 23.3
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-04-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15589,
+        "value": 37.322
+      },
+      {
+        "entry": 15628,
+        "value": 26.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-04-25T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15730,
+        "value": 58.672
+      },
+      {
+        "entry": 15769,
+        "value": 19.04
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-05-30T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 15868,
+        "value": 50.368
+      },
+      {
+        "entry": 15907,
+        "value": 25.46
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-06-13T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16009,
+        "value": 52.305
+      },
+      {
+        "entry": 16048,
+        "value": 20.98
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-07-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16129,
+        "value": 38.357
+      },
+      {
+        "entry": 16168,
+        "value": 18.61
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-08-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16306,
+        "value": 39.178
+      },
+      {
+        "entry": 16345,
+        "value": 18.18
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-09-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16408,
+        "value": 56.341
+      },
+      {
+        "entry": 16447,
+        "value": 27.58
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-09-26T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16551,
+        "value": 32.861
+      },
+      {
+        "entry": 16590,
+        "value": 20.71
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-10-31T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16730,
+        "value": 48.015
+      },
+      {
+        "entry": 16769,
+        "value": 19.47
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2025-12-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 16908,
+        "value": 46.646
+      },
+      {
+        "entry": 16947,
+        "value": 22.54
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-01-02T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17051,
+        "value": 44.622
+      },
+      {
+        "entry": 17090,
+        "value": 16.23
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-02-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17212,
+        "value": 49.173
+      },
+      {
+        "entry": 17251,
+        "value": 22.45
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-03-06T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17358,
+        "value": 54.054
+      },
+      {
+        "entry": 17397,
+        "value": 27.36
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-03-27T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17455,
+        "value": 41.904
+      },
+      {
+        "entry": 17494,
+        "value": 24.14
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-04-10T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17599,
+        "value": 30.737
+      },
+      {
+        "entry": 17638,
+        "value": 18.93
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-04-24T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17742,
+        "value": 45.998
+      },
+      {
+        "entry": 17781,
+        "value": 24.2
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-06-05T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 17938,
+        "value": 38.271
+      },
+      {
+        "entry": 17977,
+        "value": 24.95
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-06-19T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18070,
+        "value": 37.483
+      },
+      {
+        "entry": 18109,
+        "value": 21.99
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-07-03T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18170,
+        "value": 23.75
+      },
+      {
+        "entry": 18209,
+        "value": 8.76
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-08-07T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18411,
+        "value": 16.236
+      },
+      {
+        "entry": 18450,
+        "value": 6.3
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-08-28T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18534,
+        "value": 27.939
+      },
+      {
+        "entry": 18573,
+        "value": 14.44
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-09-11T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18672,
+        "value": 15.127
+      },
+      {
+        "entry": 18711,
+        "value": 6.31
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Kendrick479_Oberbrunner298_007a32fb-33a3-6f75-2161-15a2ea6ed2bf.json",
+    "sha256": "aa9b952dec7910a75bd6e818ad915903275515926938daaaab02a408069c3172",
+    "kind": "different_values",
+    "time": "2026-10-09T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 18881,
+        "value": 24.517
+      },
+      {
+        "entry": 18920,
+        "value": 12.8
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-20T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 362,
+        "value": 85.25
+      },
+      {
+        "entry": 403,
+        "value": 87.38
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-21T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 417,
+        "value": 80.08
+      },
+      {
+        "entry": 458,
+        "value": 80.74
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-22T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 463,
+        "value": 82.66
+      },
+      {
+        "entry": 504,
+        "value": 83.75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-23T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 518,
+        "value": 75.66
+      },
+      {
+        "entry": 559,
+        "value": 78.07
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-24T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 564,
+        "value": 84.75
+      },
+      {
+        "entry": 605,
+        "value": 78.73
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-25T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 619,
+        "value": 83.46
+      },
+      {
+        "entry": 660,
+        "value": 81.98
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-26T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 665,
+        "value": 85.41
+      },
+      {
+        "entry": 706,
+        "value": 79.01
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-27T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 720,
+        "value": 83.51
+      },
+      {
+        "entry": 761,
+        "value": 82.11
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-28T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 766,
+        "value": 78.64
+      },
+      {
+        "entry": 807,
+        "value": 87.18
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-29T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 821,
+        "value": 80.93
+      },
+      {
+        "entry": 862,
+        "value": 82
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-30T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "8310-5"
+      ],
+      [
+        "http://loinc.org",
+        "8331-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 864,
+        "value": 39.672
+      },
+      {
+        "entry": 919,
+        "value": 36.507
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Arlene209_Reinger292_0f5801b2-5a83-6af7-c532-d96b5b8af729.json",
+    "sha256": "700b67cd74f7cafabcacc227654eb4cc32ef6279d9f9a5e2494c20b9b1fcdfb5",
+    "kind": "different_values",
+    "time": "2020-10-30T20:51:09+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2708-6"
+      ],
+      [
+        "http://loinc.org",
+        "59408-5"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 867,
+        "value": 88.29
+      },
+      {
+        "entry": 908,
+        "value": 80.29
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2339-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 167,
+        "value": 69.97
+      },
+      {
+        "entry": 190,
+        "value": 69.97
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6299-2"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 168,
+        "value": 8.88
+      },
+      {
+        "entry": 191,
+        "value": 8.88
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "different_values",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "38483-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 169,
+        "value": 2.5828
+      },
+      {
+        "entry": 192,
+        "value": 1.33
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "49765-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 170,
+        "value": 10.05
+      },
+      {
+        "entry": 193,
+        "value": 10.05
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2947-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 171,
+        "value": 140.42
+      },
+      {
+        "entry": 194,
+        "value": 140.42
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6298-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 172,
+        "value": 4.51
+      },
+      {
+        "entry": 195,
+        "value": 4.51
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2069-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 173,
+        "value": 109.07
+      },
+      {
+        "entry": 196,
+        "value": 109.07
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+    "sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+    "kind": "same_value",
+    "time": "2021-01-03T16:12:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "20565-8"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 174,
+        "value": 25.02
+      },
+      {
+        "entry": 197,
+        "value": 25.02
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Lucio648_Volkman526_96273e26-32fc-3db7-aacb-bb44801d336e.json",
+    "sha256": "a5f38c64f4afdfaf1f619e1e9942d31afe82a1679acd62d414ffd63ee1b20af6",
+    "kind": "different_values",
+    "time": "2020-08-30T14:46:27+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "8310-5"
+      ],
+      [
+        "http://loinc.org",
+        "8331-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 762,
+        "value": 37.984
+      },
+      {
+        "entry": 802,
+        "value": 36.271
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Stephan15_Emmerich580_492dfa32-d7b8-faf8-c7d9-ba12d95f82cd.json",
+    "sha256": "4bb2e319acccf109709cc184e6a0827e1bf8dc77e5fdb9c0fb0a7f54fe3dc60b",
+    "kind": "different_values",
+    "time": "2020-12-15T12:37:14+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "8310-5"
+      ],
+      [
+        "http://loinc.org",
+        "8331-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 837,
+        "value": 39.962
+      },
+      {
+        "entry": 877,
+        "value": 36.639
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2339-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1172,
+        "value": 75.93
+      },
+      {
+        "entry": 1195,
+        "value": 75.93
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6299-2"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1173,
+        "value": 19.81
+      },
+      {
+        "entry": 1196,
+        "value": 19.81
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "different_values",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "38483-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1174,
+        "value": 2.5316
+      },
+      {
+        "entry": 1197,
+        "value": 0.93
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "49765-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1175,
+        "value": 8.74
+      },
+      {
+        "entry": 1198,
+        "value": 8.74
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2947-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1176,
+        "value": 136.97
+      },
+      {
+        "entry": 1199,
+        "value": 136.97
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6298-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1177,
+        "value": 4.55
+      },
+      {
+        "entry": 1200,
+        "value": 4.55
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2069-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1178,
+        "value": 102.94
+      },
+      {
+        "entry": 1201,
+        "value": 102.94
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Napoleon578_Gottlieb798_0f24196d-4714-8a74-e3f7-19010527f7bb.json",
+    "sha256": "d3a80b6f5875d78b93fe48d4c3fca4c1162bf00ab5172729570eabc8ecfe7804",
+    "kind": "same_value",
+    "time": "2001-12-21T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "20565-8"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1179,
+        "value": 27.27
+      },
+      {
+        "entry": 1202,
+        "value": 27.27
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2339-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 683,
+        "value": 86.15
+      },
+      {
+        "entry": 706,
+        "value": 86.15
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6299-2"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 684,
+        "value": 11.71
+      },
+      {
+        "entry": 707,
+        "value": 11.71
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "different_values",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "38483-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 685,
+        "value": 3.1323
+      },
+      {
+        "entry": 708,
+        "value": 0.89
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "49765-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 686,
+        "value": 9.21
+      },
+      {
+        "entry": 709,
+        "value": 9.21
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2947-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 687,
+        "value": 141.16
+      },
+      {
+        "entry": 710,
+        "value": 141.16
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6298-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 688,
+        "value": 4.83
+      },
+      {
+        "entry": 711,
+        "value": 4.83
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2069-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 689,
+        "value": 104.95
+      },
+      {
+        "entry": 712,
+        "value": 104.95
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Rozanne215_Malvina930_Heaney114_be9df765-800a-5061-e0ff-34f9d0f79a95.json",
+    "sha256": "527600c4825fb98a043ce28c1015f6df00a12b38d7261147a2664118398b8a03",
+    "kind": "same_value",
+    "time": "2022-03-27T04:43:51+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "20565-8"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 690,
+        "value": 21.68
+      },
+      {
+        "entry": 713,
+        "value": 21.68
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2339-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 355,
+        "value": 72.03
+      },
+      {
+        "entry": 378,
+        "value": 72.03
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6299-2"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 356,
+        "value": 7.15
+      },
+      {
+        "entry": 379,
+        "value": 7.15
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "38483-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 357,
+        "value": 3.2622
+      },
+      {
+        "entry": 380,
+        "value": 0.84
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "49765-1"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 358,
+        "value": 9.81
+      },
+      {
+        "entry": 381,
+        "value": 9.81
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2947-0"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 359,
+        "value": 136.09
+      },
+      {
+        "entry": 382,
+        "value": 136.09
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "6298-4"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 360,
+        "value": 4.76
+      },
+      {
+        "entry": 383,
+        "value": 4.76
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "2069-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 361,
+        "value": 109.07
+      },
+      {
+        "entry": 384,
+        "value": 109.07
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "same_value",
+    "time": "2019-01-09T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "20565-8"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 362,
+        "value": 20.68
+      },
+      {
+        "entry": 385,
+        "value": 20.68
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2025-10-08T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1483,
+        "value": 120.74
+      },
+      {
+        "entry": 1522,
+        "value": 66.31
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2025-11-05T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1614,
+        "value": 130.98
+      },
+      {
+        "entry": 1653,
+        "value": 60.76
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2025-12-03T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1704,
+        "value": 112.28
+      },
+      {
+        "entry": 1743,
+        "value": 85.29
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2025-12-17T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1780,
+        "value": 117.03
+      },
+      {
+        "entry": 1819,
+        "value": 77.75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-01-07T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 1895,
+        "value": 108.6
+      },
+      {
+        "entry": 1934,
+        "value": 84.39
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-02-04T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2044,
+        "value": 112.01
+      },
+      {
+        "entry": 2083,
+        "value": 64.75
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-02-18T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2128,
+        "value": 131.6
+      },
+      {
+        "entry": 2167,
+        "value": 86.4
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-03-11T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2268,
+        "value": 102.73
+      },
+      {
+        "entry": 2307,
+        "value": 62.21
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-04-01T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2398,
+        "value": 92.005
+      },
+      {
+        "entry": 2437,
+        "value": 74.09
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-05-06T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2506,
+        "value": 128.86
+      },
+      {
+        "entry": 2545,
+        "value": 64.32
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-06-10T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2661,
+        "value": 140.33
+      },
+      {
+        "entry": 2700,
+        "value": 81.47
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-08-05T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2767,
+        "value": 106.29
+      },
+      {
+        "entry": 2806,
+        "value": 89.57
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-09-02T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2853,
+        "value": 145.85
+      },
+      {
+        "entry": 2892,
+        "value": 62.43
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Angelyn934_Kandra693_Harris789_abbe7ce8-820b-cb76-8d0c-02fe9d9decb0.json",
+    "sha256": "9f64ce810f28feb60330d2d201d0240cff765f564d54d38c85814ce53385cb1d",
+    "kind": "different_values",
+    "time": "2026-10-14T08:09:41+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 2950,
+        "value": 113.95
+      },
+      {
+        "entry": 2989,
+        "value": 69.96
+      }
+    ]
+  },
+  {
+    "path": "data/synthea-sample/extracted/Ignacio928_Hartmann983_10bb8914-0338-90ea-87ff-9231ff231563.json",
+    "sha256": "5e2d997860639a80f55d723c3c3e4e13b5ec73a3c79554518671c5598bdbc857",
+    "kind": "different_values",
+    "time": "2008-08-08T03:19:15+00:00",
+    "codings": [
+      [
+        "http://loinc.org",
+        "33914-3"
+      ]
+    ],
+    "observations": [
+      {
+        "entry": 731,
+        "value": 94.837
+      },
+      {
+        "entry": 770,
+        "value": 81.62
+      }
+    ]
+  }
+]

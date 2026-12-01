@@ -1,0 +1,128 @@
+{
+  "source_commit": "84f59805d481b9f01f3141ef39e68bdbbeb80132",
+  "source_files_sha256_verified": 114,
+  "patient_bundles": 112,
+  "patient_resource_occurrences": 97504,
+  "tokenizer": "cl100k_base",
+  "tokenizer_mergeable_ranks_sha256": "89880d66f39601313d3a0941ac460a2d4f92a96503652e270d2dbef5cf53e4d1",
+  "versions": {
+    "tiktoken": "0.12.0",
+    "matplotlib": "3.10.6"
+  },
+  "python": "3.12.12",
+  "script_sha256": "687293b3489b77cf481380afabe9ed6b86518ac8d9121e33458c7e3006eda346",
+  "distributions": {
+    "resources": {
+      "min": 32,
+      "median": 588.5,
+      "p90_nearest_rank": 1253,
+      "max": 19020
+    },
+    "raw_tokens": {
+      "min": 23843,
+      "median": 669996.0,
+      "p90_nearest_rank": 1364899,
+      "max": 17092858
+    },
+    "minified_tokens": {
+      "min": 17452,
+      "median": 499521.0,
+      "p90_nearest_rank": 1035989,
+      "max": 12743784
+    },
+    "encounter_days": {
+      "min": 1,
+      "median": 32.0,
+      "p90_nearest_rank": 87,
+      "max": 377
+    },
+    "encounter_span_days": {
+      "min": 0,
+      "median": 8369.5,
+      "p90_nearest_rank": 21474,
+      "max": 30415
+    }
+  },
+  "patients_exceeding_tokens": {
+    "4096": {
+      "raw_tokens": 112,
+      "minified_tokens": 112
+    },
+    "8192": {
+      "raw_tokens": 112,
+      "minified_tokens": 112
+    },
+    "32768": {
+      "raw_tokens": 111,
+      "minified_tokens": 111
+    },
+    "131072": {
+      "raw_tokens": 109,
+      "minified_tokens": 108
+    }
+  },
+  "resource_counts": {
+    "Patient": 112,
+    "Encounter": 5087,
+    "Condition": 3418,
+    "Observation": 34024,
+    "Immunization": 1521,
+    "DiagnosticReport": 9281,
+    "DocumentReference": 5087,
+    "Claim": 8308,
+    "ExplanationOfBenefit": 8308,
+    "Provenance": 112,
+    "Procedure": 13737,
+    "CareTeam": 327,
+    "CarePlan": 327,
+    "Device": 507,
+    "SupplyDelivery": 2507,
+    "MedicationRequest": 3221,
+    "ImagingStudy": 377,
+    "Medication": 571,
+    "MedicationAdministration": 571,
+    "AllergyIntolerance": 101
+  },
+  "quality": {
+    "observations": 34024,
+    "observation_without_coded_concept": 0,
+    "observation_without_full_effectiveDateTime": 0,
+    "observation_with_components": 2225,
+    "observation_without_top_level_valueQuantity": 6825,
+    "observation_subject_not_unique_local_fullUrl": 0,
+    "observation_encounter_not_unique_local_fullUrl": 0,
+    "quantity_observations": 27199,
+    "quantity_without_ucum_code": 3,
+    "quantity_with_comparator": 0,
+    "decoded_plaintext_attachments": 5087
+  },
+  "reference_forms": {
+    "unique_local_fullUrl": 362280,
+    "conditional_reference": 107885,
+    "contained_reference": 16616
+  },
+  "statuses": {
+    "Encounter": {
+      "finished": 5087
+    },
+    "Observation": {
+      "final": 34024
+    },
+    "MedicationRequest": {
+      "active": 246,
+      "completed": 2975
+    }
+  },
+  "collision_groups": {
+    "different_values": 172,
+    "same_value": 28
+  },
+  "patients_with_different_value_groups": 9,
+  "totals": {
+    "raw_tokens": 102324788,
+    "minified_tokens": 76296861,
+    "decoded_note_tokens": 1549914
+  },
+  "method": "Original UTF-8 JSON versus lossless minified JSON; all resource fields retained. encode_ordinary; no prompt overhead. Standalone resource/note counts are separate measurements, not additive parts of bundle tokens.",
+  "scope": "Descriptive whole-cohort exploration, including Stanley used in development. No held-out performance claim. Provider/hospital files hash-checked but excluded from patient analyses."
+}

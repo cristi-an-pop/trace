@@ -1,0 +1,26 @@
+{
+  "schema": "generation-pilot-v1",
+  "model": "@bedrock-aifoundry-euc1-001/global.openai.gpt-6-luna",
+  "total_authorized_usd": 10.0,
+  "attempt_reserve_usd": 0.10,
+  "max_calls": 7,
+  "max_tokens": 3072,
+  "reasoning_effort": "none",
+  "max_request_bytes": 65536,
+  "evidence_budget": 4096,
+  "evidence_tokenizer": "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+  "pricing": {
+    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-luna.html",
+    "checked": "2026-11-15",
+    "input_usd_per_million": 0.10,
+    "cache_write_usd_per_million": 0.125,
+    "output_usd_per_million": 0.50,
+    "note": "Published Global CRIS Standard short-context rates; account-specific Portkey fees are not verified. Estimates are not billing receipts. Charge all prompt tokens at cache-write rate as a conservative estimate."
+  },
+  "methods": ["qwen", "bm25"],
+  "cases": [
+    {"seed": "experiments/review-seed.json", "card_id": "stanley-creatinine-endpoints", "packs": "outputs/retrieval-stanley/packs"},
+    {"seed": "experiments/review-seed.json", "card_id": "stanley-active-orders", "packs": "outputs/retrieval-stanley/packs"},
+    {"seed": "experiments/review-batch-03/gregoria.json", "card_id": "gregoria-respiratory-episodes", "packs": "outputs/hierarchy-nine-arm/packs"}
+  ]
+}

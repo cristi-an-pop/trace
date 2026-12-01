@@ -1,0 +1,1274 @@
+{
+  "schema": "system1-router-cv-v2",
+  "split_scope": "80 development patients only; 32 evaluation patients untouched",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "embedding_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "embedding_receipts": {
+    "dev_queries": {
+      "inputs": 1504,
+      "cache_hit": true,
+      "encoding_seconds": 54.53587137488648
+    },
+    "paraphrases": {
+      "inputs": 30,
+      "cache_hit": true
+    },
+    "multi_intent": {
+      "inputs": 6,
+      "cache_hit": true
+    },
+    "ambiguity": {
+      "inputs": 10,
+      "cache_hit": true
+    }
+  },
+  "dataset": {
+    "total_examples": 1504,
+    "single_intent_examples": 1232,
+    "multi_intent_examples": 240,
+    "ambiguous_negative_examples": 32,
+    "unique_dev_patients": 80,
+    "sources": {
+      "dev_generated": 1472,
+      "dev_reviewed": 32
+    },
+    "family_counts": {
+      "temporal_lab_trend": 440,
+      "medication_allergy_check": 459,
+      "condition_episode_join": 272,
+      "open_clinical_summary": 243,
+      "unindexed_option_a": 378
+    },
+    "resource_positive_counts": {
+      "AllergyIntolerance": 441,
+      "CarePlan": 135,
+      "CareTeam": 78,
+      "Condition": 481,
+      "Device": 79,
+      "DiagnosticReport": 126,
+      "DocumentReference": 161,
+      "Encounter": 599,
+      "ImagingStudy": 80,
+      "Immunization": 69,
+      "Medication": 129,
+      "MedicationAdministration": 41,
+      "MedicationRequest": 624,
+      "Observation": 579,
+      "Patient": 663,
+      "Procedure": 202,
+      "SupplyDelivery": 60
+    }
+  },
+  "cv_folds": [
+    {
+      "fold": 0,
+      "train_examples": 1202,
+      "val_examples": 302,
+      "train_patients": 64,
+      "val_patients": 16
+    },
+    {
+      "fold": 1,
+      "train_examples": 1204,
+      "val_examples": 300,
+      "train_patients": 64,
+      "val_patients": 16
+    },
+    {
+      "fold": 2,
+      "train_examples": 1202,
+      "val_examples": 302,
+      "train_patients": 64,
+      "val_patients": 16
+    },
+    {
+      "fold": 3,
+      "train_examples": 1187,
+      "val_examples": 317,
+      "train_patients": 63,
+      "val_patients": 17
+    },
+    {
+      "fold": 4,
+      "train_examples": 1221,
+      "val_examples": 283,
+      "train_patients": 65,
+      "val_patients": 15
+    }
+  ],
+  "ablations": {
+    "tfidf_only": {
+      "family_macro_f1": 1.0,
+      "family_weighted_f1": 1.0,
+      "family_accuracy": 1.0,
+      "confusion_matrix_labels": [
+        "temporal_lab_trend",
+        "medication_allergy_check",
+        "condition_episode_join",
+        "open_clinical_summary",
+        "unindexed_option_a"
+      ],
+      "confusion_matrix": [
+        [
+          252,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          247,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          250,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          243,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          240
+        ]
+      ],
+      "family_per_class": {
+        "temporal_lab_trend": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 252.0
+        },
+        "medication_allergy_check": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 247.0
+        },
+        "condition_episode_join": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 250.0
+        },
+        "open_clinical_summary": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 243.0
+        },
+        "unindexed_option_a": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        }
+      },
+      "resource_micro_f1": 0.983759203118233,
+      "resource_macro_f1": 0.9708320210714717,
+      "resource_macro_recall": 0.9996004041413462,
+      "resource_exact_subset_accuracy": 0.932845744680851,
+      "resource_per_type": {
+        "AllergyIntolerance": {
+          "precision": 0.9821826280623608,
+          "recall": 1.0,
+          "f1-score": 0.9910112359550561,
+          "support": 441.0
+        },
+        "CarePlan": {
+          "precision": 0.9854014598540146,
+          "recall": 1.0,
+          "f1-score": 0.9926470588235294,
+          "support": 135.0
+        },
+        "CareTeam": {
+          "precision": 0.9285714285714286,
+          "recall": 1.0,
+          "f1-score": 0.9629629629629629,
+          "support": 78.0
+        },
+        "Condition": {
+          "precision": 0.9897119341563786,
+          "recall": 1.0,
+          "f1-score": 0.9948293691830403,
+          "support": 481.0
+        },
+        "Device": {
+          "precision": 0.8061224489795918,
+          "recall": 1.0,
+          "f1-score": 0.8926553672316384,
+          "support": 79.0
+        },
+        "DiagnosticReport": {
+          "precision": 0.9921259842519685,
+          "recall": 1.0,
+          "f1-score": 0.9960474308300395,
+          "support": 126.0
+        },
+        "DocumentReference": {
+          "precision": 0.9640718562874252,
+          "recall": 1.0,
+          "f1-score": 0.9817073170731707,
+          "support": 161.0
+        },
+        "Encounter": {
+          "precision": 0.9819078947368421,
+          "recall": 0.996661101836394,
+          "f1-score": 0.9892294946147473,
+          "support": 599.0
+        },
+        "ImagingStudy": {
+          "precision": 0.9195402298850575,
+          "recall": 1.0,
+          "f1-score": 0.9580838323353293,
+          "support": 80.0
+        },
+        "Immunization": {
+          "precision": 0.9324324324324325,
+          "recall": 1.0,
+          "f1-score": 0.965034965034965,
+          "support": 69.0
+        },
+        "Medication": {
+          "precision": 0.8431372549019608,
+          "recall": 1.0,
+          "f1-score": 0.9148936170212766,
+          "support": 129.0
+        },
+        "MedicationAdministration": {
+          "precision": 0.9111111111111111,
+          "recall": 1.0,
+          "f1-score": 0.9534883720930233,
+          "support": 41.0
+        },
+        "MedicationRequest": {
+          "precision": 0.9795918367346939,
+          "recall": 1.0,
+          "f1-score": 0.9896907216494846,
+          "support": 624.0
+        },
+        "Observation": {
+          "precision": 0.9829642248722317,
+          "recall": 0.9965457685664939,
+          "f1-score": 0.9897084048027445,
+          "support": 579.0
+        },
+        "Patient": {
+          "precision": 0.9866071428571429,
+          "recall": 1.0,
+          "f1-score": 0.9932584269662922,
+          "support": 663.0
+        },
+        "Procedure": {
+          "precision": 0.9439252336448598,
+          "recall": 1.0,
+          "f1-score": 0.9711538461538461,
+          "support": 202.0
+        },
+        "SupplyDelivery": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 60.0
+        }
+      },
+      "fallback_rate": 0.0,
+      "confident_count": 1232,
+      "total_count": 1232,
+      "confident_family_accuracy": 1.0,
+      "multi_intent": {
+        "count": 240,
+        "micro_f1": 1.0,
+        "macro_f1": 0.8,
+        "exact_subset_accuracy": 1.0
+      },
+      "ambiguous_negative_fallback_rate": 0.5625,
+      "threshold_sweep": {
+        "0.45": {
+          "fallback_rate": 0.0,
+          "confident_count": 1232,
+          "confident_accuracy": 1.0
+        },
+        "0.55": {
+          "fallback_rate": 0.0,
+          "confident_count": 1232,
+          "confident_accuracy": 1.0
+        },
+        "0.65": {
+          "fallback_rate": 0.0008116883116883189,
+          "confident_count": 1231,
+          "confident_accuracy": 1.0
+        },
+        "0.75": {
+          "fallback_rate": 0.05762987012987009,
+          "confident_count": 1161,
+          "confident_accuracy": 1.0
+        }
+      }
+    },
+    "qwen_only": {
+      "family_macro_f1": 0.9943723076127242,
+      "family_weighted_f1": 0.9943245049553958,
+      "family_accuracy": 0.9943181818181818,
+      "confusion_matrix_labels": [
+        "temporal_lab_trend",
+        "medication_allergy_check",
+        "condition_episode_join",
+        "open_clinical_summary",
+        "unindexed_option_a"
+      ],
+      "confusion_matrix": [
+        [
+          250,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          247,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          245,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          243,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          240
+        ]
+      ],
+      "family_per_class": {
+        "temporal_lab_trend": {
+          "precision": 1.0,
+          "recall": 0.9920634920634921,
+          "f1-score": 0.9960159362549801,
+          "support": 252.0
+        },
+        "medication_allergy_check": {
+          "precision": 0.9762845849802372,
+          "recall": 1.0,
+          "f1-score": 0.988,
+          "support": 247.0
+        },
+        "condition_episode_join": {
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1-score": 0.98989898989899,
+          "support": 250.0
+        },
+        "open_clinical_summary": {
+          "precision": 0.9959016393442623,
+          "recall": 1.0,
+          "f1-score": 0.997946611909651,
+          "support": 243.0
+        },
+        "unindexed_option_a": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        }
+      },
+      "resource_micro_f1": 0.9649179272610235,
+      "resource_macro_f1": 0.9660622623799734,
+      "resource_macro_recall": 0.9899163688060097,
+      "resource_exact_subset_accuracy": 0.8224734042553191,
+      "resource_per_type": {
+        "AllergyIntolerance": {
+          "precision": 0.9713656387665198,
+          "recall": 1.0,
+          "f1-score": 0.9854748603351955,
+          "support": 441.0
+        },
+        "CarePlan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 135.0
+        },
+        "CareTeam": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "Condition": {
+          "precision": 0.9446640316205533,
+          "recall": 0.9937629937629938,
+          "f1-score": 0.9685916919959473,
+          "support": 481.0
+        },
+        "Device": {
+          "precision": 0.8863636363636364,
+          "recall": 0.9873417721518988,
+          "f1-score": 0.9341317365269461,
+          "support": 79.0
+        },
+        "DiagnosticReport": {
+          "precision": 0.9917355371900827,
+          "recall": 0.9523809523809523,
+          "f1-score": 0.97165991902834,
+          "support": 126.0
+        },
+        "DocumentReference": {
+          "precision": 0.9285714285714286,
+          "recall": 0.968944099378882,
+          "f1-score": 0.9483282674772037,
+          "support": 161.0
+        },
+        "Encounter": {
+          "precision": 0.8558692421991084,
+          "recall": 0.9616026711185309,
+          "f1-score": 0.9056603773584906,
+          "support": 599.0
+        },
+        "ImagingStudy": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 80.0
+        },
+        "Immunization": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 69.0
+        },
+        "Medication": {
+          "precision": 0.8888888888888888,
+          "recall": 0.9922480620155039,
+          "f1-score": 0.9377289377289377,
+          "support": 129.0
+        },
+        "MedicationAdministration": {
+          "precision": 0.8723404255319149,
+          "recall": 1.0,
+          "f1-score": 0.9318181818181818,
+          "support": 41.0
+        },
+        "MedicationRequest": {
+          "precision": 0.9522342064714946,
+          "recall": 0.9903846153846154,
+          "f1-score": 0.9709347996857817,
+          "support": 624.0
+        },
+        "Observation": {
+          "precision": 0.9813242784380306,
+          "recall": 0.998272884283247,
+          "f1-score": 0.9897260273972602,
+          "support": 579.0
+        },
+        "Patient": {
+          "precision": 0.9692532942898975,
+          "recall": 0.9984917043740573,
+          "f1-score": 0.9836552748885586,
+          "support": 663.0
+        },
+        "Procedure": {
+          "precision": 0.8844444444444445,
+          "recall": 0.9851485148514851,
+          "f1-score": 0.9320843091334895,
+          "support": 202.0
+        },
+        "SupplyDelivery": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 60.0
+        }
+      },
+      "fallback_rate": 0.012987012987012988,
+      "confident_count": 1216,
+      "total_count": 1232,
+      "confident_family_accuracy": 0.9958881578947368,
+      "multi_intent": {
+        "count": 240,
+        "micro_f1": 0.9955237242614146,
+        "macro_f1": 0.7887449961802903,
+        "exact_subset_accuracy": 0.9791666666666666
+      },
+      "ambiguous_negative_fallback_rate": 0.875,
+      "threshold_sweep": {
+        "0.45": {
+          "fallback_rate": 0.0040584415584415945,
+          "confident_count": 1227,
+          "confident_accuracy": 0.9951100244498777
+        },
+        "0.55": {
+          "fallback_rate": 0.012987012987012991,
+          "confident_count": 1216,
+          "confident_accuracy": 0.9958881578947368
+        },
+        "0.65": {
+          "fallback_rate": 0.022727272727272707,
+          "confident_count": 1204,
+          "confident_accuracy": 0.9958471760797342
+        },
+        "0.75": {
+          "fallback_rate": 0.051136363636363646,
+          "confident_count": 1169,
+          "confident_accuracy": 0.9965782720273738
+        }
+      }
+    },
+    "hybrid": {
+      "family_macro_f1": 0.9975855130784709,
+      "family_weighted_f1": 0.997564935064935,
+      "family_accuracy": 0.997564935064935,
+      "confusion_matrix_labels": [
+        "temporal_lab_trend",
+        "medication_allergy_check",
+        "condition_episode_join",
+        "open_clinical_summary",
+        "unindexed_option_a"
+      ],
+      "confusion_matrix": [
+        [
+          252,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          247,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          247,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          243,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          240
+        ]
+      ],
+      "family_per_class": {
+        "temporal_lab_trend": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 252.0
+        },
+        "medication_allergy_check": {
+          "precision": 0.988,
+          "recall": 1.0,
+          "f1-score": 0.993963782696177,
+          "support": 247.0
+        },
+        "condition_episode_join": {
+          "precision": 1.0,
+          "recall": 0.988,
+          "f1-score": 0.993963782696177,
+          "support": 250.0
+        },
+        "open_clinical_summary": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 243.0
+        },
+        "unindexed_option_a": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 240.0
+        }
+      },
+      "resource_micro_f1": 0.9834361805781098,
+      "resource_macro_f1": 0.9812029483441911,
+      "resource_macro_recall": 0.998938032453096,
+      "resource_exact_subset_accuracy": 0.9095744680851063,
+      "resource_per_type": {
+        "AllergyIntolerance": {
+          "precision": 0.98,
+          "recall": 1.0,
+          "f1-score": 0.98989898989899,
+          "support": 441.0
+        },
+        "CarePlan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 135.0
+        },
+        "CareTeam": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "Condition": {
+          "precision": 0.9795918367346939,
+          "recall": 0.997920997920998,
+          "f1-score": 0.9886714727085479,
+          "support": 481.0
+        },
+        "Device": {
+          "precision": 0.9080459770114943,
+          "recall": 1.0,
+          "f1-score": 0.9518072289156626,
+          "support": 79.0
+        },
+        "DiagnosticReport": {
+          "precision": 0.9921259842519685,
+          "recall": 1.0,
+          "f1-score": 0.9960474308300395,
+          "support": 126.0
+        },
+        "DocumentReference": {
+          "precision": 0.9938271604938271,
+          "recall": 1.0,
+          "f1-score": 0.9969040247678018,
+          "support": 161.0
+        },
+        "Encounter": {
+          "precision": 0.9074355083459787,
+          "recall": 0.998330550918197,
+          "f1-score": 0.9507154213036566,
+          "support": 599.0
+        },
+        "ImagingStudy": {
+          "precision": 0.963855421686747,
+          "recall": 1.0,
+          "f1-score": 0.9815950920245399,
+          "support": 80.0
+        },
+        "Immunization": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 69.0
+        },
+        "Medication": {
+          "precision": 0.8827586206896552,
+          "recall": 0.9922480620155039,
+          "f1-score": 0.9343065693430657,
+          "support": 129.0
+        },
+        "MedicationAdministration": {
+          "precision": 0.9318181818181818,
+          "recall": 1.0,
+          "f1-score": 0.9647058823529412,
+          "support": 41.0
+        },
+        "MedicationRequest": {
+          "precision": 0.9920382165605095,
+          "recall": 0.9983974358974359,
+          "f1-score": 0.9952076677316294,
+          "support": 624.0
+        },
+        "Observation": {
+          "precision": 0.9863713798977853,
+          "recall": 1.0,
+          "f1-score": 0.9931389365351629,
+          "support": 579.0
+        },
+        "Patient": {
+          "precision": 0.9910313901345291,
+          "recall": 1.0,
+          "f1-score": 0.9954954954954955,
+          "support": 663.0
+        },
+        "Procedure": {
+          "precision": 0.9392523364485982,
+          "recall": 0.995049504950495,
+          "f1-score": 0.9663461538461539,
+          "support": 202.0
+        },
+        "SupplyDelivery": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 60.0
+        }
+      },
+      "fallback_rate": 0.0016233766233766235,
+      "confident_count": 1230,
+      "total_count": 1232,
+      "confident_family_accuracy": 0.9975609756097561,
+      "multi_intent": {
+        "count": 240,
+        "micro_f1": 1.0,
+        "macro_f1": 0.8,
+        "exact_subset_accuracy": 1.0
+      },
+      "ambiguous_negative_fallback_rate": 0.90625,
+      "threshold_sweep": {
+        "0.45": {
+          "fallback_rate": 0.0008116883116883189,
+          "confident_count": 1231,
+          "confident_accuracy": 0.9975629569455727
+        },
+        "0.55": {
+          "fallback_rate": 0.0016233766233766378,
+          "confident_count": 1230,
+          "confident_accuracy": 0.9975609756097561
+        },
+        "0.65": {
+          "fallback_rate": 0.004870129870129913,
+          "confident_count": 1226,
+          "confident_accuracy": 0.9975530179445351
+        },
+        "0.75": {
+          "fallback_rate": 0.024350649350649345,
+          "confident_count": 1202,
+          "confident_accuracy": 0.997504159733777
+        }
+      }
+    }
+  },
+  "out_of_template_paraphrases": {
+    "family_macro_f1": 1.0,
+    "family_weighted_f1": 1.0,
+    "family_accuracy": 1.0,
+    "confusion_matrix_labels": [
+      "temporal_lab_trend",
+      "medication_allergy_check",
+      "condition_episode_join",
+      "open_clinical_summary",
+      "unindexed_option_a"
+    ],
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "family_per_class": {
+      "temporal_lab_trend": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "medication_allergy_check": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "condition_episode_join": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "open_clinical_summary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "unindexed_option_a": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      }
+    },
+    "resource_micro_f1": 0.8306010928961749,
+    "resource_macro_f1": 0.8618283677107206,
+    "resource_macro_recall": 0.9101731601731602,
+    "resource_exact_subset_accuracy": 0.36666666666666664,
+    "resource_per_type": {
+      "AllergyIntolerance": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.8333333333333334,
+        "support": 7.0
+      },
+      "CarePlan": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "CareTeam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Condition": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Device": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "DiagnosticReport": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "DocumentReference": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "Encounter": {
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8,
+        "support": 14.0
+      },
+      "ImagingStudy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Immunization": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "Medication": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "MedicationAdministration": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "MedicationRequest": {
+        "precision": 0.8181818181818182,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.8181818181818182,
+        "support": 11.0
+      },
+      "Observation": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1-score": 0.8333333333333334,
+        "support": 10.0
+      },
+      "Patient": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 12.0
+      },
+      "Procedure": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "SupplyDelivery": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      }
+    },
+    "fallback_rate": 0.0,
+    "confident_count": 30,
+    "total_count": 30,
+    "confident_family_accuracy": 1.0
+  },
+  "multi_intent_probes": {
+    "count": 6,
+    "micro_f1": 1.0,
+    "macro_f1": 0.8,
+    "exact_subset_accuracy": 1.0,
+    "cases": [
+      {
+        "question": "Show creatinine trend, check penicillin allergy, and list recent claims",
+        "expected_families": [
+          "temporal_lab_trend",
+          "medication_allergy_check",
+          "unindexed_option_a"
+        ],
+        "predicted_families": [
+          "medication_allergy_check",
+          "temporal_lab_trend",
+          "unindexed_option_a"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.9052066793048259,
+          "medication_allergy_check": 0.9914871218160396,
+          "condition_episode_join": 0.0025182275031861135,
+          "open_clinical_summary": 5.607410961312598e-05,
+          "unindexed_option_a": 0.6949212787501104
+        },
+        "is_multi_intent": true
+      },
+      {
+        "question": "Compare earliest and latest HbA1c values and check active metformin prescriptions",
+        "expected_families": [
+          "temporal_lab_trend",
+          "medication_allergy_check"
+        ],
+        "predicted_families": [
+          "temporal_lab_trend",
+          "medication_allergy_check"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.984911930940234,
+          "medication_allergy_check": 0.4305063033335667,
+          "condition_episode_join": 0.006439525528297005,
+          "open_clinical_summary": 0.00013922726373838024,
+          "unindexed_option_a": 0.004933564154374979
+        },
+        "is_multi_intent": true
+      },
+      {
+        "question": "Check sulfa allergy status and summarize ExplanationOfBenefit billing claims",
+        "expected_families": [
+          "medication_allergy_check",
+          "unindexed_option_a"
+        ],
+        "predicted_families": [
+          "unindexed_option_a",
+          "medication_allergy_check"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.00025922833055587083,
+          "medication_allergy_check": 0.930921752009278,
+          "condition_episode_join": 0.001188713115170012,
+          "open_clinical_summary": 9.266618514115895e-05,
+          "unindexed_option_a": 0.9999769304289489
+        },
+        "is_multi_intent": true
+      },
+      {
+        "question": "Trace diabetes encounters and procedures alongside active medications and allergies",
+        "expected_families": [
+          "condition_episode_join",
+          "medication_allergy_check"
+        ],
+        "predicted_families": [
+          "medication_allergy_check",
+          "condition_episode_join"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.0002839732687980991,
+          "medication_allergy_check": 0.8264306314651672,
+          "condition_episode_join": 0.8218365388326796,
+          "open_clinical_summary": 0.0590943431685721,
+          "unindexed_option_a": 0.0013042182286116938
+        },
+        "is_multi_intent": true
+      },
+      {
+        "question": "Track LDL cholesterol delta from baseline to latest and inspect recent hospital Claim totals",
+        "expected_families": [
+          "temporal_lab_trend",
+          "unindexed_option_a"
+        ],
+        "predicted_families": [
+          "temporal_lab_trend",
+          "unindexed_option_a"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.9986404020474232,
+          "medication_allergy_check": 0.05429665289214102,
+          "condition_episode_join": 0.0005833595374793063,
+          "open_clinical_summary": 1.4897039171525396e-05,
+          "unindexed_option_a": 0.9852269250899136
+        },
+        "is_multi_intent": true
+      },
+      {
+        "question": "Check baseline vs latest eGFR, screen ibuprofen allergy, and review recent insurance claims",
+        "expected_families": [
+          "temporal_lab_trend",
+          "medication_allergy_check",
+          "unindexed_option_a"
+        ],
+        "predicted_families": [
+          "unindexed_option_a",
+          "medication_allergy_check",
+          "temporal_lab_trend"
+        ],
+        "family_probabilities": {
+          "temporal_lab_trend": 0.9005120124425129,
+          "medication_allergy_check": 0.965574583415728,
+          "condition_episode_join": 0.0007493815865512236,
+          "open_clinical_summary": 0.0004735610712884531,
+          "unindexed_option_a": 0.9939969120646213
+        },
+        "is_multi_intent": true
+      }
+    ]
+  },
+  "ambiguity_probes": {
+    "count": 10,
+    "fallback_count": 8,
+    "fallback_rate": 0.8,
+    "mean_family_confidence": 0.2993511006784694,
+    "max_family_confidence": 0.8663285869678671,
+    "cases": [
+      {
+        "question": "Anything I should worry about?",
+        "predicted_family": "open_clinical_summary",
+        "predicted_families": [],
+        "family_confidence": 0.25194764448045887,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Check the chart",
+        "predicted_family": "open_clinical_summary",
+        "predicted_families": [
+          "open_clinical_summary"
+        ],
+        "family_confidence": 0.8663285869678671,
+        "fallback_to_hybrid": false,
+        "fallback_reason": null
+      },
+      {
+        "question": "What about last Tuesday?",
+        "predicted_family": "temporal_lab_trend",
+        "predicted_families": [],
+        "family_confidence": 0.07083309090694714,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Show everything",
+        "predicted_family": "unindexed_option_a",
+        "predicted_families": [],
+        "family_confidence": 0.06821123359513313,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Anything unusual I should notice?",
+        "predicted_family": "temporal_lab_trend",
+        "predicted_families": [],
+        "family_confidence": 0.19763373528330672,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Status update?",
+        "predicted_family": "medication_allergy_check",
+        "predicted_families": [],
+        "family_confidence": 0.049385075915575484,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Can you check the latest stuff?",
+        "predicted_family": "temporal_lab_trend",
+        "predicted_families": [],
+        "family_confidence": 0.34657848025712257,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Is this normal?",
+        "predicted_family": "temporal_lab_trend",
+        "predicted_families": [
+          "temporal_lab_trend"
+        ],
+        "family_confidence": 0.6463565612217392,
+        "fallback_to_hybrid": false,
+        "fallback_reason": null
+      },
+      {
+        "question": "Check entry details",
+        "predicted_family": "unindexed_option_a",
+        "predicted_families": [
+          "unindexed_option_a"
+        ],
+        "family_confidence": 0.459873659961522,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      },
+      {
+        "question": "Look closer at that",
+        "predicted_family": "condition_episode_join",
+        "predicted_families": [],
+        "family_confidence": 0.03636293819502134,
+        "fallback_to_hybrid": true,
+        "fallback_reason": "low_family_confidence"
+      }
+    ]
+  },
+  "latency_ms": {
+    "runs": 500,
+    "mean_ms": 0.18082812894135714,
+    "median_ms": 0.17802114598453045,
+    "p95_ms": 0.19579194486141205,
+    "max_ms": 0.2921666018664837
+  },
+  "artifact": {
+    "schema": "system1-router-v2",
+    "artifact_path": "data/router/system1_router.joblib",
+    "artifact_sha256": "64fc8b3f55044808be191f93ffb944844db6645f9fc52ce99cc3e22afe4dc3cc",
+    "feature_mode": "hybrid",
+    "query_families": [
+      "temporal_lab_trend",
+      "medication_allergy_check",
+      "condition_episode_join",
+      "open_clinical_summary",
+      "unindexed_option_a"
+    ],
+    "resource_types": [
+      "AllergyIntolerance",
+      "CarePlan",
+      "CareTeam",
+      "Condition",
+      "Device",
+      "DiagnosticReport",
+      "DocumentReference",
+      "Encounter",
+      "ImagingStudy",
+      "Immunization",
+      "Medication",
+      "MedicationAdministration",
+      "MedicationRequest",
+      "Observation",
+      "Patient",
+      "Procedure",
+      "SupplyDelivery"
+    ],
+    "family_threshold": 0.55,
+    "multi_family_threshold": 0.35,
+    "resource_threshold": 0.4,
+    "calibration_cv": 3,
+    "dense_weight": 1.2,
+    "tfidf_weight": 0.75,
+    "C": 2.0,
+    "versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.2.6",
+      "joblib": "1.6.0"
+    },
+    "metadata": {
+      "dataset_summary": {
+        "total_examples": 1504,
+        "single_intent_examples": 1232,
+        "multi_intent_examples": 240,
+        "ambiguous_negative_examples": 32,
+        "unique_dev_patients": 80,
+        "sources": {
+          "dev_generated": 1472,
+          "dev_reviewed": 32
+        },
+        "family_counts": {
+          "temporal_lab_trend": 440,
+          "medication_allergy_check": 459,
+          "condition_episode_join": 272,
+          "open_clinical_summary": 243,
+          "unindexed_option_a": 378
+        },
+        "resource_positive_counts": {
+          "AllergyIntolerance": 441,
+          "CarePlan": 135,
+          "CareTeam": 78,
+          "Condition": 481,
+          "Device": 79,
+          "DiagnosticReport": 126,
+          "DocumentReference": 161,
+          "Encounter": 599,
+          "ImagingStudy": 80,
+          "Immunization": 69,
+          "Medication": 129,
+          "MedicationAdministration": 41,
+          "MedicationRequest": 624,
+          "Observation": 579,
+          "Patient": 663,
+          "Procedure": 202,
+          "SupplyDelivery": 60
+        }
+      },
+      "cv_hybrid_family_macro_f1": 0.9975855130784709,
+      "cv_hybrid_resource_micro_f1": 0.9834361805781098,
+      "cv_hybrid_multi_intent_micro_f1": 1.0
+    }
+  }
+}

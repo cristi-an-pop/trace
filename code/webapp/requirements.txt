@@ -1,0 +1,3 @@
+# Optional orchestration dependency for webapp/ only.
+# Keeps root requirements.txt and pinned seminar6-runtime-v9 hashes untouched.
+langgraph==1.2.24

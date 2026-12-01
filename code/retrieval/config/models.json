@@ -1,0 +1,55 @@
+{
+  "status": "selected_for_experiments_not_yet_benchmarked",
+  "verified_date": "2026-11-14",
+  "dense_retriever": {
+    "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "tokenizer": "same_repo_and_revision",
+    "pooling": "last_nonpadding_token",
+    "normalize": true,
+    "dimensions": 1024,
+    "query_instruction": "Given a clinical question, retrieve patient-record evidence relevant to answering it, including relevant conflicting findings.",
+    "query_format": "Instruct: {instruction}\nQuery:{question}",
+    "document_instruction": null,
+    "paper_link": "STEP-CTS uses Qwen3-Embedding-8B; 0.6B is our resource-conscious adaptation, not a replication."
+  },
+  "paper_matched_retriever_baseline": {
+    "repo_id": "sentence-transformers/multi-qa-mpnet-base-cos-v1",
+    "revision": "d51b22a1dfa8184e9258074e56e2875e50612dca",
+    "tokenizer": "same_repo_and_revision",
+    "pooling": "attention_masked_mean",
+    "normalize": true,
+    "dimensions": 768,
+    "paper_link": "RAPTOR names this exact embedding checkpoint."
+  },
+  "primary_generation_target": {
+    "repo_id": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "enable_thinking": false,
+    "backend": "not_selected",
+    "paper_link": "MedEventGraph-RAG uses Qwen3-8B for parsing/control, not its final assessor. Summary generation is our adaptation."
+  },
+  "token_budgets": {
+    "primary_tokenizer_repo_id": "Qwen/Qwen3-8B",
+    "primary_tokenizer_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "evidence_pack_budgets": [1024, 2048, 4096, 8192],
+    "reference_encoding": "cl100k_base",
+    "reference_package": "tiktoken==0.12.0",
+    "policy": "Measure serialized evidence packs including evidence IDs. Separately count the full chat-template prompt and reserve output tokens. Use each deployed generator's tokenizer/template for final admission checks."
+  },
+  "later_cross_family_generation_target": {
+    "repo_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "gated": true,
+    "status": "deferred_pending_access_and_backend",
+    "paper_link": "GraphRAG reasoning-bottleneck paper evaluates the Llama-3.1-8B family."
+  },
+  "optional_biomedical_retrieval_ablation": {
+    "query_repo_id": "ncbi/MedCPT-Query-Encoder",
+    "query_revision": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+    "document_repo_id": "ncbi/MedCPT-Article-Encoder",
+    "document_revision": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+    "status": "deferred",
+    "reason": "Biomedical query/article retrieval, not directly validated for normalized patient events; additional reference outside original shortlist."
+  }
+}

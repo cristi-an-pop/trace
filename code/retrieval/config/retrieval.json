@@ -1,0 +1,18 @@
+{
+  "schema": "retrieval-experiment-v1",
+  "split_seed": "chartweave-patient-split-v1",
+  "development_patients": 80,
+  "evaluation_patients": 32,
+  "encoder_max_tokens": {"mpnet": 512, "qwen": 512},
+  "mpnet_runtime_limit_source": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-cos-v1/blob/d51b22a1dfa8184e9258074e56e2875e50612dca/sentence_bert_config.json",
+  "qwen_limit_policy": "Experimental 512-token input cap for shared short evidence units; not the model's maximum context window.",
+  "batch_size": 4,
+  "device": "mps",
+  "dtype": "float32",
+  "bm25": {"k1": 1.5, "b": 0.75},
+  "hybrid_rrf_k": 60,
+  "resource_score": "maximum fragment score",
+  "packing": "ranked whole-resource groups, skip groups that do not fit; never partially credit a resource",
+  "review_policy": "Latest current-version accept reviews with identical evidence lists and no flags enter the accepted-development aggregate. Others are diagnostic only. No auto-adjudication of corrections or disagreements.",
+  "output_reserve_tokens": 1024
+}

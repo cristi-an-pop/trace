@@ -1,0 +1,48 @@
+{
+  "status": "assistant_proposed_not_human_reviewed",
+  "split": "development_only",
+  "source_case": "experiments/stanley-creatinine.json",
+  "scope": "Five narrowly scoped tasks on an already inspected patient; not a held-out evaluation set or the final three clinical question families.",
+  "cards": [
+    {
+      "id": "stanley-creatinine-endpoints",
+      "question": "Among final exact-quantity blood creatinine observations (LOINC 38483-4) in this snapshot, what are the earliest and latest recorded values?",
+      "candidate_answer": "1.27 mg/dL on 2016-12-25 and 2.6491 mg/dL on 2026-01-23; latest minus earliest is 1.3791 mg/dL. This is not a monotonic-trend or diagnostic claim.",
+      "direct_evidence_entries": [53, 559],
+      "selection_scope_entries": [53, 103, 169, 192, 260, 302, 333, 363, 405, 473, 512, 559],
+      "review_note": "Check all matching observations to confirm endpoint completeness, not only the two proposed citations."
+    },
+    {
+      "id": "stanley-creatinine-discrepancy",
+      "question": "What blood creatinine values (LOINC 38483-4) are recorded at 2021-01-03T16:12:51+00:00? Do they agree?",
+      "candidate_answer": "Two final observations record 2.5828 and 1.33 mg/dL at that time in the same encounter. Retain both; the record alone does not reconcile them.",
+      "direct_evidence_entries": [169, 192],
+      "selection_scope_entries": [53, 103, 169, 192, 260, 302, 333, 363, 405, 473, 512, 559],
+      "review_note": "Check exact time, concept, unit, subject and encounter. Same timestamp is not proof of an erroneous duplicate."
+    },
+    {
+      "id": "stanley-hba1c-endpoints",
+      "question": "Among final HbA1c observations (LOINC 4548-4) in this snapshot, what are the earliest and latest recorded percentages?",
+      "candidate_answer": "6.17% on 2016-12-25 and 6.35% on 2025-12-21, a difference of +0.18 percentage points. Do not call this a relative 0.18% increase or infer a diagnosis.",
+      "direct_evidence_entries": [43, 502],
+      "selection_scope_entries": [43, 93, 162, 292, 395, 502],
+      "review_note": "Check that intermediate HbA1c observations do not change the endpoint selection."
+    },
+    {
+      "id": "stanley-active-orders",
+      "question": "Which MedicationRequest resources have status active in this export snapshot, and what medication and authored date do they record?",
+      "candidate_answer": "One active request: Simvastatin 10 MG Oral Tablet (RxNorm 314231), authored 2026-01-23T16:12:51+00:00. This describes order status, not verified current medication use.",
+      "direct_evidence_entries": [577],
+      "selection_scope_entries": [236, 278, 351, 381, 461, 491, 577],
+      "review_note": "Review all seven orders, including the medicationReference at entry 461. Do not infer actual administration or discontinuation dates from completed status."
+    },
+    {
+      "id": "stanley-encounter-scope",
+      "question": "Which encounter is explicitly referenced by the blood creatinine observation at entry 559, and what class and period does it record?",
+      "candidate_answer": "Encounter entry 556: class AMB, status finished, period 2026-01-23T16:12:51+00:00 to 2026-01-23T16:27:51+00:00. The link establishes recorded encounter membership, not causality.",
+      "direct_evidence_entries": [559, 556],
+      "selection_scope_entries": [559, 556],
+      "review_note": "Resolve the observation encounter reference against the encounter fullUrl; check both subjects."
+    }
+  ]
+}

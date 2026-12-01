@@ -1,0 +1,98 @@
+{
+  "id": "1794756112764",
+  "choices": [
+    {
+      "finish_reason": "end_turn",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "**Portkey** can mean a few things:\n\n- **In AI and software:** Portkey is an AI gateway platform that helps applications connect to different language-model providers. It offers tools for routing requests, monitoring usage, handling failures, and applying guardrails.\n- **In *Harry Potter*:** a portkey is a bewitched object that transports anyone who touches it to a set location.\n\nIf you mean the AI platform, I can explain how it works or how it compares with alternatives.",
+        "role": "assistant",
+        "function_call": null,
+        "tool_calls": null,
+        "refusal": null,
+        "audio": null,
+        "content_blocks": [
+          {
+            "type": "redacted_thinking",
+            "data": "cnNuX2V5SmhiR2NpT2lKRlV6STFOaUlzSW5SNWNDSTZJbUZ5WTJncmFuZHpJaXdpY0hKdlptbHNaU0k2SW1GeVkyZ3RNU0lzSW1semN5STZJbUYzY3lJc0ltdHBaQ0k2SWxBMVptUjVXa3hpT0RkcFZXcHliVzR4YTFoNVJIUkZPV05HWTJoZkxWZENPVzVNYjBGbmVtcFBZM01pTENKalpYSjBhV1pwWTJGMFpTSTZJbVY1U21oaVIyTnBUMmxLUmxWNlNURk9hVWx6U1c1U05XTkRTVFpKYlVaNVdUSm5kR015Ykc1aWJWWjVTekp3TTJONVNYTkpia0o1WWpKYWNHSkhWV2xQYVVwb1kyMU9iMHhVUldsTVEwcHdZek5OYVU5cFNtaGtNMDFwVEVOS2NtRlhVV2xQYVVwelkwTXhibEV5TlVkVmVtaDBVekIwV1ZNelVqWldiVEZQWTJwb2FGZFdiREJqTVVJeVQxZFdRazFyVVRCVldHaFJXbnBDYTJNeU1EUkpiakF1WlhsS2NXUXljMmxQYm5OcFlUTlNOVWxxYjJsU1ZVMXBURU5LYW1OdVdXbFBhVXBSVEZSSk1VNXBTWE5KYm1kcFQybEtjbEZYT1VSUk0yaHNUbGhXU0dOWVkzUlZXRXBSVFcxemVsZEZlRmxaTW1SVFlXcGtOVlJ1Um1GV2JFNUVVa2hCTlZKc2FFTlVVekZPU1dsM2FXVlRTVFpKYkZwdFdXcFdXbFJxWkhWYWJHUTJVbFZTU1ZaWGMzUk5SMVYzWTBVMU1XUkdWa2hOTVU1VlQxaE9VMVZVU25kUFJFNU1VakZHYTJFd2EybE1RMG94WXpKVmFVOXBTbnBoVjJOcFRFTkthR0pIWTJsUGFVcEdWWHBKTVU1cFNYTkpiWFJ3V2tOSk5rbHNRVEZhYlZJMVYydDRhVTlFWkhCV1YzQjVZbGMwZUdFeGFEVlNTRkpHVDFkT1Ixa3lhR1pNVm1SRFQxYzFUV0l3Um01bGJYQlFXVE5OYVdaVGQybGpTRXAyWkcxc2ExcFlTbnBKYW5CaVNXMDVhR0ZUU21STVEwb3pZMjFzTUZwV09XMWpiVGwwU1dwdmVFNTZhekJPYW1zeFRXcFJlVXhEU2pOamJXd3dXbFk1TVdKdVVuQmlRMGsyVFZSak5VNUVZelJOVkZrd1RXbDNhV050Vm1oYVJqa3hZbTVTY0dKRFNUWk5WR2MwVDFSak1FMUVaM2ROU0RBdU5YWlNTbWxMTFZoMVlURlFSRzh6Vm1WNGRUZGZORVpvVlY5aGJYVlZjbTVDWXpOMGJUaGlXSEpDVkc5cFVtTTVjbGhDV0U1eWF6SmtaemxNWm1FMmJsRjNPR0p1V0ZoSk5WTndhMFozZEhkNk9URldhM2NpTENKcGMzTmZiV1YwWVNJNmV5SnliM1YwYVc1bklqb2lTVUZFT0NKOWZRLmV5SndjbTkwWldOMFpXUWlPaUpsZVVwcFkyMUdkVmt5YUdaaFYxRnBUMmxLVUdJeWJGSlZNMXB1VFRGU00yRXdNWFZSYlZZMFdtdFdTVTE1TVVKSmFYZHBZekpHYzJSRFNUWkphbU13WW1wc2VXVkdPVTFSYm1NMFRqRkZORkZXVm5GVk1sWjZWbTFPTUZsdVpIcGtiVkpLVEZSQ1QxRXlVbVpqTTBKelltMU9XazVyVldsTVEwcHFZakkxTUZwWE5UQllNalYyWW0xT2JFbHFiMmxOVldoc1pXeHZNV1F3YUhsa1YxSlZVeko0ZUZwcFNYTkpia3BzV1RKc2QyRlhWblZrU0UxcFQyeDBOMGx1UW5OWldGSnRZak5LZEVscWIybFpXR1I2U1dsM2FXRXliR3RKYW05cFZHdFNSMUZyV25OaFJVcHNZbGN3ZWs5RE1XMVVla0pKVlVoS1JXUXdjM1JPVkZaTlpXdFdVazVYVm5CVk0wWjZWVVphVEdKRlVrVmhlVWx6U1cxV2RWa3pTalZqU0ZKc1drWTVhV050Um5WWk1tZHBUMmxLVEZJeWJFWmpiVkp2VkRGR2VtSlZWakZpUldScVpXdHNkVlJHYkhSWlZUbFpVbXhLV21ORk1VcFRSRXBtWTBWT2FsZEZNVXBUUkdoeFRrUldWbVZJWkZoUlZsSkxZakZTV2xGck5UQmlXR3hzWVZSV2VGZEdielJrVnpoNFVXcENjR05GU2xoWmJUVTFWVEI0V1dSc2NHOVRSbkJLVjJ4bk5GbDZXazFSTVZaRFdXMVNlbFZYYURWT2FscE5UakZHVGxZemNFeFhSemx2WkcwMGRFNUZUbmxsV0c5NlVsZFdTMlJZYURWYVdFVXhVbGhXY1dONlNuVk5NMEpTVFVWM2RHTlhXVEZUYkVZMVdEQlpNazVFWkVwWk1teE9VV3BTVTFScVp6UllNVTVJVDFoR2JsSXdWbWhqUkVJelVWVnpNV0Y2VW1wUk1sbDBWRlpTUlV4VmNGTmhWRVp6VTBoR2MxSlVhSHBOUjFwRFkyMVNVRTFZVlRSVFNFWnBZakZDYTJWWVJsSmFSV2gyWTIxd2NsZFdTbWhUUmxaaFdWZFNTbUpJYkdwUFZFcEpVVlpDYWxSVlpEVmlibEY2VGtWR1dGZEdTbGxSYW1kMFUwVTFiVlpXUmtoamEyaDNaV3R3VTFSdVZuRlNSMmhNVGpKS1ZVOVZkREppU0U1d1pWUnNTMkZWT1c5VGJUbFBVbGRvVVdGdFdsWlhSbHAwVWtWSmQySXpRa2RsYTNCNFdWWkdjR1J0TVVSaVJWWjZWakpHYkZZelFUQlZhMnhOVXpKc1dWWldTbUZTYlVwU1lVVldVV0ZWVlRCa1ZGcFpZMVpzVG1Kc1VsaGFNbWh4VVd4Qk1GUkZOVEZsVjBVelpWY3hUMlZwTVhkT1JUQjVVMGhvZDFKdFpHeGtNRXBaVVd0d1JXVnJiSFZWYkRrd1QxZHZNMDVVWXpCT1JXeDJUa2QwYWsxdE1URmhTR2hoWkZWT2JGRnVSbGhoYmtwMVQwWkdiR1JYZUZCV1NGSjFVV3RTU2s1dGJ6RlJibXhDVlVWYWNtRlVaSGxoUjFKSVdqQmFSbFpwTURSaVYxSnVVMWRrVEZaSVVrdGpla0pzVjBVME5HSnVRbXhYYmtFeVZFYzVTRlZJUmpCUmExSXlUMFZyZDFsc2NGUmtSa0l5VDFoT1RGbFhNRE5YUjAwd1QxVk5NR1JyT1ZOTk0xcHFaVU5LT1ZoWU1DSXNJbU5wY0dobGNuUmxlSFFpT2lKQloxZGpWVzltVm1WS05scHljamQwVkdneGFWTTNURVF4TnpkR1kxaFBTRVp2UVY5dFpVUk1ORzV6UWpkSlFtSnJOVlpCYm5RM1RFSnRZbE5QYjBWbk0wazVNMmhhV0ZrNVdXUklUUzFQYW5oeU5qTXdXbXhZVmtSbmIyaHFhV2REZGxZd1VqaFJYMEpEYmt4RVMwWTFNVU5mUlZKeFIwRTFkVVE1Y0d4bFJqZHJjMGhDTkd0QmVVVkVhVEZqV25oWFltUXpTM0ZWWVZaNFIxZHRVVTAxTmtGR1ZrVmtUbWhvUlZwWFl6WnpiV2xQZFZWTVFURjBiekJ6YjBZNFNEVm5NREJOUkZOcE1UbFdWbmxQZUVvMlduUXdlR0pqU2xnNE9VSk5XWFp2VVRVd2IwaDRPV2h0VlVwMVEwUkdUVWhUTFdWM2JrWkJXRTF2V1RjelNtTjJja1pWUjFoelozaFhkbGxITUVOeE5taHFNakZSWjBad2FqVlBWRFUxZW5sNWN6VkxNa1JxT0VrNFdtRnBjRlpFVmpaeVUzWmtZbEZtY1dsWFkyMTBjRVJ6UWpCbWVsSnFVM1pWVlV0T1N6ZDFaeTFIWW1SbVZteGlaalJ4WlVaMk5FSTJia2hKYmtJeGFtMUZlV1pJUjNSa2MwWjRiMlJtWm1ONFFVbE5aRGhyYjFWQll6TTVRakZPYzFOZmVVMWFTRkF3VG1OeVQzaEZjMUYyUm1Wc2VXUXhOMFJxYUdwR2NsWlpOVVV3VkZFd2NWQjZRVXhKU1haeE5XeFVZVGhUTVdSbVdGWjJWWGxQUTA5TlgyMXFVbVoxWDJKRGJtRXplRXhJTmxsTFJFMVdiM0JVWnkxMFNWcFdha1Z3VmpKMGVHNWphRkkzTnpSS1ZscFZWVk5PYWpJeFpubHJZakZMT1hkV1pqRTNjSGRuWVVGSlFWUXRlazlHWm5GNVZ6TXlOMjVvZDJocE4zZHZZVkUwT1Zvd2NGaFpabGRPWVhKUFVFVnRTbUV5Y2tkNFNISkdhakZaUlhOcVFqUnVRV3hyTFMxTmMzQmZTSGhtUldoVVYycHVja1p5WVZWQk1VTm5UVEJxWWpOVGJuVldTRzlsYm5oYVkyaGZXVmwyT1ZKbmFuSkhkRVJ6YWxJM2VtZDNSR2hIY1ZCeFNYbGFaalJUVTFnMmJrUnhTSEpZT1dwcGFUZHVXSGswTTJoZlVrOWFUbGsxWjFWS05rNTBaWEU0UVZOQk1UVkpPVVEwVG5oTlIyUXRWekZDYzNoSFJHbGhaMWhLYUZKMVpHOU5WVEJNV1UwNVJqRkROV2hRTTJ4U1pVaFRTRTg1Y205TVZGRnBWbVpuY1dwWk4xSlZjMk5zZUhWaFNHOXJVbU5SWTE5WVowRlZOVFJWT1hGdWVWQXdjVFl3WkhOSVVHaHRVVWhNUTBvNWVtWldlbmQyVlRoZmJHSldSMkpwYUMxQ1FWUkNSbVptTkVWak9IUXRkMlpDVVZCQ1VVcDROamw0Ykc5SVFWcG5PRFpyYW1sTFFsaEVkamRtZHpaeVdXcDNiMWxaZGpkcU4wczNVVWx4VkZkSFNFeFNSVFpSVjAxRGVsSmlOMWd0V2psNVNFazRMVUZETnpCeVRsOUpVMVJCYjJwVE5IbzFOV0pSTUVoNWEzZHVlVkpGYUdzeVZUVkZPRTQwT1hkNVNWazBRbkpvYVZGemF6VjZWRGg1VVU1SmJFZFNZMDU1WkhKWGFEZExYekpXUW5CVWVGTnFWa3h6U0d4VWQyOWpUVGhKVmpWVE0xcEdTMFpYYVU1dVpuYzBUV2cyWm1sUk1IRnpWMlIzUjBOcU4xVndOa2M1ZVd0dmRVMHhkRWgyTkVscWRXSjBWVWR1WkRsVFdVTkxSMDEwYjBGb1ZVWndka3RFYTNGaWJHUktNaTFYWWsxbVN6ZE5Ra0ZQTmtweWF6UnZkRFkxV1hkaVRqZFBWMVp0Vm5sRE4ySm1SM0V6VDB4TmMxTjVjSEZpTlRWMlJXZFZhUzEwYjJKV1gySlRla013ZFhSa1NIQmZaRXRqUldGUFkwMVViVkZKUm5rMk5tOXJUM05vUW5aSlVGTlNNRWRWTm1oRWRWVkdPSEJ2UW5CV05tNW1hRTVLVlZKRmFHaG1aa2h6WVhsT05ESmxSbGMwUlROQ2IyRkNXRlZRWjI5R1YyMHpPVFF0Ym5oZlIwdG9lVzV2UVhwcE56bHROa2xyUVdGdFJuSlhXbEZCZGw5SVFTMTZWbTVxV0cxYWJtRnRUak5NTUZBeGNUQmlZMVZMT1d3eFNWbFpTbHAyUlRScWEwZzRNR3R6VlZWNFNFUndaRFYyYUZwU1IxTk5Zek4yY1dJdGExTkhOV0Y0V0dnM1oycFFTRWx2Ymt4VFgyVnNUREl0VjNOclRUZGpXbTlIYjBsNFpFRTJUM0pXYVRoTFZERnhjekV3TXpkS1VqSmFka1l3WTFNd2VtODVjRkkyUWxkQlUxSlVjRkZpVkVoSmNtSm9ORUpCTUZoU1dUaGljRlJCTTFwR1NrNVlNMjVqYTNJeWJraFhSSGRTYTJGYWR6SXpSMDUxUzI4dGRHUnVObEJTYjFRd1ZGVTNObGRqVWxKUlRXeHdZaTFYWHpKYVJrRjVlSFpWVDJGcVZXZ3lhMFJHY2xOUlR6ZzJUekkyVW1kNE1GZFdhSGs1V214dmNXczJSR3BETTFsR2VXWnpaV1ZZYTB4Rlh5MVRkekZ6VTJvek5YWjNYMVp4UzBOdE1FVnBSRkZhY1hWbmVFRXlWa0ZZVVVoME9EY3hTVE5VVjJsMlgzVnhaMjlmV0VGamVuUm1VRmRFWDJwNVNVaGZYMnBGUjJ0RVNXOUxUMGxUWmtoMlNqWnFiRVJFV0dOaVlqTmFjRWQ2TURSQ0xWWlpiMDAxTm5OUGVWRnhORGxmUkRCcFJGQlRNRGczYW5GdWQyb3RNRXRxVWtsS1pXZGtRVFUxZG1GSVFuZHZYMnB2V0d3emNVaENYMUEyVG5WcGF6a3liMEl4TlRGNU9XTXhYMU4yTW0xSFdqUmtNVXBzYTBSUE9IWjFZM0Z5VDFaVmJtbFBNemxVZW5wS1gwUjViMHhETUhaWGJUWndRVUZ0V1ZjMWFHeElPUzA0YlRCWlZHbFdNRTU0WjNwNFNUSnVZemRSYlZvM1NYbDNiV3RHYW14Vk0yMTNibmRuTkd4Rk4xRTRNbEl4TFZWVWJHZGhhbkpPYlV3dFpVZDNkbEJRWnpFd1QyRkRYek5WT0RKVk4xRTNWbmxRVEVSRE1qUkRia3BTVVdwUU5reG9hRXM0T1hKcFlWaElZbmh3YW5OV01UUktaa0ZIUVZkWFEzWkVNM2s0TW0xYU5tVXRWRXhDV1U4NVJYRjNaRGR5YlVwaFFXczJOVEpxUlRkRk1WQm5MVVZwWjBWUE1XdHpTSFJxTFRoVVRXVnBaVXc0YkhSVlozUm1VVlI1U0Zac1ZFaExNMk52Y0doRVZGaGxVSGxpY0doeVJVNUhkbUZ4U0c1Q1owMXBOMjh3YkVkWVJUbGtUMGxPYUVaMVREUkhhbTVYUkRaRlNqQmZNM05oZFhVMFVIVk1XV0o0Ym5CVlpFTlJRV05uYUdGc1pHUnRTMHhOWVdod1FrWndkMGhOUzJOVk0wbE9ZV2wxVTNOcFgzbzNWV3hNTlhkWFoyRXRNbXRhWm05WGVVUnVjMjVDTkRaVlNEaEpSMUpRZVhsdVQxOUVNR0prZERkNVJWTk1OamhHTTFWRFFWRjFUMlE1Y0Vwck1saHlMVXhEYVdWUVQzUkphREU0V0c0dGFqQklTSE4xZG5KQmRuQllka00wVUVnMlowSXpTRVpLWkRjNFgzSkZXVk54ZFUxUlRXbFBOM2hLVTJGdFpsbEdaR2hxU1Vsd1JEWmFOVUZMWDJwV1dUaDZRVFJ2VDFoWlZHSlBNRVJxY1ZFMFJXbGhNVTFLTUdoVFkzaEhjV3hxZG5oWU5FYzNXa2xaZVRSMGFEWkNiV1ZLYm1seldUSlJRVXRYVlVGcFRITlBUMVJXWTJKWE5rdGtia1Z2YWpWbGJscDZjR3RYVFZCdlluUnhYMmhhYzNweExVWnBVMHBGWjBaV1JVVnVaMG94T1c5cWMwTjNhMkp2Y0hwc1MzTnhhMFpPUlhBd2FFSTNiSGhoY1dGSGNYTkhVRmRVYzBVMmNrNXNTVWRPY0d4b1RVOUpZM3BFTTJ0QllqTllURkJHUjFOTlJIVnJNVk4xTm1aTGJFcENTM2hOTFc5Uk9YTkxVMnd0UjJSa05USXdabE53TTE4MFJ6Uldaa2hSTWt4QlgxRnFVbEkwVlZOd2FUTlpkblpsZFRkNVprMXNjbEZMZUVKNVVXbzRiRnA1YkZZNFpIbHNWVkJ4V2xjME1ERlhWbmg1UldkMlUwNVpObHBxUmtGV016aDNjM2gyWWxGbVFrVkNibGxZWWxCdFVERkpZekJqVDFkWFJVMXpRelJpY21ZMVZXSTFibVpqV25KSE5tZzNUVXRaWXpCVVJqWndXamhGY201WFdUTjBSVzlwUjFsNWJWaDFSR05HWm10dGVEVjNNbWR1WkdSSFIwUlRlVUoxTUd0YWFXOVdiRXg0YjBzeGNubEtZVTFqVjBSR2FWQnRjakpOWjJWUVFsaHRPSFZYY25sb2VVdDJjRGxqVVZsUFlVdHdjazlHWTB0SFFUTTRNU0o5LmllcF8zTE9XbUtfM1NickhDcDkyb0FGejk0eWJJMjFSWm9pQ3U1T0dkNXdJWmdMV0Vob1hCTFFfTmlGTVV5NDRqdFJtdi1KZFRlWnBoRGxHZ3p6RDNn"
+          },
+          {
+            "type": "text",
+            "text": "**Portkey** can mean a few things:\n\n- **In AI and software:** Portkey is an AI gateway platform that helps applications connect to different language-model providers. It offers tools for routing requests, monitoring usage, handling failures, and applying guardrails.\n- **In *Harry Potter*:** a portkey is a bewitched object that transports anyone who touches it to a set location.\n\nIf you mean the AI platform, I can explain how it works or how it compares with alternatives."
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1794756112,
+  "model": "global.openai.gpt-6-luna",
+  "object": "chat.completion",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 21,
+    "completion_tokens": 203,
+    "total_tokens": 224,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "service_tier": null,
+  "provider": "bedrock",
+  "hook_results": {
+    "before_request_hooks": [
+      {
+        "verdict": true,
+        "id": "pg-org-be-76dbaf",
+        "transformed": false,
+        "checks": [
+          {
+            "data": null,
+            "verdict": true,
+            "id": "bedrock.guard",
+            "execution_time": 369,
+            "transformed": false,
+            "created_at": "2026-11-15T15:21:50.678Z",
+            "log": null,
+            "fail_on_error": false
+          }
+        ],
+        "feedback": null,
+        "execution_time": 369,
+        "async": false,
+        "type": "guardrail",
+        "created_at": "2026-11-15T15:21:50.678Z",
+        "deny": false,
+        "softDeny200": false
+      }
+    ],
+    "after_request_hooks": [
+      {
+        "verdict": true,
+        "id": "pg-org-be-6dcf4f",
+        "transformed": false,
+        "checks": [
+          {
+            "data": null,
+            "verdict": true,
+            "id": "bedrock.guard",
+            "execution_time": 302,
+            "transformed": false,
+            "created_at": "2026-11-15T15:21:52.764Z",
+            "log": null,
+            "fail_on_error": false
+          }
+        ],
+        "feedback": null,
+        "execution_time": 302,
+        "async": false,
+        "type": "guardrail",
+        "created_at": "2026-11-15T15:21:52.764Z",
+        "deny": false,
+        "softDeny200": false
+      }
+    ]
+  }
+}

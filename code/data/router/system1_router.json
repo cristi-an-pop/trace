@@ -1,0 +1,86 @@
+{
+  "schema": "system1-router-v2",
+  "artifact_path": "data/router/system1_router.joblib",
+  "artifact_sha256": "64fc8b3f55044808be191f93ffb944844db6645f9fc52ce99cc3e22afe4dc3cc",
+  "feature_mode": "hybrid",
+  "query_families": [
+    "temporal_lab_trend",
+    "medication_allergy_check",
+    "condition_episode_join",
+    "open_clinical_summary",
+    "unindexed_option_a"
+  ],
+  "resource_types": [
+    "AllergyIntolerance",
+    "CarePlan",
+    "CareTeam",
+    "Condition",
+    "Device",
+    "DiagnosticReport",
+    "DocumentReference",
+    "Encounter",
+    "ImagingStudy",
+    "Immunization",
+    "Medication",
+    "MedicationAdministration",
+    "MedicationRequest",
+    "Observation",
+    "Patient",
+    "Procedure",
+    "SupplyDelivery"
+  ],
+  "family_threshold": 0.55,
+  "multi_family_threshold": 0.35,
+  "resource_threshold": 0.4,
+  "calibration_cv": 3,
+  "dense_weight": 1.2,
+  "tfidf_weight": 0.75,
+  "C": 2.0,
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.2.6",
+    "joblib": "1.6.0"
+  },
+  "metadata": {
+    "dataset_summary": {
+      "total_examples": 1504,
+      "single_intent_examples": 1232,
+      "multi_intent_examples": 240,
+      "ambiguous_negative_examples": 32,
+      "unique_dev_patients": 80,
+      "sources": {
+        "dev_generated": 1472,
+        "dev_reviewed": 32
+      },
+      "family_counts": {
+        "temporal_lab_trend": 440,
+        "medication_allergy_check": 459,
+        "condition_episode_join": 272,
+        "open_clinical_summary": 243,
+        "unindexed_option_a": 378
+      },
+      "resource_positive_counts": {
+        "AllergyIntolerance": 441,
+        "CarePlan": 135,
+        "CareTeam": 78,
+        "Condition": 481,
+        "Device": 79,
+        "DiagnosticReport": 126,
+        "DocumentReference": 161,
+        "Encounter": 599,
+        "ImagingStudy": 80,
+        "Immunization": 69,
+        "Medication": 129,
+        "MedicationAdministration": 41,
+        "MedicationRequest": 624,
+        "Observation": 579,
+        "Patient": 663,
+        "Procedure": 202,
+        "SupplyDelivery": 60
+      }
+    },
+    "cv_hybrid_family_macro_f1": 0.9975855130784709,
+    "cv_hybrid_resource_micro_f1": 0.9834361805781098,
+    "cv_hybrid_multi_intent_micro_f1": 1.0
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "schema": "v15-verifier-false-positive-audit-v1",
+  "llm_spend_usd": 0.0,
+  "elapsed_seconds": 741.68,
+  "runtime": {
+    "runtime_schema": "seminar6-runtime-v15",
+    "runtime_manifest_sha256": "9ae3061cd1f5550f40cb474c51b37a1c36a8d7850750b8508b5528831d91ba54",
+    "pinned_file_count": 42
+  },
+  "note": "Strictly offline post-hoc diagnostic over saved seminar6-runtime-v15 Part B outputs; frozen v15 remains primary and unmodified.",
+  "dev_60_claim_zero_regression": {
+    "total_claims": 60,
+    "TP": 30,
+    "FP": 0,
+    "TN": 30,
+    "FN": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "zero_regression_passed": true
+  },
+  "global_v15_rejection_attribution": {
+    "total_v15_non_overflow_rejections": 722,
+    "rescued_false_positives_total": 128,
+    "false_positive_share_of_v15_rejections_pct": 17.73,
+    "by_bug": {
+      "bug1_cert_short_key_aliases": {
+        "count": 20,
+        "pct_of_v15_rejections": 2.77
+      },
+      "bug2_iso_clock_time_integers": {
+        "count": 37,
+        "pct_of_v15_rejections": 5.12
+      },
+      "bug3_tier3_premise_compression": {
+        "count": 71,
+        "pct_of_v15_rejections": 9.83
+      }
+    },
+    "remaining_failures_total": 594,
+    "remaining_failures_pct_of_v15_rejections": 82.27,
+    "remaining_failures_breakdown": {
+      "remaining_t3_neutral_unsupported": 213,
+      "true_t1_invalid_cert_field": 76,
+      "true_t1_invalid_pointer": 79,
+      "true_t2_polarity_conflict": 16,
+      "true_t2_ungrounded_date": 11,
+      "true_t2_ungrounded_number": 92,
+      "true_t3_contradiction": 107
+    }
+  },
+  "arms": {
+    "arm1_flat_qwen_8k": {
+      "label": "Arm 1: Flat-Qwen (8k)",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.9875,
+        "symbolic_t12_rate": 0.5687,
+        "strict_3tier_rate": 0.2313,
+        "endpoint_fact_t12": 0.0312,
+        "endpoint_fact_strict": 0.0,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.9875,
+        "after_fix1_cert_aliases_t12": 0.7063,
+        "after_fix1_plus_fix2_clock_t12": 0.7812
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.9875,
+        "symbolic_t12_rate": 0.7812,
+        "t12_no_contradiction_rate": 0.6125,
+        "strict_3tier_rate": 0.4375,
+        "endpoint_fact_t12": 0.7188,
+        "endpoint_fact_strict": 0.5312,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 0.0,
+        "symbolic_t12_pp": 21.25,
+        "strict_3tier_pp": 20.62
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 123,
+        "rescued_total": 33,
+        "rescued_pct_of_rejections": 26.8,
+        "rescued_bug1_cert_aliases": 0,
+        "rescued_bug2_clock_times": 24,
+        "rescued_bug3_nli_premise": 9,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 28,
+          "true_t1_invalid_pointer": 2,
+          "true_t2_polarity_conflict": 5,
+          "true_t2_ungrounded_date": 6,
+          "true_t2_ungrounded_number": 22,
+          "true_t3_contradiction": 27
+        }
+      }
+    },
+    "arm2_long_context_128k": {
+      "label": "Arm 2: Long-Context <=128k",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.175,
+        "symbolic_t12_rate": 0.0875,
+        "strict_3tier_rate": 0.0312,
+        "endpoint_fact_t12": 0.0,
+        "endpoint_fact_strict": 0.0,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.175,
+        "after_fix1_cert_aliases_t12": 0.1062,
+        "after_fix1_plus_fix2_clock_t12": 0.1313
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.175,
+        "symbolic_t12_rate": 0.1313,
+        "t12_no_contradiction_rate": 0.1062,
+        "strict_3tier_rate": 0.0688,
+        "endpoint_fact_t12": 0.0938,
+        "endpoint_fact_strict": 0.0625,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 0.0,
+        "symbolic_t12_pp": 4.38,
+        "strict_3tier_pp": 3.75
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 25,
+        "rescued_total": 6,
+        "rescued_pct_of_rejections": 24.0,
+        "rescued_bug1_cert_aliases": 0,
+        "rescued_bug2_clock_times": 4,
+        "rescued_bug3_nli_premise": 2,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 6,
+          "true_t1_invalid_pointer": 2,
+          "true_t2_polarity_conflict": 2,
+          "true_t2_ungrounded_number": 5,
+          "true_t3_contradiction": 4
+        }
+      }
+    },
+    "arm3_graph_no_repair": {
+      "label": "Arm 3: Graph-DSL (No Repair)",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.3625,
+        "symbolic_t12_rate": 0.2,
+        "strict_3tier_rate": 0.025,
+        "endpoint_fact_t12": 0.0312,
+        "endpoint_fact_strict": 0.0312,
+        "true_neg_t12": 0.4667,
+        "true_neg_strict": 0.0667
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.6562,
+        "after_fix1_cert_aliases_t12": 0.4125,
+        "after_fix1_plus_fix2_clock_t12": 0.55
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.6562,
+        "symbolic_t12_rate": 0.55,
+        "t12_no_contradiction_rate": 0.4437,
+        "strict_3tier_rate": 0.1437,
+        "endpoint_fact_t12": 0.1562,
+        "endpoint_fact_strict": 0.0625,
+        "true_neg_t12": 0.8,
+        "true_neg_strict": 0.3333
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 29.38,
+        "symbolic_t12_pp": 35.0,
+        "strict_3tier_pp": 11.88
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 156,
+        "rescued_total": 19,
+        "rescued_pct_of_rejections": 12.2,
+        "rescued_bug1_cert_aliases": 15,
+        "rescued_bug2_clock_times": 1,
+        "rescued_bug3_nli_premise": 3,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 48,
+          "true_t1_invalid_cert_field": 48,
+          "true_t1_invalid_pointer": 7,
+          "true_t2_polarity_conflict": 1,
+          "true_t2_ungrounded_number": 16,
+          "true_t3_contradiction": 17
+        }
+      }
+    },
+    "arm4a_full_gpt6_luna": {
+      "label": "Arm 4a: Full Graph Router (gpt-6-luna)",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.975,
+        "symbolic_t12_rate": 0.8438,
+        "strict_3tier_rate": 0.275,
+        "endpoint_fact_t12": 0.7812,
+        "endpoint_fact_strict": 0.4062,
+        "true_neg_t12": 0.9333,
+        "true_neg_strict": 0.8
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.9875,
+        "after_fix1_cert_aliases_t12": 0.85,
+        "after_fix1_plus_fix2_clock_t12": 0.8938
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.9875,
+        "symbolic_t12_rate": 0.8938,
+        "t12_no_contradiction_rate": 0.75,
+        "strict_3tier_rate": 0.5062,
+        "endpoint_fact_t12": 0.7812,
+        "endpoint_fact_strict": 0.5312,
+        "true_neg_t12": 0.9333,
+        "true_neg_strict": 0.9333
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 1.25,
+        "symbolic_t12_pp": 5.0,
+        "strict_3tier_pp": 23.12
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 116,
+        "rescued_total": 38,
+        "rescued_pct_of_rejections": 32.8,
+        "rescued_bug1_cert_aliases": 0,
+        "rescued_bug2_clock_times": 1,
+        "rescued_bug3_nli_premise": 37,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 39,
+          "true_t1_invalid_cert_field": 1,
+          "true_t1_invalid_pointer": 1,
+          "true_t2_polarity_conflict": 5,
+          "true_t2_ungrounded_date": 2,
+          "true_t2_ungrounded_number": 8,
+          "true_t3_contradiction": 22
+        }
+      }
+    },
+    "arm4b_full_qwen3_30b_a3b": {
+      "label": "Arm 4b: Full Graph Router (Qwen3-30B-A3B)",
+      "model": "qwen.qwen3-coder-30b-a3b-v1:0",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.8125,
+        "symbolic_t12_rate": 0.6937,
+        "strict_3tier_rate": 0.3187,
+        "endpoint_fact_t12": 0.375,
+        "endpoint_fact_strict": 0.3125,
+        "true_neg_t12": 1.0,
+        "true_neg_strict": 0.9333
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.8375,
+        "after_fix1_cert_aliases_t12": 0.7188,
+        "after_fix1_plus_fix2_clock_t12": 0.7188
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.8375,
+        "symbolic_t12_rate": 0.7188,
+        "t12_no_contradiction_rate": 0.6375,
+        "strict_3tier_rate": 0.375,
+        "endpoint_fact_t12": 0.375,
+        "endpoint_fact_strict": 0.25,
+        "true_neg_t12": 1.0,
+        "true_neg_strict": 0.9333
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 2.5,
+        "symbolic_t12_pp": 2.5,
+        "strict_3tier_pp": 5.62
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 109,
+        "rescued_total": 11,
+        "rescued_pct_of_rejections": 10.1,
+        "rescued_bug1_cert_aliases": 3,
+        "rescued_bug2_clock_times": 0,
+        "rescued_bug3_nli_premise": 8,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 41,
+          "true_t1_invalid_cert_field": 14,
+          "true_t1_invalid_pointer": 12,
+          "true_t2_ungrounded_date": 1,
+          "true_t2_ungrounded_number": 18,
+          "true_t3_contradiction": 12
+        }
+      }
+    },
+    "arm4c_full_nova_micro": {
+      "label": "Arm 4c: Full Graph Router (Amazon Nova Micro)",
+      "model": "eu.amazon.nova-micro-v1:0",
+      "n_tasks": 160,
+      "v15_frozen": {
+        "tier1_rate": 0.5813,
+        "symbolic_t12_rate": 0.5563,
+        "strict_3tier_rate": 0.3625,
+        "endpoint_fact_t12": 0.375,
+        "endpoint_fact_strict": 0.375,
+        "true_neg_t12": 0.8,
+        "true_neg_strict": 0.8
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.6125,
+        "after_fix1_cert_aliases_t12": 0.5813,
+        "after_fix1_plus_fix2_clock_t12": 0.5813
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.6125,
+        "symbolic_t12_rate": 0.5813,
+        "t12_no_contradiction_rate": 0.5687,
+        "strict_3tier_rate": 0.3563,
+        "endpoint_fact_t12": 0.375,
+        "endpoint_fact_strict": 0.375,
+        "true_neg_t12": 0.8,
+        "true_neg_strict": 0.8
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 3.12,
+        "symbolic_t12_pp": 2.5,
+        "strict_3tier_pp": -0.62
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 102,
+        "rescued_total": 1,
+        "rescued_pct_of_rejections": 1.0,
+        "rescued_bug1_cert_aliases": 1,
+        "rescued_bug2_clock_times": 0,
+        "rescued_bug3_nli_premise": 0,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 32,
+          "true_t1_invalid_cert_field": 13,
+          "true_t1_invalid_pointer": 49,
+          "true_t2_ungrounded_date": 2,
+          "true_t2_ungrounded_number": 3,
+          "true_t3_contradiction": 2
+        }
+      }
+    },
+    "mimic_flat_qwen_8k": {
+      "label": "MIMIC Flat-Qwen (8k)",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 60,
+      "v15_frozen": {
+        "tier1_rate": 0.8833,
+        "symbolic_t12_rate": 0.4,
+        "strict_3tier_rate": 0.1833,
+        "endpoint_fact_t12": 0.1333,
+        "endpoint_fact_strict": 0.0,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 0.9,
+        "after_fix1_cert_aliases_t12": 0.55,
+        "after_fix1_plus_fix2_clock_t12": 0.7333
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 0.9,
+        "symbolic_t12_rate": 0.7333,
+        "t12_no_contradiction_rate": 0.55,
+        "strict_3tier_rate": 0.3667,
+        "endpoint_fact_t12": 0.6,
+        "endpoint_fact_strict": 0.1333,
+        "true_neg_t12": 0.0,
+        "true_neg_strict": 0.0
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 1.67,
+        "symbolic_t12_pp": 33.33,
+        "strict_3tier_pp": 18.33
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 49,
+        "rescued_total": 11,
+        "rescued_pct_of_rejections": 22.4,
+        "rescued_bug1_cert_aliases": 1,
+        "rescued_bug2_clock_times": 6,
+        "rescued_bug3_nli_premise": 4,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 11,
+          "true_t1_invalid_pointer": 6,
+          "true_t2_polarity_conflict": 2,
+          "true_t2_ungrounded_number": 8,
+          "true_t3_contradiction": 11
+        }
+      }
+    },
+    "mimic_full_graph_8k": {
+      "label": "MIMIC Full Graph Router (8k)",
+      "model": "global.openai.gpt-6-luna",
+      "n_tasks": 60,
+      "v15_frozen": {
+        "tier1_rate": 1.0,
+        "symbolic_t12_rate": 0.7167,
+        "strict_3tier_rate": 0.3,
+        "endpoint_fact_t12": 0.8,
+        "endpoint_fact_strict": 0.4,
+        "true_neg_t12": 1.0,
+        "true_neg_strict": 1.0
+      },
+      "stepwise_symbolic_lift": {
+        "after_fix1_cert_aliases_t1": 1.0,
+        "after_fix1_cert_aliases_t12": 0.7167,
+        "after_fix1_plus_fix2_clock_t12": 0.7833
+      },
+      "posthoc_calibrated": {
+        "tier1_rate": 1.0,
+        "symbolic_t12_rate": 0.7833,
+        "t12_no_contradiction_rate": 0.5833,
+        "strict_3tier_rate": 0.45,
+        "endpoint_fact_t12": 0.8667,
+        "endpoint_fact_strict": 0.4667,
+        "true_neg_t12": 1.0,
+        "true_neg_strict": 1.0
+      },
+      "delta_calibrated_minus_v15": {
+        "tier1_pp": 0.0,
+        "symbolic_t12_pp": 6.67,
+        "strict_3tier_pp": 15.0
+      },
+      "v15_rejection_attribution": {
+        "v15_non_overflow_rejections": 42,
+        "rescued_total": 9,
+        "rescued_pct_of_rejections": 21.4,
+        "rescued_bug1_cert_aliases": 0,
+        "rescued_bug2_clock_times": 1,
+        "rescued_bug3_nli_premise": 8,
+        "remaining_true_or_unsupported_failures": {
+          "remaining_t3_neutral_unsupported": 8,
+          "true_t2_polarity_conflict": 1,
+          "true_t2_ungrounded_number": 12,
+          "true_t3_contradiction": 12
+        }
+      }
+    }
+  }
+}

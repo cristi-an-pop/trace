@@ -1,0 +1,10 @@
+{
+  "source_path": "data/synthea-sample/extracted/Stanley702_Satterfield305_d5d05a24-dcb7-6e73-aa1f-102d511fb290.json",
+  "source_sha256": "595855bfb7bdccf381ccb6e4e138612732096cf2ada93396015da276be7c0aea",
+  "query": {
+    "question": "What is the difference between the earliest and latest eligible recorded creatinine values (LOINC 38483-4) in this bundle? Retain the series and flag same-time discrepancies.",
+    "patient_full_url": "urn:uuid:d5d05a24-dcb7-6e73-aa1f-102d511fb290",
+    "system": "http://loinc.org",
+    "code": "38483-4"
+  }
+}

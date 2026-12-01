@@ -1,0 +1,5 @@
+{
+  "split_seed": "chartweave-patient-split-v1",
+  "development_patients": 80,
+  "evaluation_patients": 32
+}

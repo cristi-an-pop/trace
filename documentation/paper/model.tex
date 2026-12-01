@@ -1,0 +1,839 @@
+%latex model.tex
+%bibtex model
+%latex model.tex
+%latex model.tex
+%pdflatex model.tex
+
+%it's possible to work online (e.g. https://olf.cs.ubbcluj.ro/) or offline (e.g. TeXstudio, TeXworks, etc.)
+
+
+\documentclass[a4paper,11pt]{report}
+
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{caption}
+\usepackage{comment} 
+\usepackage{epsfig} 
+\usepackage{fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage{geometry} 
+\usepackage{graphicx}
+\usepackage[colorlinks]{hyperref} 
+\usepackage[utf8]{inputenc}
+\usepackage{multicol}
+\usepackage{multirow} 
+\usepackage{rotating}
+\usepackage{setspace}
+\usepackage{subfigure}
+\usepackage{url}
+\usepackage{xurl}
+\usepackage{verbatim}
+\usepackage{xcolor}
+
+\geometry{a4paper,top=3cm,left=2cm,right=2cm,bottom=3cm}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{Intelligent Context Router}
+\fancyhead[RE,LO]{C.-A. Pop, R.-G. Pop, D.-G. Tripon}
+\fancyfoot[RE,LO]{Advanced Machine Learning --- 2026-2027}
+\fancyfoot[LE,RO]{\thepage}
+
+\renewcommand{\headrulewidth}{2pt}
+\renewcommand{\footrulewidth}{1pt}
+\renewcommand{\headrule}{\hbox to\headwidth{%
+  \color{lime}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{%
+  \color{lime}\leaders\hrule height \footrulewidth\hfill}}
+
+\hypersetup{
+pdftitle={Intelligent Context Router},
+pdfauthor={Cristian-Andrei Pop, Razvan-Gabriel Pop, David-Gheorghe Tripon},
+pdfkeywords={FHIR, context routing, exploratory data analysis},
+bookmarksnumbered,
+pdfstartview={FitH},
+urlcolor=cyan,
+colorlinks=true,
+linkcolor=red,
+citecolor=green,
+}
+
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\linespread{1}
+\makeindex
+
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+\begin{titlepage}
+\sloppy
+
+\begin{center}
+BABE\c S BOLYAI UNIVERSITY, CLUJ NAPOCA, ROM\^ ANIA
+
+FACULTY OF MATHEMATICS AND COMPUTER SCIENCE
+
+\vspace{4cm}
+
+\Huge \textbf{Intelligent Context Router: Prevent "Context Window Overflow" in Patient Summaries}
+
+\vspace{1cm}
+
+\normalsize -- Advanced Machine Learning report --
+
+\end{center}
+
+
+\vspace{3cm}
+
+\begin{flushright}
+\Large{\textbf{Author(s)}}\\
+Pop Cristian-Andrei, AI4CI, 270, cristian.andrei.pop@stud.ubbcluj.ro \newline
+Pop R\u azvan-Gabriel, AI4CI, 270, razvan.gabriel.pop@stud.ubbcluj.ro \newline
+Tripon David-Gheorghe, AI4CI, 270, david.tripon@stud.ubbcluj.ro \newline
+\end{flushright}
+
+\vfill
+
+\begin{center}
+2026-2027
+\end{center}
+
+\end{titlepage}
+
+\pagenumbering{gobble}
+
+\begin{abstract}
+Longitudinal HL7~FHIR~\cite{hl7fhirr4} patient bundles routinely overflow LLM context windows: across 112 Synthea~\cite{walonoski2018synthea} charts, every minified record exceeds $8{,}192$ tokens and billing/admin entries occupy $44.3\%$ of standalone resource tokens. Seminar~4 flat dense retrieval beat recency truncation, extractive trees, and naive graph expansion on four development patients, while Seminar~6 (\texttt{seminar6-runtime-v9}) introduced lossless compression, 17-type Option~A projection, a sub-millisecond System~One ML router, bounded FHIR tools, deterministic Tier-1/Tier-2 verification, and an isolated LangGraph workspace (\texttt{webapp/}), yet still suffered from unstratified broad summaries, 1-hop episode truncation, non-citable completeness banners, and single-model synthetic evaluation. We evolve the system into \textbf{Proof-Carrying Clinical Context Routing} (\texttt{seminar6-runtime-v15}): (1)~a schema-driven deterministic \texttt{PatientTemporalGraph} with generic recursive references, schema-safe \texttt{DURING\_ENCOUNTER} containment, \texttt{NEXT\_READING} lab series, lossless \texttt{DiagnosticReport.presentedForm} Base64 decoding, and deterministic \texttt{verbalize\_node()}; (2)~a composable 6-operator typed JSON \texttt{GraphOp} algebra keeping hybrid dense+BM25 search as a first-class operator; (3)~quota-stratified subgraph packing emitting citable machine-checked \texttt{\#cert\_N} completeness/truncation certificates; and (4)~3-tier verification pairing Tier-1 RFC~6901/\texttt{\#cert\_N} pointers and Tier-2 \texttt{Decimal}/polarity checks with local Tier-3 DeBERTa-v3-large NLI entailment~\cite{laurer2024debertanli} ($\le 1$ repair). Across 32 untouched Synthea evaluation patients (160 tasks/arm, \$2.6741 total multi-model spend, zero code changes during testing), our router achieves \textbf{0.9358} direct / \textbf{0.9177} scope recall at $6{,}959$ mean tokens (vs.\ $0.5063$/$0.3302$ Flat-Qwen 8k and $81.2\%$ 128k Long-Context overflow; $p=0.0001$), lifts symbolic Tier-1+2 faithfulness from $20.0\%$ (No-Repair) to \textbf{84.4\%} ($p=0.0001$), reaches \textbf{78.1\%} endpoint factual accuracy and \textbf{93.3\%} verified absence ($p=0.0001$), and generalizes across \texttt{gpt-6-luna}, open-weight \texttt{Qwen3-30B-A3B} ($100\%$ verified absence), and \texttt{Amazon Nova Micro} (\$0.00071/query). Zero-shot transfer to 100 real-world MIMIC-IV-on-FHIR ICU patients~\cite{bennett2023mimicivfhir} preserves \textbf{100.0\%} of $933{,}728$ RFC~6901 pointers ($46.25\text{ ms}$ median build) and lifts live 8k ICU performance ($n=60$) to \textbf{0.8537}/\textbf{0.8419} recall, \textbf{100.0\%} Tier-1 integrity, \textbf{71.7\%} symbolic Tier-1+2 ($p=0.0004$), \textbf{80.0\%} endpoint accuracy, and \textbf{100.0\%} ($7/7$) verified absence. A \$0 offline post-hoc verifier audit (1.0000 F1 on 60 dev adversarial probes) attributes $17.7\%$ of frozen \texttt{v15} rejections to three isolated verifier false-positive modes while raising Arm~4a calibrated strict 3-tier faithfulness from $27.5\%$ to \textbf{50.6\%} ($45.0\%$ on MIMIC-IV).
+\end{abstract}
+
+\newpage
+
+\tableofcontents
+
+\newpage
+
+\listoftables
+\listoffigures
+
+\newpage
+
+\setstretch{1.5}
+
+
+
+\newpage
+
+\pagenumbering{arabic}
+\hypersetup{pageanchor=true}
+
+
+\chapter{Introduction}
+\label{chapter:introduction}
+
+\section{What? Why? How?}
+\label{section:what}
+
+Clinicians spend roughly $35\text{--}45\%$ of their workday navigating electronic health records (EHRs), where a single patient's HL7~FHIR~\cite{hl7fhirr4} bundle can span tens of thousands to millions of tokens. Passing whole charts directly to Large Language Models (LLMs) triggers four failures: (1)~inputs overflow model limits or inflate latency and cost; (2)~long prompts degrade recall on older baseline facts; (3)~naive recency truncation drops chronic allergies or prior labs; and (4)~plain prose summaries lack field-level provenance back to source entries.
+
+To solve this, the \textbf{Intelligent Context Router (ICR)} sits between raw FHIR bundles and downstream LLMs. Instead of blind truncation, ICR filters, packs, and verifies query-relevant records inside a fixed token budget while linking every claim to raw JSON paths and reporting omitted record types. Across plain text below, we use six core terms defined here on first use:
+\begin{itemize}
+    \item \textbf{RFC~6901 JSON Pointer~\cite{rfc6901}:} a slash-separated path string (for example \texttt{/entry/14/resource/valueQuantity/value}) locating one exact field inside a raw FHIR JSON bundle.
+    \item \textbf{Option~A Projection (\texttt{SUPPORTED\_V2}):} indexing 17 clinical FHIR resource types in fast retrieval storage, stripping 3 high-volume billing/admin types by default, and reading excluded types directly from raw JSON on demand.
+    \item \textbf{System~One ML Router:} a sub-millisecond classifier that assigns unambiguous questions to clinical resource targets and falls back to full hybrid search when confidence is low.
+    \item \textbf{Completeness Certificate:} a machine-checked prompt header listing total raw resources, excluded billing counts, tool scan counts, and pack omissions so truncation is never mistaken for clinical absence.
+    \item \textbf{Tier-1 / Tier-2 Verification:} deterministic post-generation checks ensuring every cited pointer and value matches the packed FHIR entry (Tier-1) and extracted numbers and ISO-8601 dates match packed measurements (Tier-2).
+    \item \textbf{Digital Thread:} a chronologically ordered, encounter-linked clinical workspace connecting visits, diagnoses, labs, medications, and raw JSON pointers in one view.
+\end{itemize}
+
+\subsection{How the Pipeline Works}
+As shown in Figure~\ref{fig:graphical_abstract}, ICR processes patient histories across five provenance-preserving layers:
+\begin{enumerate}
+    \item \textbf{Ingestion and Lossless Projection (\texttt{data\_eda/}):} Verifies SHA-256 bundle hashes, projects 17 clinical FHIR R4 types with RFC~6901 pointers, decodes Base64 clinical notes, applies lossless syntax compression, and logs excluded billing counts.
+    \item \textbf{System~One Query Routing (\texttt{retrieval/}):} Classifies query intent and target resource types in under one millisecond, triggering BM25+Qwen hybrid fallback below a $0.55$ confidence threshold.
+    \item \textbf{Bounded Neuro-Symbolic Agent (\texttt{retrieval/}, \texttt{answer\_demo/}):} Executes deterministic patient code discovery, filters, reference joins, temporal extreme/collision scans, or on-demand unindexed lookups across at most two rounds, packing whole resources under budget $K$ beneath a \texttt{safety\_context} banner and \texttt{[COMPLETENESS CERTIFICATE]}.
+    \item \textbf{Verified Constrained Generation (\texttt{answer\_demo/}):} Expands compact model citations into canonical RFC~6901 pointers and runs Tier-1 + Tier-2 checks with at most one targeted self-repair pass.
+    \item \textbf{Interactive Clinical Workspace (\texttt{webapp/}):} Wraps the frozen runtime inside an isolated LangGraph conversational application with inline clinical widgets, an RFC~6901 source inspector, and an encounter Digital Thread timeline.
+\end{enumerate}
+
+\section{Paper Structure and Original Contribution(s)}
+\label{section:structure}
+
+This report consolidates our Seminar~4 empirical foundations, Seminar~6 neuro-symbolic runtime (\texttt{seminar6-runtime-v9}) and isolated web workbench (\texttt{webapp/}), and our \textbf{Proof-Carrying Clinical Context Routing} architecture (\texttt{seminar6-runtime-v15}) through six contributions:
+\begin{enumerate}
+    \item \textbf{Budgeted Provenance Formulation:} We frame EHR selection around token-budgeted packing, separating direct-answer recall from checking-scope recall across 112 Synthea bundles~\cite{walonoski2018synthea} and 100 real-world MIMIC-IV-on-FHIR ICU bundles~\cite{bennett2023mimicivfhir}.
+    \item \textbf{Retrieval, Compression, and Schema Benchmarks:} We quantify flat, tree, graph, and field-compaction baselines, then introduce encoder/$O(n)$ token caching, lossless \texttt{@prefixes}/\texttt{@patient} compression, lossless \texttt{DocumentReference} and \texttt{DiagnosticReport.presentedForm} Base64 decoding, and 17-type Option~A projection.
+    \item \textbf{Deterministic FHIR Temporal Graph and Composable Query Algebra:} We build a schema-driven \texttt{PatientTemporalGraph} (generic recursive references, schema-safe \texttt{DURING\_ENCOUNTER} containment, \texttt{NEXT\_READING} lab series, deterministic \texttt{verbalize\_node()}) queried by 6 composable typed \texttt{GraphOp} primitives with quota-stratified packing and first-class citable \texttt{\#cert\_N} completeness certificates.
+    \item \textbf{Three-Tier Verification and Post-Hoc Error Calibration:} We extend Tier-1 RFC~6901/\texttt{\#cert\_N} and Tier-2 \texttt{Decimal}/polarity verification with local Tier-3 DeBERTa-v3-large NLI entailment~\cite{laurer2024debertanli} ($\le 1$ repair) and conduct a \$0 offline false-positive attribution audit over frozen \texttt{v15} outputs.
+    \item \textbf{Locked Multi-Model Held-Out and Zero-Shot Real-World EHR Evaluation:} Under frozen \texttt{seminar6-runtime-v15} (\$2.6741 total spend), we benchmark Flat-Qwen 8k, Long-Context $\le 128\text{k}$, Graph-DSL (No-Repair), and our full system across three model families (\texttt{gpt-6-luna}, \texttt{Qwen3-30B-A3B}, \texttt{Amazon Nova Micro}) on 32 held-out Synthea patients ($n=160$) plus zero-shot transfer to 100 real MIMIC-IV ICU patients ($933{,}728$ resources; $n=60$ live LLM slice) with 10,000-resample paired bootstrap tests and a 100-item blinded clinician audit packet.
+    \item \textbf{Isolated LangGraph Clinical Workspace (\texttt{webapp/}):} We deliver a conversational React + FastAPI workbench separating chart-verified facts from optional commentary without modifying pinned evaluation code.
+\end{enumerate}
+
+Chapter~\ref{section:scientificProblem} formalizes the problem and architecture. Chapter~\ref{chapter:stateOfArt} reviews 17 related studies. Chapter~\ref{chapter:proposedApproach} details methodology, runtime implementation, and all empirical results across Seminar~4, Seminar~6, and Milestones~1--3. Chapter~\ref{chapter:governance} examines governance, and Chapter~\ref{chapter:concl} summarizes conclusions and future deployment work.
+
+\chapter{Scientific Problem}
+\label{section:scientificProblem}
+
+\section{Problem Definition}
+\label{section:problemDefinition}
+
+\subsection{Informal Problem Description}
+Over years of outpatient and inpatient care, FHIR bundles accumulate diagnoses, observations, medication orders, encounters, and narrative notes. Serializing these graphs produces tens of thousands to millions of tokens, overwhelming practical attention envelopes. Dropping older records loses historical context, whereas ungrounded LLM prose hides omissions from clinicians. We need a deterministic routing and verification layer that converts any clinical question and FHIR bundle into a budget-compliant, source-linked context pack.
+
+\subsection{Formal Problem Formulation}
+Let a longitudinal patient record be an ordered collection of $N$ structured FHIR resources:
+\begin{equation}
+    B = \{r_1, r_2, \dots, r_N\}, \quad N \in \mathbb{N}^+
+\end{equation}
+where each resource $r_i$ is defined by:
+\begin{equation}
+    r_i = \left(\text{id}_i, \text{type}_i, t_i, \mathcal{A}_i\right)
+\end{equation}
+with immutable resource ID $\text{id}_i \in \mathcal{I}$, FHIR type $\text{type}_i \in \{\texttt{Encounter}, \texttt{Condition}, \texttt{Observation},\newline \texttt{MedicationRequest}, \dots\}$, clinical timestamp $t_i \in \mathcal{T}$, and key-value attribute set $\mathcal{A}_i = \{(k_j, v_j)\}$ (codes, numeric values, units, and text).
+
+Given a clinician query $q \in \mathcal{Q}$ and a strict token budget $K \in \mathbb{N}^+$ (e.g., $K = 4{,}096$ or $K = 8{,}192$), the \textbf{Intelligent Context Router} executes a parameterized mapping:
+\begin{equation}
+    f_\theta: (B, q, K) \longrightarrow C^*
+\end{equation}
+producing a structured \textbf{Context Pack} $C^*$ under two constraints. First, packed size cannot exceed budget $K$:
+\begin{equation}
+    \text{Length}_{\text{tokens}}(C^*) \le K
+\end{equation}
+Second, every atomic factual claim $a_j \in \text{Facts}(C^*)$ must link to at least one source record via a provenance map $\tau: \text{Facts}(C^*) \to \mathcal{P}(\mathcal{I})$:
+\begin{equation}
+    \forall a_j \in \text{Facts}(C^*), \quad \tau(a_j) \neq \emptyset \quad \text{and} \quad \tau(a_j) \subseteq \{\text{id}_1, \text{id}_2, \dots, \text{id}_N\}
+\end{equation}
+Uncited claims ($\tau(a_j) = \emptyset$) are rejected. Subject to both constraints, routing maximizes query relevance $\mathcal{S}_{\text{rel}}$ while penalizing factual distortion $\mathcal{D}_{\text{dist}}$ and preprocessing cost $\mathcal{C}_{\text{latency}}$:
+\begin{equation}
+    \max_\theta \quad \mathbb{E}_{(B, q)} \left[ \mathcal{S}_{\text{rel}}(C^*, q) - \lambda_1 \mathcal{D}_{\text{dist}}(C^*, B) - \lambda_2 \mathcal{C}_{\text{latency}}(f_\theta) \right]
+\end{equation}
+
+\section{Graphical Abstract}
+\label{section:graphicalAbstract}
+
+Figure~\ref{fig:graphical_abstract} summarizes dataflow from immutable FHIR bundle ingestion through verified claim output.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{Fig/graphical_abstract.jpg}
+\caption[End-to-end Intelligent Context Router architecture]{End-to-end Seminar~6 architecture of the Intelligent Context Router (\texttt{seminar6-runtime-v9}): SHA-256 snapshot ingestion and 17-type Option~A lossless projection (\texttt{data\_eda/}), System~One ML routing and bounded ($\le 2$-round) neuro-symbolic FHIR tools (\texttt{retrieval/}), and bounded $\le 4\text{k}$ packing with \texttt{[COMPLETENESS CERTIFICATE]} headers, Tier-1 RFC~6901 + Tier-2 numeric/date verification ($\le 1$ repair), and source-linked workbench UI inspection (\texttt{answer\_demo/}).}
+\label{fig:graphical_abstract}
+\end{figure}
+
+
+\chapter{State of the Art}
+\label{chapter:stateOfArt}
+
+\section{Literature Review Methodology via MapwiseFox}
+\label{section:mapwisefox_methodology}
+
+We surveyed clinical summarization and context-management literature using \textbf{MapwiseFox}~\cite{mapwisefox2025}.
+
+\subsection{Search Protocol and Retrieval DSL}
+We queried PubMed/PMC and arXiv APIs across medical informatics and context engineering:
+\begin{itemize}
+    \item \textbf{PubMed / PMC:} \texttt{("FHIR" OR "EHR") AND ("LLM" OR "summarization") AND ("context" OR "compression" OR "routing" OR "RAG")}.
+    \item \textbf{arXiv:} Queries covering \textit{Recursive Language Models}, \textit{Tree-organized Retrieval (RAPTOR)}, \textit{Semantic Context Routing}, \textit{Prompt Compression (LLMLingua)}, and \textit{FHIR Traceability}.
+\end{itemize}
+
+\subsection{Deduplication and LLM Screening Pipeline}
+Automated search yielded $276$ candidate works; MapwiseFox merged duplicate preprints and journal articles via \texttt{dedupe}, then screened records with \texttt{global.openai.gpt-6-astra}:
+\begin{itemize}
+    \item \textbf{Inclusion:} Papers proposing or evaluating (1)~LLM synthesis over structured or narrative clinical records (FHIR/EHR), or (2)~context budgeting, prompt compression, selective routing, GraphRAG, recursive memory, or citation provenance.
+    \item \textbf{Exclusion:} Non-clinical domains, editorials, and off-the-shelf LLM studies without context-window engineering.
+\end{itemize}
+Screening retained $216$ studies and excluded $60$, from which we selected $17$ representative papers for comparative analysis.
+
+\section{Comparative Analysis of Related Approaches}
+\label{section:comparative_analysis}
+
+Each research family is assessed on three criteria: (1)~problem and method, (2)~architectural difference from ICR, and (3)~fit for budgeted clinical auditing.
+
+\subsection{FHIR-Native \& Source-Grounded Clinical Summarization}
+
+\subsubsection{EHRSummarizer (Kazemzadeh et al., 2026~\cite{kazemzadeh2026ehrsummarizer})}
+Kazemzadeh et al.\ gather normalized HL7 FHIR R4 entries and apply constrained summarization with resource-ID links. Because EHRSummarizer loads fixed resource sets independent of the query, it cannot fit multi-million-token histories into compact windows. Our system instead routes per query through deterministic FHIR tools under explicit budget $K$ and prepends a \texttt{[COMPLETENESS CERTIFICATE]} recording omitted types.
+
+\subsubsection{Evidence-Admissible GraphRAG (Lin et al., 2026~\cite{lin2026search})}
+Lin et al.\ construct an event graph across notes, labs, and timestamps to verify inter-event relations. While their work targets pairwise event verification, our pipeline solves budgeted longitudinal packing and grounded summarization. Expanding compact model citations into exact RFC~6901 paths with deterministic Tier-2 numeric/date checks prevents number and timestamp drift without expensive offline graph builds; neural NLI entailment stays future work.
+
+\subsubsection{Learning Source-Traceable Evidence (Lee et al., 2026~\cite{learning2026sourcetraceable})}
+Lee et al.\ extract minimal source-linked threshold predicates from irregular vital and lab series. Their selector focuses on numerical series, whereas ICR ranks mixed clinical types---conditions, encounters, notes, and medication orders---as whole projected resources, enabling uniform field-level provenance across structured and narrative charts.
+
+\subsection{Selective Context Routing and Intent Classification}
+
+\subsubsection{Semantic Router for vLLM (Wang et al., 2025~\cite{whentoreason2025vllm})}
+Wang et al.\ route open-domain prompts between standard and reasoning model tiers to save compute. Rather than picking LLM size, ICR routes inside a patient bundle across clinical query families and FHIR resource types; our System~One hybrid Qwen+TF-IDF classifier runs in $0.84\text{ ms}$ ($0.9537$ held-out macro-F1).
+
+\subsubsection{Role-Aware Context Routing (RCR-Router) (Liu et al., 2025~\cite{rcrrouter2025})}
+Liu et al.\ partition multi-agent memory so each agent receives role-scoped items under a token limit. We adapt budgeted selection to single-patient FHIR routing, filtering entries by query intent while exposing skipped counts to clinicians.
+
+\subsection{Recursive LLMs \& Tree-Organized Memory (Infinite Context)}
+
+\subsubsection{Recursive Language Models (RLMs) (Zhang et al., 2025~\cite{zhang2025recursive})}
+Zhang et al.\ bypass context limits by letting an LLM inspect snippets and call itself recursively. Unbounded recursion raises latency and spend; our bounded agent executes at most two deterministic FHIR tool rounds before a single constrained summary pass.
+
+\subsubsection{RAPTOR: Tree-Organized Retrieval (Sarthi et al., Stanford, 2024~\cite{sarthi2024raptor})}
+Sarthi et al.\ cluster prose into hierarchical summary trees. EHR bundles are typed JSON records rather than homogeneous prose, and our Chapter~\ref{chapter:proposedApproach} ablations show extractive trees lag flat dense retrieval on FHIR evidence recall.
+
+\subsubsection{MemGPT / Virtual Context Management (Packer et al., UC Berkeley, 2023~\cite{packer2023memgpt})}
+Packer et al.\ page information between working memory and storage via autonomous tool loops. In clinical review, open-ended loops risk stalls and variable cost; ICR strictly caps tool rounds ($\texttt{MAX\_TOOL\_ROUNDS}=2$) and verification repairs ($\texttt{MAX\_REPAIR\_ATTEMPTS}=1$).
+
+\subsection{Context \& Prompt Compression}
+
+\subsubsection{LongLLMLingua (Jiang et al., Microsoft, 2023~\cite{jiang2023longllmlingua})}
+Jiang et al.\ prune low-perplexity tokens to compress long prompts by $70\text{--}80\%$. Perplexity pruning ignores JSON structure and medical semantics, risking deleted negations, units, or requesters. Even structured field dropping erased medication requesters in our tests, motivating lossless syntax hoisting instead.
+
+\subsection{GraphRAG and Community Summarization}
+
+\subsubsection{Microsoft GraphRAG (Edge et al., 2024~\cite{edge2024from})}
+Edge et al.\ build entity graphs and community summaries for corpus-wide queries, though offline graph extraction is costly and subgraph prompting causes reasoning bottlenecks~\cite{graphragbottleneck2026}. FHIR already encodes typed links (\texttt{subject}, \texttt{encounter}, \texttt{medicationReference}), and graph expansion failed to beat flat dense retrieval at 4,096 tokens in our benchmarks, so we combine flat ranking with deterministic reference joins.
+
+\section{Synthesis and Comparative Assessment}
+\label{section:synthesis}
+
+Table~\ref{tab:sota_comparison} summarizes how prior paradigms compare against the Intelligent Context Router.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of Related Paradigms vs. Intelligent Context Router}
+\label{tab:sota_comparison}
+\scriptsize
+\begin{tabular}{|p{75pt}|p{55pt}|p{55pt}|p{55pt}|p{55pt}|p{55pt}|p{65pt}|}
+\hline
+\textbf{Architectural Paradigm} & \textbf{Token Budget Guarantee} & \textbf{Long-Context ($>100\text{k}$) Handling} & \textbf{Structured FHIR Ingestion} & \textbf{Granular Citation Grounding} & \textbf{Hallucination Prevention} & \textbf{Primary Limitation in Healthcare} \\ \hline
+\textbf{Standard Naive RAG} & Partial (Top-$k$) & Poor (Fragmented) & Poor (Text-only) & Low (Passage level) & Moderate & Lacks longitudinal coherence; ignores temporal order. \\ \hline
+\textbf{EHRSummarizer \cite{kazemzadeh2026ehrsummarizer}} & Static & Moderate & Native & Strong & High & Lacks query-driven routing; cannot compress beyond context. \\ \hline
+\textbf{vLLM Semantic Router \cite{whentoreason2025vllm}} & Model-level & N/A & None & None & N/A & Open-domain only; does not compress patient data. \\ \hline
+\textbf{RAPTOR Tree RAG \cite{sarthi2024raptor}} & Moderate & High (Tree-based) & Weak & Moderate & Moderate & Lacks structured JSON schema handling; no clinical provenance. \\ \hline
+\textbf{MemGPT \cite{packer2023memgpt}} & High (Paging) & High (Infinite) & Moderate & Moderate & Moderate & Autonomous paging loops add high latency. \\ \hline
+\textbf{LongLLMLingua \cite{jiang2023longllmlingua}} & High (Pruning) & Moderate & None & Low & High & Unaware of medical syntax; may drop critical units/negations. \\ \hline
+\textbf{GraphRAG \cite{edge2024from}} & Low (Graph bloat) & High (Communities) & Moderate & Moderate & High & High indexing cost; graph prompt bloat bottleneck \cite{graphragbottleneck2026}. \\ \hline \hline
+\textbf{Intelligent Context Router (Ours)} & \textbf{Strict ($K$ tokens)} & \textbf{Graph DSL + Strata} & \textbf{Schema-driven R4 + Opt.~A} & \textbf{RFC 6901 + \texttt{\#cert\_N}} & \textbf{Tier-1/2 + Local NLI} & \textbf{Blinded human audit pending.} \\ \hline
+\end{tabular}
+\end{table}
+
+\chapter{Investigated approach}
+\label{chapter:proposedApproach}
+
+\section{Proposed approach - methodology}
+\label{section:ProposedApproach}
+
+Our Seminar~4 baseline verified raw SHA-256 hashes, projected 7 core FHIR types with RFC~6901 JSON pointers~\cite{rfc6901}, ranked candidates via BM25 or pretrained \texttt{Qwen3-Embedding-0.6B}, packed whole projected entries up to $4{,}096$ reference tokens, and generated cited Luna answers checked at Tier-1 for source pointer and value equality. No LLM weights are fine-tuned. Section~\ref{section:seminar6Architecture} details the Seminar~6 extensions (\texttt{seminar6-runtime-v9}), Section~\ref{section:webappArchitecture} describes the isolated web application built on top of it, and Section~\ref{section:proofCarryingArchitecture} details our Proof-Carrying Clinical Context Routing architecture (\texttt{seminar6-runtime-v15}).
+
+\subsection{Seminar 6 Extension: System One ML Router and Bounded Neuro-Symbolic FHIR Agent}
+\label{section:seminar6Architecture}
+
+Preserving all immutable patient bundles, manifest pins, and review archives, Seminar~6 introduces three runtime upgrades:
+
+\begin{enumerate}
+    \item \textbf{Latency, Compression, Schema Coverage, and Portability (Phase~1):}
+    \texttt{Workbench} keeps \texttt{Qwen3-Embedding-0.6B} resident in memory (eliminating per-query reload pauses), replaces quadratic packing re-tokenization with an $O(n)$ per-unit token cache plus a single final budget guard, and caches raw-bundle token counts once on load. Lossless compression (\texttt{render\_compressed}) hoists repeated code-system URIs (\texttt{@prefixes}) and single-patient IDs (\texttt{@patient}) beneath \texttt{\#\# <ResourceType>} headers while preserving every field, including \texttt{MedicationRequest.requester}. Active indexing (\texttt{SUPPORTED\_V2}, Option~A) expands from 7 to 17 clinical types---adding \texttt{Procedure}, \texttt{DiagnosticReport}, \texttt{MedicationAdministration}, \texttt{Immunization}, \texttt{CarePlan}, \texttt{DocumentReference} (with Base64 \texttt{text/plain} note decoding checked against raw RFC~6901 pointers), \texttt{ImagingStudy}, \texttt{Device}, \texttt{CareTeam}, and \texttt{SupplyDelivery}---while excluding billing/admin types (\texttt{Claim}, \texttt{ExplanationOfBenefit}, \texttt{Provenance}) from default dense indexing. Models emit compact relative citations (\texttt{\{"id": "e...", "fields": [...]\}}) that \texttt{check\_answer()} expands deterministically into full RFC~6901 paths, and \texttt{generation\_gateway.py} unifies Portkey, OpenAI, and local \texttt{Qwen3-8B} inference.
+
+    \item \textbf{Lightweight System~One ML Query Router (Phase~2):}
+    A \texttt{scikit-learn}~\cite{pedregosa2011scikit} Logistic Regression router (\texttt{retrieval/router.py}) trained exclusively on 992 development queries across the 80 development patients blends cached \texttt{Qwen3-Embedding-0.6B} query vectors with $1\text{--}2$-gram TF-IDF features. It predicts the 4-class query family (\texttt{temporal\_lab\_trend}, \texttt{medication\_allergy\_check}, \texttt{condition\_episode\_join}, \texttt{open\_clinical\_summary}) and a 17-type resource mask, defaulting to hybrid BM25+Qwen fusion whenever family confidence falls below $0.55$.
+
+    \item \textbf{Bounded Neuro-Symbolic FHIR Tool Agent (Phase~3):}
+    Rather than maintaining brittle synonym lists, a bounded Planner LLM (\texttt{answer\_demo/planner.py}) emits up to 4 JSON tool calls alongside \texttt{expanded\_terms} clinical synonyms. Seven deterministic tools in \texttt{retrieval/fhir\_tools.py} run across at most $\texttt{MAX\_TOOL\_ROUNDS}=2$ rounds:
+    \texttt{safety\_context} (always-on demographics and allergy banner), \texttt{discover\_patient\_codes} (matching expanded terms strictly against the active patient's LOINC/SNOMED/RxNorm codes), \texttt{filter\_resources}, \texttt{join\_references}, \texttt{temporal\_extremes} (exact \texttt{Decimal} deltas plus discrepant same-timestamp collision retention), \texttt{query\_unindexed\_resources} (Option~A raw-bundle search for omitted or billing types), and \texttt{hybrid\_search} fallback. Packed evidence starts with a machine-verified \texttt{[COMPLETENESS CERTIFICATE]} stating raw type counts, excluded counts, scanned totals, and packed omissions. \texttt{answer\_demo/verifier.py} validates Tier-1 RFC~6901 pointers/values and Tier-2 numeric/ISO-8601 date grounding with at most $\texttt{MAX\_REPAIR\_ATTEMPTS}=1$ targeted repair.
+\end{enumerate}
+
+\subsection{Interactive Clinical Web Application (ICR Studio)}
+\label{section:webappArchitecture}
+
+To expose \texttt{seminar6-runtime-v9} without touching any of the 39 manifest-pinned files or root dependencies, we built an isolated React + FastAPI application inside \texttt{webapp/} (pinning \texttt{langgraph==1.2.24} separately in \texttt{webapp/requirements.txt}).
+
+\begin{itemize}
+    \item \textbf{LangGraph Conversational Orchestrator (\texttt{webapp/chat\_graph.py}):} Replaces regex-based query classification and entity lists with a 3-node LangGraph \texttt{StateGraph} (\texttt{orchestrate} $\rightarrow$ \texttt{verified\_chart\_agent} $\rightarrow$ conditional \texttt{clinical\_commentary}) backed by per-thread \texttt{MemorySaver} checkpoints (\texttt{thread\_id}). \texttt{orchestrate} resolves follow-up pronouns and selects between direct conversation and chart lookup (failing safe to \texttt{chart\_lookup} on malformed JSON); in \texttt{Preview \$0} mode, \texttt{router\_preview} bypasses all LLM calls; when commentary runs, chart-grounded \texttt{claims} remain strictly separated from general \texttt{clinical\_context}.
+    \item \textbf{Chat-First Clinical UI and Digital Thread (\texttt{webapp/frontend/}):} Serves all 112 Synthea cohorts alongside arbitrary HL7~FHIR~R4 JSON uploads up to 25~MB (\texttt{outputs/webapp-uploads/}). The interface streams retrieval stages over SSE, renders packed-only inline widgets (\texttt{LabTrendCard}, \texttt{MedicationSafetyCard}, \texttt{EvidenceStrip}) that separate packed records from omitted chart matches, links deduplicated citation pills to the RFC~6901 \texttt{ArtifactCanvas} Source Inspector with plain-English Tier-1/Tier-2 audit tooltips, and includes three secondary views: an Encounter-grouped \textbf{Digital Thread} timeline with focused $\le 13$-node visit maps (\texttt{/api/patients/:id/timeline}), a 20-type FHIR R4 Ontology graph (\texttt{concentric} layout), and a 32-patient Benchmark explorer.
+\end{itemize}
+
+\subsection{Proof-Carrying Clinical Context Routing (Milestones 1--3, \texttt{v15})}
+\label{section:proofCarryingArchitecture}
+
+Post-hoc error diagnosis of Seminar~6 (\texttt{v9}) exposed four structural limits: 1-hop tool queries dropped encounter-linked notes and multi-hop episodes, unstratified packing let verbose notes crowd out active problems and orders, non-citable completeness banners prevented models from formally citing verified absences, and deterministic Tier-2 checks did not catch fluent prose contradictions. To eliminate these failure modes without hardcoding Synthea-specific codes or touching frozen \texttt{webapp/} files, \texttt{seminar6-runtime-v15} introduces four schema-driven layers:
+
+\begin{enumerate}
+    \item \textbf{Deterministic FHIR Temporal Graph (\path{retrieval/fhir_graph.py}, \path{data_eda/normalize.py}):}
+    Builds a typed \texttt{PatientTemporalGraph} directly from any valid FHIR~R4 bundle with zero dataset-specific rules. A generic recursive reference walker extracts \path{urn:uuid:...}, relative \path{ResourceType/id}, and REST URLs while isolating billing resources and excluding the \texttt{Patient} super-hub to prevent hub explosion. An $O(N \log E)$ sweep adds schema-safe \path{DURING_ENCOUNTER} containment edges within $\pm 24\text{h}$ strictly from clinical-event timestamps (blocking administrative metadata dates). \path{NEXT_READING} edges link numeric and \texttt{component[]} observation series chronologically with exact deduplication and same-timestamp collision retention. Lossless Base64 \texttt{text/*} decoding extends from \texttt{DocumentReference} to \path{DiagnosticReport.presentedForm[].data} under raw RFC~6901 pointer verification, and deterministic \path{verbalize_node()} renders one concise clinical sentence per node for indexing and entailment.
+
+    \item \textbf{Composable 6-Operator \texttt{GraphOp} Algebra (\path{retrieval/graph_ops.py}, \path{answer_demo/planner.py}):}
+    Replaces ad-hoc tool loops with typed JSON operator plans over six generic primitives: \path{ACTIVE_SNAPSHOT}, \path{TEMPORAL_SERIES}, \texttt{NEIGHBORHOOD} (up to 2 hops), \path{CONCEPT_FILTER}, first-class \path{HYBRID_SEARCH} (dense \path{Qwen3-Embedding-0.6B} + BM25 over \path{verbalize_node()} for arbitrary narrative queries), and \path{UNINDEXED_SCAN}. Setting \path{planner_shortcut_confidence=0.75} lets confident System~One classifications emit deterministic single-intent \texttt{GraphOp} plans directly---skipping the Planner LLM round-trip on $71.9\%$ of held-out Synthea queries and $73.3\%$ of MIMIC-IV queries---while keeping full LLM planning for ambiguous or multi-intent prompts.
+
+    \item \textbf{Quota-Stratified Packing and Citable \texttt{\#cert\_N} Receipts (\path{retrieval/stratified_packer.py}):}
+    Allocates query-adaptive token budgets ($4\text{k}\text{--}16\text{k}$), caps allergy banners at $\le \min(384, B/4)$ tokens, and partitions \path{ACTIVE_SNAPSHOT} packs across five clinical pillars (allergies, active conditions, active medications, recent labs, and recent encounters/notes) with water-filling rollover so historical notes cannot crowd out active clinical state. Every executed operator emits a first-class citable \texttt{\#cert\_N} entry carrying machine-checked status (\path{VERIFIED_ABSENCE}, \texttt{COMPLETE}, or \texttt{TRUNCATED}) and exact scanned, matched, packed, and omitted counts.
+
+    \item \textbf{Three-Tier Verification with Local DeBERTa-v3-large NLI (\path{answer_demo/generation.py}, \path{answer_demo/verifier.py}, \path{answer_demo/nli_verifier.py}):}
+    Tier-1 verifies canonical RFC~6901 pointers and \texttt{\#cert\_N} field keys; Tier-2 validates scoped \texttt{Decimal} measurements, ratios/ranges, ISO-8601 dates, and $\pm 6$-token polarity alignment; and Tier-3 runs local \path{MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli}~\cite{laurer2024debertanli} entailment between each generated claim and the deterministic verbalization of its cited evidence ($\texttt{MAX\_REPAIR\_ATTEMPTS}=1$).
+\end{enumerate}
+
+\section{Numerical validation}
+\label{section:numericalValidaion}
+
+Detailed benchmark artifacts remain archived in \path{retrieval/results/}.
+
+\subsection{Methodology}
+\label{section:methodology}
+
+Exploratory Data Analysis (EDA) measures record size, encounter structure, and code/reference patterns using \texttt{cl100k\_base} (\texttt{tiktoken 0.12.0}). These EDA token counts exclude prompt framing and differ from the \texttt{Qwen/Qwen3-8B} tokenizer used during retrieval packing and Seminar~6 three-arm experiments.
+
+\subsection{Data}
+\label{section:data}
+
+The pinned \href{https://github.com/synthetichealth/synthea-sample-data}{Synthea cohort} (commit \texttt{84f59805d481}) comprises 112 patient bundles and 97,504 resource occurrences; all 114 extracted file hashes (including two excluded provider/hospital files) match cleanly without modification or deduplication. Cohort EDA preceded the fixed 80/32 development/evaluation split. Held-out patients never entered threshold tuning, router fitting, or prompt iteration; synthetic data validate engineering rather than clinical efficacy. Legacy \texttt{eval\_benchmark.py} remains untouched for historical comparability alongside a corrected \texttt{eval\_benchmark\_v2.py} builder that fixes two \texttt{condition\_episode\_join} gold-label omissions (\texttt{DocumentReference} inclusion and Hop-1 \texttt{reasonReference} priority); Milestone~3 reports both \texttt{Legacy-v1} and \texttt{Corrected-v2} recall.
+
+To test real-world generalization without synthetic assumptions, Milestone~3 adds the published \textbf{MIMIC-IV Clinical Database Demo on FHIR v2.1.0}~\cite{bennett2023mimicivfhir}: 100 de-identified Beth Israel Deaconess Medical Center ICU/ED patients spanning 933,728 FHIR~R4 resources across 11 resource types (813,540 observations, 56,535 medication administrations, 17,552 medication requests, 15,375 medication dispenses, 12,458 specimens, 6,619 medications, 5,051 conditions, 3,450 procedures, 2,411 medication statements, 637 encounters, and 100 patients) loaded from 32 SHA-256 verified PhysioNet NDJSON files. MIMIC-IV evaluation runs strictly zero-shot with zero dataset-specific code paths or terminology lists.
+
+\subsection{Evaluation metrics}
+\label{section:evaluation_metrics}
+
+Let $S_B$ be the resources surviving token-budgeted packing at budget $B$, $D$ the direct-answer evidence set, and $C$ the full checking scope ($D \subseteq C$):
+\[
+R_{\mathrm{direct}}(B)=\frac{|S_B\cap D|}{|D|},\qquad
+R_{\mathrm{scope}}(B)=\frac{|S_B\cap C|}{|C|}.
+\]
+Direct recall measures answer support, whereas scope recall measures whether enough longitudinal evidence fits to verify completeness (for example, packing 2 endpoints from 3 lab hits gives $100\%$ direct and $67\%$ scope recall). Reference sets derive from accepted human/assistant reviews without auto-adjudicating stale disagreements, and neither gold labels nor reference answers enter retrieval or LLM prompts.
+
+\subsection{Results}
+\label{section:results}
+
+\subsubsection{Cohort EDA, Compression Speedups, and Schema Footprint}
+
+Table~\ref{tab:eda} and Figure~\ref{fig:eda_tokens} quantify Synthea bundle scale: every minified bundle surpasses $8{,}192$ tokens, and 108/112 minified bundles still exceed $131{,}072$ tokens, ruling out whitespace removal alone. Three billing/admin types---\texttt{ExplanationOfBenefit} ($22.6\text{M}$), \texttt{Claim} ($6.3\text{M}$), and \texttt{Provenance} ($2.9\text{M}$) standalone tokens---account for $44.3\%$ ($31.9\text{M}/72.0\text{M}$) of standalone tokens. Across 34,024 observations, 2,225 use multi-component values and 6,825 omit a top-level quantity; 107,885 conditional references exist, alongside 172 discrepant-value collision groups across nine patients sharing matched subject, encounter, code, time, status, and unit fields.
+
+\begin{table}[htbp]
+\centering
+\caption{Patient-bundle EDA across 112 patients.}
+\label{tab:eda}
+\begin{tabular}{lrrr}
+\hline
+Measure & Minimum & Median & Maximum \\
+\hline
+Resource occurrences & 32 & 588.5 & 19,020 \\
+Original JSON tokens & 23,843 & 669,996 & 17,092,858 \\
+Minified JSON tokens & 17,452 & 499,521 & 12,743,784 \\
+Distinct encounter days & 1 & 32 & 377 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../data_eda/results/token-distributions.png}
+\caption[Synthea cohort token distributions and resource contributions]{Saved EDA token distributions and resource contributions. Resource types are tokenized independently; counts are not additive bundle totals.}
+\label{fig:eda_tokens}
+\end{figure}
+
+Phase~1 engineering verified lossless compression and $O(n)$ packing directly on development patients \texttt{stanley} and \texttt{gregoria}: \texttt{render\_compressed} cut \texttt{v2} tokens by \textbf{20.5\%} on \texttt{stanley} ($219{,}911 \rightarrow 174{,}836$ tokens, 24 decoded notes, $7/7$ \texttt{requester} links kept) and \textbf{21.6\%} on \texttt{gregoria} ($227{,}770 \rightarrow 178{,}525$ tokens, 32 decoded notes, $9/9$ \texttt{requester} links kept). Precomputed per-unit token caching lowered 4k packing time from $\approx 4.9\text{ s}$ to $26.75\text{ ms}$ (v1) / $67.68\text{ ms}$ (compressed) on \texttt{stanley} and $16.65\text{ ms}$ / $57.96\text{ ms}$ on \texttt{gregoria}. Smoke checks confirmed end-to-end terminology resolution (\texttt{paracetamol} $\rightarrow$ \texttt{Acetaminophen 325 MG Oral Tablet}, RxNorm \texttt{313782}, \$0.001223, $99.73\%$ token reduction) and discrepant creatinine collision capture on \texttt{stanley} ($1.27 \rightarrow 2.6491\text{ mg/dL}$, $\Delta = 1.3791$, \$0.001035).
+
+\subsubsection{Seminar 4 Retrieval Baselines and Negative Diagnostics}
+
+Table~\ref{tab:retrieval} and Figure~\ref{fig:retrieval_comparison}~(left) compare flat strategies at $4{,}096$ reference tokens across four development patients (15 accepted cards, 12 tasks). Naive \texttt{recent\_first} drops to $0.061$ scope recall; \texttt{Qwen3-Embedding-0.6B} leads scope recall ($0.729$), while BM25+Qwen RRF (\texttt{bm25\_qwen\_rrf}) leads direct recall ($0.883$ overall, $0.933$ natural-language subset).
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Four-patient flat retrieval comparison at 4,096 reference tokens (whole projected-resource metrics).}
+\label{tab:retrieval}
+\begin{tabular}{lrrrr}
+\hline
+Method & Direct Rec. & Scope Rec. & Direct Comp. & Scope Comp. \\
+\hline
+\texttt{recent\_first} & 0.075 & 0.061 & 0.050 & 0.050 \\
+\texttt{bm25} & 0.471 & 0.442 & 0.379 & 0.329 \\
+\texttt{mpnet} (\texttt{multi-qa-mpnet}) & 0.619 & 0.496 & 0.488 & 0.363 \\
+\texttt{exact\_code\_reference} & 0.500 & 0.503 & 0.500 & 0.500 \\
+\texttt{qwen} (\texttt{Qwen3-Embedding-0.6B}) & 0.750 & \textbf{0.729} & 0.617 & \textbf{0.567} \\
+\texttt{bm25\_qwen\_rrf} & \textbf{0.883} & 0.646 & \textbf{0.742} & 0.483 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../retrieval/results/retrieval-comparison.png}
+\caption[Retrieval recall across token budgets and architecture ablations]{Four-patient flat retrieval scope recall across token budgets (left) and three-patient architecture ablation at 4,096 reference tokens comparing flat retrieval, graph expansion, and extractive trees (right). Cohorts use separate development denominators.}
+\label{fig:retrieval_comparison}
+\end{figure}
+
+Additional development cohorts (separate denominators; Figure~\ref{fig:retrieval_comparison}, right) revealed three negative findings at 4,096 tokens:
+\begin{itemize}
+    \item \textbf{Extractive trees and graph expansion:} Neither extractive trees (\texttt{field\_semantic} $0.329$ scope / $0.413$ direct; \texttt{whole\_semantic} $0.352$ / $0.299$) nor graph expansion (\texttt{qwen\_graph} $0.726$ / $0.871$; \texttt{lexical\_graph} $0.628$ / $0.784$) matched flat \texttt{qwen} ($0.753$ scope / $0.913$ direct; $99.2\%$ reduction vs.\ raw JSON).
+    \item \textbf{Field-dropping hazard:} Across nine confirmation questions on three patients, \texttt{qwen\_original} scored $0.603$ direct / $0.422$ scope / $0.875$ \texttt{requester\_recall}, whereas \texttt{qwen\_compact} erased \texttt{requester\_recall} to $0.000$ ($0.582$ direct / $0.411$ scope).
+    \item \textbf{Structured-query ceiling:} Hand-written FHIR filters reached $0.966$ direct / $0.902$ scope (\texttt{structured\_original}, $3{,}166$ tokens, $0.028\text{ s}$) and $1.000$ / $0.995$ (\texttt{structured\_selected}, $2{,}045$ tokens, $0.031\text{ s}$), motivating learnable routing over fixed scripts.
+\end{itemize}
+
+\subsubsection{Seminar 4 Generation Pilot and Live Latency Diagnostics}
+
+Table~\ref{tab:generation} reports \texttt{global.openai.gpt-6-luna} generation at 4,096 tokens. The 6-call pilot passed $4/6$ deterministic pointer checks ($2$ failures emitted relative \texttt{/status} instead of full RFC~6901 paths), and live 7-call workbench runs passed $6/7$ ($1$ truncated at \texttt{max\_tokens}=3,072 from verbose paths) while exposing $1.50\text{--}4.12\text{ s}$ per-query encoder reloads and terminology failure on \texttt{query-06} (``paracetamol'' retrieved $0/7$ \texttt{MedicationRequest} entries). Both issues motivated Phase~1 caching, compact relative citations, and Phase~3 tool planning.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Summary of 6-call generation pilot and 7 live workbench runs at 4,096 reference tokens.}
+\label{tab:generation}
+\begin{tabular}{lccccc}
+\hline
+Run Suite & Integrity Pass & Evidence Pack (Ref.\ Tok.) & Retrieval & Generation & End-to-End \\
+\hline
+Pilot (6 calls, Qwen/BM25) & 4/6 (66.7\%) & 3,981--4,088 & --- & 2.90--15.36~s & --- \\
+Live MVP (7 calls, Qwen) & 6/7 (85.7\%) & 4,019--4,082 (99.4\% red.) & 2.97--6.24~s & 2.53--18.27~s & 6.38--21.25~s \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Seminar 6 Held-Out Evaluation: System One Router, 32-Patient Ablation, and \texttt{v7} $\rightarrow$ \texttt{v8} $\rightarrow$ \texttt{v9}}
+\label{section:seminar6Results}
+
+All router weights and agent prompts were frozen prior to running \texttt{retrieval/eval\_benchmark.py} (5 tasks/patient, 160 tasks/arm, zero overlap with development training templates) on the untouched 32-patient evaluation split. Total Portkey \texttt{global.openai.gpt-6-luna} spend reached \$0.8474 across \texttt{v7} three-arm execution (\$0.5745), \texttt{v8} Arm~2 re-run (\$0.2312), and \texttt{v9} targeted 32-task temporal check (\$0.0417), under our \$15.00 budget. All Seminar~6 three-arm token metrics use \texttt{Qwen/Qwen3-8B}.
+
+Raw held-out JSON bundles span $27{,}151\text{--}3{,}269{,}259$ tokens (median $684{,}259.5$), overflowing 128k on \textbf{30/32 patients}. Stripping billing/admin entries leaves a median of $253{,}966$ tokens (28/32 overflowing 128k), and lossless compression lowers median size to $203{,}160$ tokens, so only \textbf{5/32 patients (25/160 tasks)} fit inside Arm~3's $\le 120\text{k}$ evidence budget. Arm~2 (\texttt{v8}) instead packs a mean of $3{,}288$ tokens---\textbf{99.13\%} below raw JSON and \textbf{97.84\%} below billing-stripped \texttt{v2}---with zero overflows.
+
+\paragraph{System One Router Generalization (Phase~2).}
+On 5-fold patient-disjoint CV over 992 development queries, the router reached $0.9990$ family macro-F1 ($0.9965$ resource micro-F1; $0.15\text{ ms}$ median / $0.16\text{ ms}$ p95). Against unseen out-of-sample tests, it sustained \textbf{1.0000} family macro-F1 ($24/24$, $0.8816$ resource micro-F1, $0.000$ fallback) on 24 paraphrase probes, triggered \textbf{70.0\%} ($7/10$, $0.476$ mean confidence) cautious fallback on 10 ambiguity probes, and reached $0.9503$ family macro-F1 ($4.17\%$ fallback) on 400 unseen development-benchmark queries. On the 144 held-out clinical evaluation queries (\texttt{v8}, excluding 16 unindexed billing tasks), it achieved \textbf{0.9537 family macro-F1} ($0.9514$ accuracy, $1.000$ on both \texttt{temporal\_lab\_trend} and \texttt{medication\_allergy\_check}, $0.8328$ resource micro-F1, $3.47\%$ fallback, \textbf{0.84~ms} median latency; Figure~\ref{fig:seminar6_router}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.68\textwidth]{../../retrieval/results/seminar6/router-confusion-matrix.png}
+\caption[Held-out System One ML Router confusion matrix]{System One ML Query Router confusion matrix across 144 clinical queries on the untouched 32-patient evaluation split (4-class macro-F1 = 0.9537, resource micro-F1 = 0.8328, median inference latency = 0.84~ms).}
+\label{fig:seminar6_router}
+\end{figure}
+
+\paragraph{Three-Arm Evaluation and Surgical \texttt{v7} $\rightarrow$ \texttt{v8} Ablation (Phase~4).}
+Running \texttt{v7} (\texttt{Arm 2a}) exposed two deterministic runtime defects without touching prompts or router weights: (1)~candidate packing in \texttt{answer\_demo/agent.py} pulled from the unprioritized pool rather than \texttt{priority\_indices}, evicting endpoint/collision records (\texttt{collision\_pair\_recall} $= 0.000$); and (2)~on $8/16$ \texttt{unindexed\_billing\_claim} queries returning zero Round-1 hits, Round~2 ran unfiltered \texttt{temporal\_extremes} across all labs and overflowed the certificate header past $4{,}096$ tokens.
+
+Fixing only those two defects (\texttt{seminar6-runtime-v8}; Tables~\ref{tab:seminar6_ablation}--\ref{tab:seminar6_fitting} and Figures~\ref{fig:seminar6_recall}--\ref{fig:seminar6_tokens}) eliminated all runtime crashes ($11 \rightarrow 0$), lifted direct recall from $0.563$ to \textbf{0.662}, raised collision-pair recall from $0.000$ to \textbf{0.750} ($3/4$ at $1.000$; \texttt{abbe7ce8} holds 29 GFR collisions), improved Tier-1+Tier-2 integrity from $0.919$ to \textbf{0.975} ($156/160$; 20 repairs, 16 recovered within $\texttt{MAX\_REPAIR\_ATTEMPTS}=1$), lifted temporal factual accuracy from $0.438$ to \textbf{0.594} (vs.\ $0.094$ in Arm~1), lifted Option~A billing invocation from $0.500$ to \textbf{1.000}, and reached \textbf{1.000} synonym grounding ($17/17$). On 15 verified-absent medication queries, \texttt{Arm 2b} scored $0.867$ certified absence ($13/15$; 1 flagged certificate gaps conservatively, 1 cited tool names) vs.\ $0.000$ in Arm~1 and Arm~3. On the 5 fitting bundles ($\le 128\text{k}$), Arm~2b beat Arm~3 in both integrity ($1.000$ vs.\ $0.840$) and cost (\$0.001445 vs.\ \$0.007740 per query, $5.36\times$ cheaper).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\caption{32-patient held-out ablation across all 160 tasks per arm (mean values).}
+\label{tab:seminar6_ablation}
+\begin{tabular}{lcccccccccr}
+\hline
+Arm & Ovf / Err & Direct & Scope & Coll.\ Pair & Tier-1 & Tier-2 & Fact Acc & True-Neg & E2E (s) & Spend \\
+\hline
+Arm 1: Flat-Qwen (4k, v1) & 0 / 3 & 0.500 & 0.361 & 0.250 & 0.912 & 0.738 & 0.094 & 0.000 & \textbf{9.34} & \$0.1613 \\
+Arm 2a: Agent (4k, v7) & 0 / 11 & 0.563 & 0.487 & 0.000 & 0.931 & 0.919 & 0.438 & \textbf{1.000} & 16.46 & \$0.2198 \\
+Arm 2b: Agent (4k, v8) & \textbf{0 / 0} & \textbf{0.662} & \textbf{0.503} & \textbf{0.750} & \textbf{0.994} & \textbf{0.975} & \textbf{0.594} & 0.867 & 16.88 & \$0.2312 \\
+Arm 3: Long-Ctx ($\le$128k) & 135 / 0 & 0.138 & 0.138 & 0.000 & 0.156 & 0.131 & 0.031 & 0.000 & 11.26 & \$0.1935 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Per-subtype Direct / Scope recall across all 160 held-out evaluation tasks and head-to-head comparison on the 5/32 ($\le 128\text{k}$, 25-task) Arm~3 fitting subset.}
+\label{tab:seminar6_fitting}
+\begin{tabular}{lrrrr}
+\hline
+Subtype ($n$) & Arm 1 (4k, v1) & Arm 2a (4k, v7) & Arm 2b (4k, v8) & Arm 3 ($\le$128k, v2) \\
+\hline
+\texttt{collision\_extremes} (4) & 0.597 / \textbf{0.685} & 0.208 / 0.447 & \textbf{0.784} / 0.469 & 0.000 / 0.000 \\
+\texttt{lab\_extremes} (28) & \textbf{1.000} / \textbf{0.972} & 0.732 / 0.750 & 0.929 / 0.718 & 0.179 / 0.179 \\
+\texttt{synonym\_med\_and\_allergy} (17) & 0.884 / 0.587 & 0.925 / 0.927 & \textbf{0.954} / \textbf{0.955} & 0.000 / 0.000 \\
+\texttt{negative\_med\_and\_allergy} (15) & 0.392 / 0.392 & \textbf{1.000} / \textbf{1.000} & \textbf{1.000} / \textbf{1.000} & 0.333 / 0.333 \\
+\texttt{condition\_episode\_join} (32) & \textbf{0.763} / \textbf{0.265} & 0.661 / \textbf{0.265} & 0.685 / \textbf{0.265} & 0.156 / 0.156 \\
+\texttt{open\_clinical\_summary} (32) & 0.133 / 0.110 & \textbf{0.234} / 0.155 & \textbf{0.234} / \textbf{0.164} & 0.156 / 0.156 \\
+\texttt{unindexed\_billing\_claim} (16) & 0.000 / 0.000 & 0.000 / 0.000 & \textbf{0.375} / \textbf{0.103} & 0.000 / 0.000 \\
+\texttt{v2\_rare\_clinical} (16) & 0.000 / 0.000 & 0.588 / 0.679 & \textbf{0.637} / \textbf{0.741} & 0.125 / 0.125 \\
+\hline
+\multicolumn{5}{l}{\textbf{Head-to-Head on 5/32 Fitting Subset (25 tasks):}} \\
+Fitting Direct / Scope Recall & 0.633 / 0.515 & 0.724 / 0.619 & 0.773 / 0.636 & \textbf{0.880} / \textbf{0.880} \\
+Fitting Combined Integrity Rate & 0.760 & 0.920 & \textbf{1.000} & 0.840 \\
+Mean Cost / Executed Query & \$0.001027 & \$0.001475 & \textbf{\$0.001445} & \$0.007740 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../retrieval/results/seminar6/ablation-recall-faithfulness.png}
+\caption[32-patient ablation recall and faithfulness]{Scope recall across eight task subtypes (left) and overall direct recall, fitting-subset recall, Tier-1/Tier-2 integrity, temporal fact accuracy, and certified true-negative safety (right) across all four evaluated configurations.}
+\label{fig:seminar6_recall}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../retrieval/results/seminar6/tokens-cost-latency.png}
+\caption[Three-tier token compression, overflow avoidance, and cost-latency tradeoff]{Three-tier token distributions across the 32 evaluation patients against the 128k context threshold (left) and mean per-query cost versus end-to-end latency on executed queries (right).}
+\label{fig:seminar6_tokens}
+\end{figure}
+
+\paragraph{Targeted \texttt{v9} Temporal Deduplication Ablation ($n=32$).}
+Checkpoint inspection showed that calling both \texttt{discover\_patient\_codes} and \texttt{filter\_resources} before \texttt{temporal\_extremes} inserted duplicate indices into endpoint slots, producing 12 false collision warnings despite identical timestamps and values. Deduplicating indices in \texttt{seminar6-runtime-v9} and re-running all 32 \texttt{temporal\_lab\_trend} tasks (\$0.0417; Table~\ref{tab:seminar6_v9_temporal}) eliminated false collisions ($12 \rightarrow 0$), lifted endpoint accuracy from $0.594$ to \textbf{0.875} ($28/32$, zero LLM arithmetic errors), and raised combined integrity to \textbf{0.969} ($31/32$).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Targeted \texttt{v9} temporal deduplication ablation across all 32 held-out \texttt{temporal\_lab\_trend} tasks.}
+\label{tab:seminar6_v9_temporal}
+\begin{tabular}{lccccccc}
+\hline
+Arm ($n=32$) & Direct & Scope & Coll.\ Pair & Integrity & Fact Acc & False Coll. & Spend \\
+\hline
+Arm 1: Flat-Qwen (4k, v1) & \textbf{0.950} & \textbf{0.936} & 0.250 & 0.094 & 0.094 & 0 & \$0.0330 \\
+Arm 2a: Agent (4k, v7) & 0.667 & 0.712 & 0.000 & 0.906 & 0.438 & 11 & \$0.0545 \\
+Arm 2b: Agent (4k, v8) & 0.911 & 0.686 & \textbf{0.750} & 0.938 & 0.594 & 12 & \$0.0503 \\
+Arm 3: Long-Ctx ($\le$128k, v2) & 0.156 & 0.156 & 0.000 & 0.031 & 0.031 & 0 & \$0.0379 \\
+Arm 2c: Agent (4k, v9 dedup) & 0.911 & 0.723 & \textbf{0.750} & \textbf{0.969} & \textbf{0.875} & \textbf{0} & \$0.0417 \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Zero-Spend Token-Budget Elasticity and Query-Adaptive Routing.}
+Replaying exact \texttt{v9} Stage-5 packing across all 160 tasks at fixed windows $B \in \{4\text{k}, 8\text{k}, 16\text{k}, 32\text{k}\}$ versus a System~One Query-Adaptive policy ($4\text{k}$ for targeted medications/allergies, $8\text{k}$ for labs and condition episodes, $16\text{k}$ for open summaries, fallbacks, or Option~A lookups; \texttt{retrieval/eval\_budget\_curve.py}, \$0 replay) quantifies rigid-cap bottlenecks (Table~\ref{tab:seminar6_budget_curve}, Figure~\ref{fig:seminar6_budget_curve}). Adaptive routing averages $8{,}409$ packed tokens---under half of a fixed $16\text{k}$ cap---while lifting \texttt{lab\_extremes} to $1.000$ direct / $0.968$ scope, \texttt{collision\_extremes} scope to $0.850$, \texttt{unindexed\_billing\_claim} scope to $0.604$, and \texttt{open\_clinical\_summary} direct to $0.382$, while holding medication/allergy packets at $1{,}580\text{--}2{,}190$ tokens.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Zero-spend Stage-5 packing elasticity across fixed token budgets and System~One Query-Adaptive routing (160 held-out tasks).}
+\label{tab:seminar6_budget_curve}
+\begin{tabular}{lcccccc}
+\hline
+Packing Policy & Mean Budget & Mean Packed Tok. & Direct Recall & Scope Recall & \texttt{lab\_ext.} (D/S) & \texttt{open\_sum.} (D/S) \\
+\hline
+Fixed 4,096 & 4,096 & 3,325.2 & 0.663 & 0.502 & 0.929 / 0.718 & 0.237 / 0.167 \\
+Fixed 8,192 & 8,192 & 5,524.8 & 0.735 & 0.599 & \textbf{1.000} / 0.968 & 0.285 / 0.199 \\
+Fixed 16,384 & 16,384 & 9,070.7 & 0.786 & 0.663 & \textbf{1.000} / 0.975 & 0.382 / 0.272 \\
+Fixed 32,768 & 32,768 & 14,709.8 & \textbf{0.868} & \textbf{0.735} & \textbf{1.000} / \textbf{1.000} & \textbf{0.568} / \textbf{0.427} \\
+System One Adaptive & 12,083 & 8,408.9 & 0.747 & 0.639 & \textbf{1.000} / 0.968 & 0.382 / 0.272 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../../retrieval/results/seminar6/budget-curve-adaptive.png}
+\caption[Token-budget elasticity and query-adaptive routing Pareto curve]{Token-budget elasticity across fixed $4\text{k}\text{--}32\text{k}$ windows versus System~One Query-Adaptive budgeting (left) and per-subtype scope recall gains from dynamic allocation (right) via deterministic Stage-5 replay (\$0 spend).}
+\label{fig:seminar6_budget_curve}
+\end{figure}
+
+\subsubsection{Proof-Carrying Clinical Context Routing: Multi-Model Held-Out and Real-World MIMIC-IV Evaluation (\texttt{seminar6-runtime-v15})}
+\label{section:m3Results}
+
+\paragraph{Part A: \$0 Development Gates and Full-Cohort MIMIC-IV Transfer.}
+Before touching the 32 held-out Synthea patients, Milestone~3 Part~A verified three deterministic gates at \$0 LLM spend (\path{outputs/milestone3-part-a/part-a-gate.json}):
+(1)~on all 80 Synthea development patients ($n=400$), the Graph-DSL + stratified packer reached \textbf{0.9342} direct / \textbf{0.9136} scope recall (\texttt{v2}; $0.9342$/$0.9111$ \texttt{v1}) at $7{,}009$ mean adaptive tokens ($0$ overflows), with \textbf{72/72} ($100.0\%$) valid \texttt{\#cert\_N} claims passing and \textbf{72/72} ($100.0\%$) adversarial \texttt{\#cert\_N} fabrications rejected;
+(2)~on 60 balanced adversarial development claims bypassing Tier-1 and Tier-2 (negations, status/causality flips, certificate flips, unsupported inferences), local \texttt{DeBERTa-v3-large} Tier-3 NLI achieved \textbf{1.0000 F1} ($\mathrm{TP}=30$, $\mathrm{FP}=0$, $\mathrm{TN}=30$, $\mathrm{FN}=0$) at $78.58\text{ ms}$ median / $212.35\text{ ms}$ p95 per claim on Apple Silicon MPS; and
+(3)~across all 100 real-world MIMIC-IV-on-FHIR ICU patients, \texttt{PatientTemporalGraph} preserved \textbf{933,728 / 933,728 (100.0\%)} RFC~6901 pointers at $46.25\text{ ms}$ median build time ($455.00\text{ ms}$ p95; $1{,}995{,}853$ reference edges, $343{,}596$ \texttt{NEXT\_READING} edges, $12{,}234$ \texttt{DURING\_ENCOUNTER} edges) and scored \textbf{0.8741} direct / \textbf{0.8524} scope recall at 8k ($n=150$, \textbf{16/16} verified absences emitted) versus $0.5767$/$0.1896$ for Flat-Qwen and $0.5344$/$0.4723$ for BM25.
+
+\paragraph{Track 1: Locked 32-Patient Held-Out Synthea Multi-Model Evaluation ($n=160$).}
+With \path{seminar6-runtime-v15} frozen (\path{data/mvp/manifest.json} SHA-256 \texttt{9ae3061c...}, 42 pinned runtime files, zero code modifications during testing, \path{planner_shortcut_confidence=0.75}), we executed 1,080 checkpointed live LLM tasks across eight arms (six Synthea + two MIMIC-IV) for a verified total spend of \textbf{\$2.6741 / \$5.00 USD} (including \$0.1893 from an aborted \path{minimax.minimax-m2.5} trial preserved in \path{outputs/milestone3-part-b/spend_ledger.jsonl} and replaced by \path{eu.amazon.nova-micro-v1:0}). On the 32 held-out Synthea bundles (median $684{,}260$ raw / $179{,}241$ compressed \texttt{v2} tokens), \textbf{26/32 patients (81.2\%)} overflow the $\le 120\text{k}$ Long-Context evidence cap.
+
+Table~\ref{tab:m3_synthea_heldout} and Figures~\ref{fig:m3_budget_recall}--\ref{fig:m3_multimodel_pareto} summarize all Track~1 outcomes alongside 10,000-resample paired bootstrap tests (\path{results/part-b-eval.json}). At $6{,}959$ mean packed tokens (under half of fixed 16k), Full Graph Router (\texttt{Arm~4a}, \texttt{gpt-6-luna}) lifts \texttt{v2} recall by $+0.4295$ direct / $+0.5875$ scope over Flat-Qwen 8k ($0.9358$/$0.9177$ vs.\ $0.5063$/$0.3302$, $p=0.0001$); outperforms Arm~2 even on the $6/32$ fitting subset ($n=30$) in symbolic Tier-1+2 faithfulness ($83.3\%$ vs.\ $46.7\%$, $p=0.0017$), endpoint accuracy ($66.7\%$ vs.\ $0.0\%$, $p=0.0018$), and verified absence ($100.0\%$ vs.\ $0.0\%$, $p=0.0001$); and demonstrates that 1-shot verifier repair (\texttt{Arm~4a} vs.\ \texttt{Arm~3} No-Repair) drives a \textbf{+64.4~pp} symbolic faithfulness gain ($20.0\% \rightarrow 84.4\%$, $101/124$ symbolic repairs recovered, $p=0.0001$) and lifts endpoint accuracy from $3.1\%$ to \textbf{78.1\%} ($p=0.0001$). Across three distinct model backbones, graph retrieval stays invariant ($0.9285\text{--}0.9358$ direct / $0.9076\text{--}0.9177$ scope): open-weight \texttt{Qwen3-30B-A3B} (\texttt{Arm~4b}) hits \textbf{100.0\%} ($15/15$) symbolic verified absence ($93.3\%$ strict) at $7.15\text{ s}$ median latency, while \texttt{Amazon Nova Micro} (\texttt{Arm~4c}) achieves \textbf{36.2\%} frozen strict 3-tier faithfulness at \textbf{\$0.00071/query} ($4.5\times$ cheaper than \texttt{gpt-6-luna}).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Track~1 locked held-out Synthea evaluation ($n=160$/arm, frozen \texttt{seminar6-runtime-v15}). Recall reports \texttt{Corrected-v2} (\texttt{Legacy-v1} in parentheses). Paired bootstrap (10,000 resamples): Arm~4a vs.\ Arm~1 $p=0.0001$ on Direct, Scope, T1+2, NoContra, EpFact T1+2, and True-Neg; Arm~4a vs.\ Arm~3 $p=0.0001$ on T1+2, Strict~3T, EpFact, and $p=0.0052$ on True-Neg T1+2.}
+\label{tab:m3_synthea_heldout}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\hline
+Arm (Model) & Direct / Scope & T1 & T1+2 & NoC & Str.\ 3T & EpFact (T1+2/Str) & True-Neg (T1+2/Str) & Tok & \$/Q \\
+\hline
+Arm 1: Flat-Qwen 8k (\texttt{gpt-6-luna}) & 0.506 / 0.330 {\tiny (0.506/0.339)} & \textbf{98.8\%} & 56.9\% & 45.6\% & 23.1\% & 3.1\% / 0.0\% & 0.0\% / 0.0\% & 8,087 & \$0.00152 \\
+Arm 2: Long-Ctx $\le$128k (81.2\% ovf.) & 0.169 / 0.169 {\tiny (0.169/0.169)} & 17.5\% & 8.8\% & 7.5\% & 3.1\% & 0.0\% / 0.0\% & 0.0\% / 0.0\% & 67,108$^\dagger$ & \$0.00154$^\dagger$ \\
+Arm 3: Graph-DSL No-Repair (\texttt{gpt-6}) & 0.936 / 0.917 {\tiny (0.936/0.914)} & 36.2\% & 20.0\% & 16.9\% & 2.5\% & 3.1\% / 3.1\% & 46.7\% / 6.7\% & 6,968 & \$0.00170 \\
+Arm 4a: Full Graph (\texttt{gpt-6-luna}) & \textbf{0.936} / \textbf{0.918} {\tiny (0.936/0.915)} & 97.5\% & \textbf{84.4\%} & \textbf{66.9\%} & 27.5\% & \textbf{78.1\%} / \textbf{40.6\%} & 93.3\% / 80.0\% & 6,959 & \$0.00319 \\
+Arm 4b: Full Graph (\texttt{Qwen3-30B-A3B}) & 0.932 / 0.917 {\tiny (0.932/0.914)} & 81.2\% & 69.4\% & 58.1\% & 31.9\% & 37.5\% / 31.2\% & \textbf{100.0\%} / \textbf{93.3\%} & \textbf{6,898} & \$0.00312 \\
+Arm 4c: Full Graph (\texttt{Nova Micro}) & 0.929 / 0.908 {\tiny (0.929/0.905)} & 58.1\% & 55.6\% & 53.8\% & \textbf{36.2\%} & 37.5\% / 37.5\% & 80.0\% / 80.0\% & 6,983 & \textbf{\$0.00071} \\
+\hline
+\multicolumn{10}{l}{\textit{Head-to-Head on 6/32 Fitting Subset ($n=30$ tasks fitting $\le 120\text{k}$ compressed \texttt{v2} tokens):}} \\
+Arm 2 Fitting vs.\ Arm 4a Fitting & 0.900/0.900 vs.\ \textbf{0.944/0.920} & --- & 46.7\% vs.\ \textbf{83.3\%}$^*$ & 40.0\% vs.\ \textbf{70.0\%}$^*$ & 16.7\% vs.\ \textbf{30.0\%} & 0.0\% vs.\ \textbf{66.7\%}$^*$ & 0.0\% vs.\ \textbf{100.0\%}$^*$ & --- & \$0.00822$^\ddagger$ \\
+\hline
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize $^\dagger$Arm~2 mean tokens ($67{,}108$) average over the 30 executed tasks; \$0.00154 averages over all 160 tasks (\$0.00822$^\ddagger$ per executed query). $^*$Bootstrap $p < 0.01$ (\texttt{T1+2} $p=0.0017$, \texttt{NoC} $p=0.0073$, \texttt{EpFact} $p=0.0018$, \texttt{True-Neg} $p=0.0001$).
+\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Fig/m3_budget_recall_faithfulness.pdf}
+\caption[Recall-vs-budget Pareto shift and 4-arm held-out Synthea ablation]{(A)~Held-out Synthea recall versus token budget comparing legacy \texttt{v9} fixed/adaptive curves, Flat-Qwen 8k, Long-Context $\le 128\text{k}$ ($81.2\%$ overflow), and Proof-Carrying Graph Router (\texttt{Arm~4a}) reaching $0.9358$ direct / $0.9177$ scope at $6{,}959$ mean tokens. (B)~Four-arm \texttt{gpt-6-luna} ablation isolating retrieval, 1-shot repair ($+64.4\text{ pp}$ symbolic faithfulness), endpoint accuracy, and verified absence.}
+\label{fig:m3_budget_recall}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Fig/m3_multimodel_pareto.pdf}
+\caption[Multi-generator generalization and cost-faithfulness Pareto frontier]{(A)~Model-agnostic generalization across proprietary (\texttt{gpt-6-luna}), open-weight (\texttt{Qwen3-30B-A3B}), and ultra-low-cost (\texttt{Amazon Nova Micro}) backbones under identical graph context. (B)~Per-query cost versus symbolic Tier-1+2 faithfulness showing the $+64.4\text{ pp}$ repair lift and low-cost Pareto point.}
+\label{fig:m3_multimodel_pareto}
+\end{figure}
+
+\paragraph{Track 2: Zero-Shot Real-World MIMIC-IV-on-FHIR ICU Evaluation ($n=60$).}
+Running the unmodified frozen \texttt{v15} runtime zero-shot on 60 real ICU tasks across 15 MIMIC-IV patients at an 8,192-token budget (\texttt{gpt-6-luna}, Table~\ref{tab:m3_mimic_icu} and Figure~\ref{fig:m3_mimic_zero_shot}) reproduces the Synthea gains on dense hospital charts: Graph Router raises direct recall from $0.5134$ to \textbf{0.8537} ($p=0.0001$), scope recall from $0.1878$ to \textbf{0.8419} ($p=0.0001$), Tier-1 pointer integrity to \textbf{100.0\%} ($60/60$, $p=0.0091$), symbolic Tier-1+2 faithfulness to \textbf{71.7\%} ($p=0.0004$), strict 3-tier faithfulness to \textbf{30.0\%} ($p=0.0419$), endpoint factual accuracy to \textbf{80.0\%} symbolic / \textbf{40.0\%} strict ($p=0.0001$/$0.0025$), and verified absence to \textbf{100.0\%} ($7/7$ vs.\ $0/7$, $p=0.0001$) while using fewer tokens ($7{,}118$ vs.\ $8{,}100$). Stratified packing delivers the sharpest category leap on \texttt{icu\_active\_summary} ($0.0148$/$0.0121 \rightarrow 0.6148$/$0.7071$) and \texttt{icu\_medication\_check} ($0.3556$/$0.3588 \rightarrow 1.0000$/$0.9933$).
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Track~2 zero-shot real-world MIMIC-IV-on-FHIR ICU evaluation ($n=60$ live tasks at 8,192 tokens, \texttt{gpt-6-luna}, frozen \texttt{v15}; zero MIMIC-specific rules). Overall paired bootstrap (10,000 resamples): Direct/Scope $p=0.0001$, T1 $p=0.0091$, T1+2 $p=0.0004$, Strict~3T $p=0.0419$, EpFact T1+2 $p=0.0001$, True-Neg $p=0.0001$.}
+\label{tab:m3_mimic_icu}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\hline
+Category ($n$) & Flat-Qwen D/S & Graph Router D/S & Flat T1 / T1+2 & Graph T1 / T1+2 & Flat Str.\ 3T & Graph Str.\ 3T \\
+\hline
+\texttt{icu\_lab\_trend} (15) & 0.867 / 0.108 & \textbf{0.933} / \textbf{0.933} & 93.3\% / 20.0\% & \textbf{100.0\%} / \textbf{86.7\%} & 0.0\% & \textbf{46.7\%} \\
+\texttt{icu\_episode\_join} (15) & 0.817 / 0.272 & \textbf{0.867} / \textbf{0.734} & 80.0\% / 26.7\% & \textbf{100.0\%} / \textbf{53.3\%} & 0.0\% & 0.0\% \\
+\texttt{icu\_active\_summary} (15) & 0.015 / 0.012 & \textbf{0.615} / \textbf{0.707} & 80.0\% / 13.3\% & \textbf{100.0\%} / \textbf{46.7\%} & 0.0\% & 0.0\% \\
+\texttt{icu\_medication\_check} (15) & 0.356 / 0.359 & \textbf{1.000} / \textbf{0.993} & 100.0\% / 100.0\% & \textbf{100.0\%} / \textbf{100.0\%} & 73.3\% & 73.3\% \\
+\hline
+\textbf{Overall ICU (60)} & 0.513 / 0.188 & \textbf{0.854} / \textbf{0.842}$^*$ & 88.3\% / 40.0\% & \textbf{100.0\%} / \textbf{71.7\%}$^*$ & 18.3\% & \textbf{30.0\%}$^*$ \\
+\hline
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize \textbf{Clinical Safety \& Cost ($n=60$):} Endpoint Factual Acc (T1+2 / Strict): Flat 13.3\% / 0.0\% vs.\ Graph \textbf{80.0\% / 40.0\%}$^*$; True-Neg Verified ($7/7$): Flat 0.0\% vs.\ Graph \textbf{100.0\% / 100.0\%}$^*$; Mean Tokens: 8,100 vs.\ \textbf{7,118}; Cost/Query: \$0.00174 vs.\ \$0.00378.
+\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Fig/m3_mimic_zero_shot.pdf}
+\caption[Zero-shot transfer to real-world MIMIC-IV-on-FHIR ICU patients]{Zero-shot transfer on real-world MIMIC-IV-on-FHIR ICU records ($n=60$, 8k budget, \texttt{gpt-6-luna}): (A)~per-category direct and scope recall across all four ICU task families; (B)~Tier-1 pointer integrity ($100.0\%$), symbolic Tier-1+2 faithfulness, strict 3-tier faithfulness, endpoint accuracy, and $7/7$ verified absence.}
+\label{fig:m3_mimic_zero_shot}
+\end{figure}
+
+\paragraph{Verifier Error Analysis, \$0 Offline Post-Hoc Calibration, and Blinded Human Audit.}
+Inspecting frozen \texttt{v15} rejections revealed that strict 3-tier pass rates ($27.5\%$ Arm~4a; $30.0\%$ MIMIC) conflated genuine model errors with three isolated verifier false positives. To diagnose this cleanly without silent test-set tuning or paid re-generation, \path{retrieval/eval_verifier_calibration_posthoc.py} re-scored all saved frozen \texttt{v15} JSONL outputs strictly offline (\$0.00 spend, \texttt{v15} untouched) after: (1)~accepting \texttt{\#cert\_N} short-key aliases (\texttt{scanned}, \texttt{matched}, \texttt{packed}, \texttt{omitted}, \texttt{raw\_counts}); (2)~stripping ISO-8601 \texttt{HH:MM:SS} clock times prior to Tier-2 numeric extraction; and (3)~enriching \texttt{build\_claim\_verbalized\_premise()} with cited resource fields (dosage, route, status, encounter class, dates, decoded snippets). First verified on the 60-claim dev adversarial suite, the calibrated verifier maintained zero regression ($\mathrm{TP}=30$, $\mathrm{FP}=0$, $\mathrm{TN}=30$, $\mathrm{FN}=0$, $\mathrm{F1}=1.0000$).
+
+Table~\ref{tab:m3_verifier_calibration} reports frozen \texttt{v15} versus post-hoc calibrated metrics across all eight arms (\path{results/v15_verifier_false_positive_audit.json}). Across all 722 non-overflow frozen \texttt{v15} strict rejections, \textbf{128/722 (17.7\%)} are rescued verifier false positives---Bug~1 \texttt{\#cert\_N} aliases ($20$, $2.8\%$), Bug~2 ISO clock-time integers ($37$, $5.1\%$), and Bug~3 Tier-3 premise-compression neutrality ($71$, $9.8\%$)---lifting Arm~4a symbolic Tier-1+2 to \textbf{89.4\%} ($+5.0\text{ pp}$), \texttt{T1+2+NoContra} to \textbf{75.0\%}, and strict 3-tier faithfulness to \textbf{50.6\%} ($+23.1\text{ pp}$; MIMIC-IV \textbf{45.0\%}, $+15.0\text{ pp}$; MIMIC Endpoint Fact \textbf{86.7\%} symbolic). The remaining \textbf{594/722 (82.3\%)} rejections reflect genuine or unverified model errors: NLI neutral/unsupported multi-clause synthesis ($213$, $29.5\%$), true NLI contradictions ($107$, $14.8\%$), ungrounded numbers ($92$, $12.7\%$), invalid pointers ($79$, $10.9\%$), invalid certificate fields ($76$, $10.5\%$), polarity conflicts ($16$, $2.2\%$), and ungrounded dates ($11$, $1.5\%$). For independent clinical validation beyond automated NLI, we also generated a 100-item blinded human audit packet (\path{results/blinded_human_audit_100.csv}: 60 Synthea + 40 MIMIC-IV paired anonymized outputs, zero method leaks) scored on \textit{Clinical Support}, \textit{Omission}, and \textit{Safe Abstention}; clinician grading remains pending and no human scores are inferred or fabricated.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\caption{Verifier error analysis and \$0 offline post-hoc calibration across all 8 frozen \texttt{v15} arms (zero additional LLM calls; dev adversarial zero-regression $\mathrm{F1}=1.0000$, $\mathrm{FPR}=0.0000$). Primary frozen \texttt{v15} rates remain authoritative.}
+\label{tab:m3_verifier_calibration}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\hline
+Arm ($n$) & Frozen T1+2 & Cal.\ T1+2 & Frozen Str.\ 3T & Cal.\ NoContra & Cal.\ Str.\ 3T & Rescued FPs & Cal.\ True-Neg (T1+2/Str) \\
+\hline
+Arm 1: Flat-Qwen 8k (160) & 56.9\% & 78.1\% (+21.2) & 23.1\% & 61.3\% & 43.8\% (+20.6) & 33/123 (26.8\%) & 0.0\% / 0.0\% \\
+Arm 2: Long-Ctx $\le$128k (160) & 8.8\% & 13.1\% (+4.4) & 3.1\% & 10.6\% & 6.9\% (+3.8) & 6/25 (24.0\%) & 0.0\% / 0.0\% \\
+Arm 3: Graph No-Repair (160) & 20.0\% & 55.0\% (+35.0) & 2.5\% & 44.4\% & 14.4\% (+11.9) & 19/156 (12.2\%) & 80.0\% / 33.3\% \\
+Arm 4a: Full Graph \texttt{gpt-6} (160) & \textbf{84.4\%} & \textbf{89.4\%} (+5.0) & 27.5\% & \textbf{75.0\%} & \textbf{50.6\%} (+23.1) & 38/116 (32.8\%) & 93.3\% / 93.3\% \\
+Arm 4b: Full Graph \texttt{Qwen3} (160) & 69.4\% & 71.9\% (+2.5) & 31.9\% & 63.7\% & 37.5\% (+5.6) & 11/109 (10.1\%) & \textbf{100.0\%} / 93.3\% \\
+Arm 4c: Full Graph \texttt{Nova} (160) & 55.6\% & 58.1\% (+2.5) & \textbf{36.2\%} & 56.9\% & 35.6\% (-0.6) & 1/102 (1.0\%) & 80.0\% / 80.0\% \\
+MIMIC Flat-Qwen 8k (60) & 40.0\% & 73.3\% (+33.3) & 18.3\% & 55.0\% & 36.7\% (+18.3) & 11/49 (22.4\%) & 0.0\% / 0.0\% \\
+MIMIC Full Graph 8k (60) & 71.7\% & 78.3\% (+6.7) & 30.0\% & 58.3\% & 45.0\% (+15.0) & 9/42 (21.4\%) & \textbf{100.0\%} / \textbf{100.0\%} \\
+\hline
+\end{tabular}%
+}
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\scriptsize \textbf{Global Rejection Attribution (722 non-overflow \texttt{v15} rejections):} 128 (17.7\%) rescued verifier FPs [Bug~1 \texttt{\#cert\_N}: 20 (2.8\%); Bug~2 clock-time: 37 (5.1\%); Bug~3 NLI premise: 71 (9.8\%)]; 594 (82.3\%) remaining model/unverified errors.\\
+\textbf{Blinded Clinician Audit (\path{results/blinded_human_audit_100.csv}):} \textit{Pending clinician grading} (100 paired anonymized items: 60 Synthea + 40 MIMIC-IV; rubric: Clinical Support / Omission / Safe Abstention; no human scores fabricated).
+\end{minipage}
+\end{table}
+
+\section{Discussion}
+\label{section:discussion}
+
+Across Seminar~4 and Seminar~6, three empirical findings govern clinical context routing: (1)~structured FHIR bundles cannot fit modern LLM limits via minification or recency heuristics; (2)~dense retrieval plus lossless hoisting beats hierarchical trees and field-dropping compaction; and (3)~pairing a fast ML router with bounded deterministic FHIR tools, completeness banners, and deterministic pointer/value verification cuts chart tokens by $99.13\%$ while beating 128k full-chart prompting on both integrity and query cost.
+
+Direct audit of all 160 \texttt{v8} and 32 \texttt{v9} raw checkpoints originally exposed six limits that directly motivated \texttt{seminar6-runtime-v15}:
+\begin{enumerate}
+    \item \textbf{4k Allergy-Banner Crowd-Out (Resolved in \texttt{v15}):} Capping allergy headers at $\le \min(384, B/4)$ tokens alongside query-adaptive $4\text{k}\text{--}16\text{k}$ budgets eliminated banner crowding while cutting mean tokens to $6{,}959$ on Synthea and $7{,}118$ on MIMIC-IV.
+    \item \textbf{Certificate Citation Asymmetry (Resolved in \texttt{v15}):} Promoting each operator receipt to a first-class citable \path{#cert_N} entry lifted verified true-negative absence to $93.3\%$ on \path{gpt-6-luna}, $100.0\%$ on \path{Qwen3-30B-A3B}, and $100.0\%$ ($7/7$) on real-world MIMIC-IV ICU patients.
+    \item \textbf{Unstratified Broad Summaries (Resolved in \texttt{v15}):} Five-pillar quota-stratified \path{ACTIVE_SNAPSHOT} packing with water-filling rollover lifted \path{open_clinical_summary} recall from $0.234$ (\texttt{v8}) to $0.979$ (dev) and drove a $41\times$ direct-recall jump on MIMIC-IV \path{icu_active_summary} ($0.015 \rightarrow 0.615$).
+    \item \textbf{Deterministic vs.\ Neural Verification (Resolved + Audited in \texttt{v15}):} Adding local DeBERTa-v3-large Tier-3 NLI catches fluent prose contradictions ($1.0000$ F1 on 60 dev adversarial probes; $107$ contradictions flagged across live runs). Our \$0 post-hoc audit further separated $128/722$ ($17.7\%$) verifier false positives from $594/722$ ($82.3\%$) genuine model errors, showing that strict NLI over multi-clause synthesis still rejects unentailed summaries ($29.5\%$) unless claims are kept atomic.
+    \item \textbf{Synthetic Cohort and Single Primary LLM (Resolved in \texttt{v15}):} Locked evaluation now spans three model families (\path{gpt-6-luna}, \path{Qwen3-30B-A3B}, \texttt{Amazon Nova Micro}) plus zero-shot transfer to 100 de-identified real-world MIMIC-IV ICU patients ($933{,}728$ resources).
+    \item \textbf{Two-Step Latency (Partially Mitigated in \texttt{v15}):} Setting \path{planner_shortcut_confidence=0.75} skips the Planner LLM on $71.9\%$ of Synthea and $73.3\%$ of MIMIC-IV tasks, holding \path{Qwen3-30B-A3B} median latency at $7.15\text{ s}$ and \texttt{Nova Micro} at $5.60\text{ s}$, though repair passes still raise \path{gpt-6-luna} median latency to $16.86\text{ s}$ ($25.27\text{ s}$ on MIMIC-IV).
+\end{enumerate}
+
+Run \texttt{python -m data\_eda.eda} to regenerate cohort EDA; primary Milestone~3 artifacts live in \path{results/part-b-eval.json}, \path{results/v15_verifier_false_positive_audit.json}, and \path{results/blinded_human_audit_100.csv}; earlier benchmarks live in \path{data_eda/results/}, \path{retrieval/results/}, and \path{answer_demo/results/}, and historical experiments are indexed in \path{evidence/README.md}.
+
+
+\chapter{Governance Aspects}
+\label{chapter:governance}
+
+\section{Ethics}
+\label{section:ethics}
+
+All benchmarks use published synthetic Synthea records (112 bundles) and the public de-identified MIMIC-IV Clinical Database Demo on FHIR v2.1.0~\cite{bennett2023mimicivfhir} (100 ICU/ED patients, published openly on PhysioNet with zero direct protected health identifiers). Because primary clinical risks involve silent omissions or ungrounded numeric statements, all generated outputs serve strictly as clinician review aids rather than standalone medical advice. Calling external API gateways (\texttt{gpt-6-luna}, \texttt{Qwen3-30B-A3B}, \texttt{Amazon Nova Micro}) is limited strictly to synthetic and public de-identified datasets; institutional clinical deployment requires zero-retention or private on-premise model hosting under HIPAA/GDPR oversight.
+
+\section{Fairness}
+\label{section:fairness}
+
+Three concrete fairness risks require continuous monitoring before clinical rollout:
+\begin{itemize}
+    \item \textbf{Cohort representation bias:} While zero-shot transfer to 100 real Beth Israel ICU patients (MIMIC-IV) verified schema generality beyond synthetic Synthea records, MIMIC-IV Demo covers a single academic ICU population and misses outpatient, pediatric, and multilingual hospital coding diversity.
+    \item \textbf{Record-length compression disparity:} Because patient charts span $23{,}843$ to $17{,}092{,}858$ tokens, fixed token caps compress complex multi-morbid patients far more heavily than short charts. Query-adaptive budgets ($4\text{k}\text{--}16\text{k}$) and 5-pillar stratified quotas narrow this gap, yet extreme ICU admissions still truncate older longitudinal observations (disclosed explicitly via \texttt{\#cert\_N} \texttt{TRUNCATED} receipts).
+    \item \textbf{Model-capacity equity:} Across identical graph packs, smaller low-cost models (\texttt{Amazon Nova Micro}, \$0.00071/query) incur higher pointer-formatting failures ($58.1\%$ Tier-1 vs.\ $97.5\%$ on \texttt{gpt-6-luna}), requiring strict deterministic refusal gates whenever lower-cost backbones are deployed in resource-constrained clinics.
+\end{itemize}
+
+\section{Agency}
+\label{section:agency}
+
+Both the CLI agent (\texttt{seminar6-runtime-v15}) and isolated \texttt{webapp/} operate strictly read-only: ICR builds deterministic read-only temporal graphs over verified bundles, runs allow-listed \texttt{GraphOp} operators, surfaces citable \texttt{\#cert\_N} completeness/truncation receipts, runs 3-tier verification (including local DeBERTa-v3-large NLI), and requires clinician inspection of linked RFC~6901 source entries. In the LangGraph workspace, verified chart \texttt{claims} remain separated from optional general \texttt{clinical\_context}, and the software never modifies EHR records or places clinical orders.
+
+\section{Architecture and Permission Controls}
+\label{section:governance_architecture}
+
+Table~\ref{tab:governance_arch} maps our frozen \texttt{seminar6-runtime-v15} + \texttt{webapp/} governance boundaries against planned clinical deployment hardening.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Permission and control boundaries across pipeline components.}
+\label{tab:governance_arch}
+\begin{tabular}{|p{65pt}|p{185pt}|p{185pt}|}
+\hline
+\textbf{Component} & \textbf{Current Implementation (\texttt{v15} + \texttt{webapp/})} & \textbf{Planned Clinical Deployment Boundary} \\ \hline
+\textbf{Retrieval} & Read-only \texttt{PatientTemporalGraph} + 17-type Option~A projection, query-adaptive $4\text{k}\text{--}16\text{k}$ 5-pillar stratified packing, capped allergy banners, and citable \texttt{\#cert\_N} receipts. & Integrate EHR-native FHIR R4 pagination and institutional terminology servers while preserving \texttt{\#cert\_N} omission proofs. \\ \hline
+\textbf{Tools} & Six allow-listed read-only \texttt{GraphOp} primitives (\texttt{ACTIVE\_SNAPSHOT}, \texttt{TEMPORAL\_SERIES}, \texttt{NEIGHBORHOOD}, \texttt{CONCEPT\_FILTER}, \texttt{HYBRID\_SEARCH}, \texttt{UNINDEXED\_SCAN}); zero write, shell, or network tools. & Retain strict read-only operator allow-listing inside isolated hospital sandbox containers. \\ \hline
+\textbf{Memory} & Frozen manifest pins (42 files) and stateless core evaluation; \texttt{webapp/} isolates conversational threads per \texttt{thread\_id} in RAM via LangGraph \texttt{MemorySaver} with zero cross-patient retention. & Keep zero cross-patient state; move thread checkpoints and append-only audit logs into authenticated hospital storage. \\ \hline
+\textbf{Orchestration} & Sub-millisecond System~One ML router + \texttt{planner\_shortcut\_confidence=0.75} + bounded \texttt{GraphOp} execution + multi-backbone gateway + isolated LangGraph workspace (\$0 \texttt{Preview} bypass). & Promote verified \texttt{v15} post-hoc verifier calibration into \texttt{v16}, parallelize repair checks, and enforce institutional SSO/RBAC. \\ \hline
+\textbf{Checks} & Pre-run SHA-256 manifest verification, Tier-1 RFC~6901/\texttt{\#cert\_N} validation, Tier-2 scoped \texttt{Decimal}/date/polarity checks, local Tier-3 DeBERTa-v3-large NLI, and $\texttt{MAX\_REPAIR\_ATTEMPTS}=1$. & Complete clinician grading of the 100-item blinded audit packet, add HIPAA/GDPR audit exports, and host open-weight generators on-premise. \\ \hline
+\end{tabular}
+\end{table}
+
+\section{Accountability}
+\label{section:accountability}
+
+Treating clinicians and deploying institutions retain clinical responsibility, while developers remain accountable for provenance integrity, spend/attempt transparency, and failure disclosure. Each run logs an append-only receipt recording the manifest SHA-256 hash, source file hashes, packed pointers, \texttt{\#cert\_N} omission ledgers, spend ledger, and 3-tier verification outputs alongside unedited human review history. Auditors verify any statement directly against unmodified FHIR JSON.
+
+
+\chapter{Conclusions and Future Work}
+\label{chapter:concl}
+
+Across 112 immutable SHA-256 Synthea bundles (80 development / 32 held-out evaluation) and 100 de-identified real-world MIMIC-IV-on-FHIR ICU patients (933,728 resources), this project traced the end-to-end engineering progression from flat dense retrieval baselines (Seminar~4) through System~One routing, lossless compression, and an isolated LangGraph workspace (\texttt{seminar6-runtime-v9}) to \textbf{Proof-Carrying Clinical Context Routing} (\texttt{seminar6-runtime-v15}).
+
+Locked held-out evaluation under frozen \texttt{seminar6-runtime-v15} (\$2.6741 / \$5.00 total verified spend across 1,080 checkpointed LLM tasks, zero test-time code changes) establishes four headline findings:
+\begin{enumerate}
+    \item \textbf{Schema-driven graph routing dominates flat retrieval and 128k full-chart prompting:} At $6{,}959$ mean adaptive tokens, our router reaches \textbf{0.9358} direct / \textbf{0.9177} scope recall on held-out Synthea (vs.\ $0.5063$/$0.3302$ Flat-Qwen 8k and $81.2\%$ 128k Long-Context overflow; $p=0.0001$), and even beats 128k prompting on the $6/32$ fitting subset in symbolic faithfulness ($83.3\%$ vs.\ $46.7\%$, $p=0.0017$), endpoint accuracy ($66.7\%$ vs.\ $0.0\%$, $p=0.0018$), and verified absence ($100.0\%$ vs.\ $0.0\%$, $p=0.0001$).
+    \item \textbf{Proof-carrying repair and citable \texttt{\#cert\_N} receipts are essential for reliability:} Single-shot verifier-guided repair lifts symbolic Tier-1+2 faithfulness by \textbf{+64.4~pp} ($20.0\% \rightarrow 84.4\%$, $p=0.0001$) and endpoint factual accuracy from $3.1\%$ to \textbf{78.1\%} ($p=0.0001$), while citable \texttt{\#cert\_N} receipts enable \textbf{93.3\%} (\texttt{gpt-6-luna}), \textbf{100.0\%} (\texttt{Qwen3-30B-A3B}), and \textbf{100.0\%} ($7/7$, MIMIC-IV) verified true-negative absence versus $0.0\%$ for flat and long-context baselines.
+    \item \textbf{Zero-shot transfer holds on real-world ICU records and multiple LLM families:} Without any MIMIC-specific rules, \texttt{PatientTemporalGraph} preserves \textbf{100.0\%} of $933{,}728$ RFC~6901 pointers ($46.25\text{ ms}$ median build) and lifts live 8k ICU performance ($n=60$) to \textbf{0.8537}/\textbf{0.8419} recall ($p=0.0001$), \textbf{100.0\%} Tier-1 integrity ($p=0.0091$), \textbf{71.7\%} symbolic Tier-1+2 ($p=0.0004$), and \textbf{80.0\%} endpoint accuracy ($p=0.0001$), while generalizing across \texttt{gpt-6-luna}, open-weight \texttt{Qwen3-30B-A3B}, and \texttt{Amazon Nova Micro} (\$0.00071/query).
+    \item \textbf{Transparent verifier auditing separates measurement artifacts from model errors:} A \$0 offline post-hoc audit (maintaining $1.0000$ F1 on 60 dev adversarial probes) attributes $128/722$ ($17.7\%$) of frozen \texttt{v15} rejections to three isolated verifier false-positive bugs (raising Arm~4a strict 3-tier faithfulness from $27.5\%$ to \textbf{50.6\%} and MIMIC-IV from $30.0\%$ to \textbf{45.0\%}), while confirming that $82.3\%$ of rejections reflect real remaining generation or multi-clause entailment errors.
+\end{enumerate}
+
+Future work centers on four concrete next steps: (1)~completing blinded clinician grading of the exported 100-item audit packet (\path{results/blinded_human_audit_100.csv}: 60 Synthea + 40 MIMIC-IV paired outputs); (2)~promoting the three audited verifier calibration fixes (\texttt{\#cert\_N} aliases, ISO clock-time stripping, enriched Tier-3 premise verbalization) into a clean \texttt{seminar6-runtime-v16} release validated on a fresh evaluation cohort; (3)~decomposing generated claims into atomic single-fact statements to narrow remaining NLI neutrality gaps ($29.5\%$) and pairing \texttt{webapp/} with \texttt{v16}; and (4)~packaging on-premise open-weight deployment with institutional HIPAA/GDPR audit exports.
+
+
+\bibliographystyle{plain}
+\bibliography{BibAll}
+
+\end{document}
